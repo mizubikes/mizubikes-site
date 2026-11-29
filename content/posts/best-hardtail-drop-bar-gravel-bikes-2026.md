@@ -1,8 +1,8 @@
 ---
-title: 'Best Hardtail and Drop Bar Full Suspension Gravel Bikes'
+title: 'Drop Bar Mountain Bikes: Best Hardtail and Full Suspension Picks'
 date: 2026-04-19
-lastmod: 2026-11-01
-description: 'Hardtail conversions and purpose-built drop bar full suspension bikes for riders who want more than a traditional gravel bike can handle.'
+lastmod: 2026-11-28
+description: 'The best drop bar mountain bikes: hardtail conversions and purpose-built drop bar full suspension bikes for riding past what a gravel bike can handle.'
 slug: best-hardtail-drop-bar-gravel-bikes-2026
 categories:
 - Gravel
