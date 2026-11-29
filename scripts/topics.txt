@@ -3,7 +3,6 @@
 # Part-by-part weight and price tables (like SRAM Red vs Force E1) and spec charts (UDH chart, tire clearance chart) rank fastest.
 # Avoid broad "best X 2026" roundups (handlebars, saddles, shoes, bags): big sites own those searches.
 # When this list is empty, Claude picks a topic from recent launches the same way.
-Shimano 105 Di2 vs Ultegra Di2: weight and price, part by part
 New Shimano GRX 13-speed groupset: what's confirmed so far
 SRAM Rival XPLR vs Force XPLR 13-speed: weight and price
 SRAM Eagle 70 vs Eagle 90 Transmission: is the upgrade worth it
