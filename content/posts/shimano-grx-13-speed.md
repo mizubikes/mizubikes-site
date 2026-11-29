@@ -52,8 +52,8 @@ If you're buying a Shimano gravel drivetrain today, these are your options:
 | 1x cassette | 10-45T or 10-51T | n/a (2x only) | 10-51T |
 | Derailleur mount | Standard hanger | Standard hanger | Standard hanger |
 
-![Shimano GRX 1x12 drivetrain with crankset, 10-51T cassette, chain and rear derailleur](/images/shimano-grx-1x12-drivetrain.webp)
-*Shimano GRX 1x12 drivetrain. Photo: Shimano*
+![Mechanical Shimano GRX 1x drivetrain with crankset, cassette, chain and rear derailleur](/images/shimano-grx-mechanical-1x-drivetrain.webp)
+*Mechanical Shimano GRX 1x drivetrain, the setup the wireless RX827 builds on. Photo: Shimano*
 
 The wireless RX827 is the one most people mean when they search for "new GRX." Its derailleur has a claimed weight of 449 g without the battery, and Singletracks listed it at $565 MSRP. It's built off Shimano's XT and XTR wireless mountain bike derailleurs, so it has the same impact recovery and Shadow ES chain stabilizer.
 
