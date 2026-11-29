@@ -3025,6 +3025,19 @@
  },
  "btd:mbmmm": {
   "first": "2026-11-23",
+  "info": {
+   "brand": "Maxxis",
+   "category": "tires",
+   "pct": 0.25,
+   "price": 72.0,
+   "sponsored": false,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Minion DHF MT/EXO/TR 29 Inch MTB Tire",
+   "url": "https://www.biketiresdirect.com/product/maxxis-minion-dhf-mt-exo-tr-29-inch-mtb-tire",
+   "variant": "",
+   "was": 96.0
+  },
   "last": "2026-11-28",
   "low": 72.0
  },
@@ -7490,6 +7503,19 @@
  },
  "btd:shnhj": {
   "first": "2026-11-28",
+  "info": {
+   "brand": "Shimano",
+   "category": "drivetrain",
+   "pct": 0.478,
+   "price": 67.89,
+   "sponsored": false,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "SLX CS-M7100 12spd Cassette",
+   "url": "https://www.biketiresdirect.com/product/shimano-slx-cs-m7100-12spd-cassette",
+   "variant": "",
+   "was": 130.0
+  },
   "last": "2026-11-28",
   "low": 67.89
  },
@@ -7931,6 +7957,19 @@
  },
  "btd:shvvn": {
   "first": "2026-11-27",
+  "info": {
+   "brand": "Shimano",
+   "category": "apparel",
+   "pct": 0.4,
+   "price": 288.0,
+   "sponsored": false,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Men's SH-RC903 WIDE S-Phyre Road Shoe",
+   "url": "https://www.biketiresdirect.com/product/shimano-mens-sh-rc903-wide-s-phyre-road-shoe",
+   "variant": "",
+   "was": 480.0
+  },
   "last": "2026-11-28",
   "low": 288.0
  },
@@ -8856,7 +8895,7 @@
  },
  "btd:v1tfl": {
   "first": "2026-11-20",
-  "last": "2026-11-27",
+  "last": "2026-11-28",
   "low": 46.5
  },
  "btd:v1tim": {
@@ -14675,6 +14714,19 @@
  },
  "fanatik:4495912337454": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "RockShox",
+   "category": "suspension",
+   "pct": 0.325,
+   "price": 20.25,
+   "sponsored": false,
+   "store": "fanatik",
+   "store_name": "Fanatik Bike Co",
+   "title": "DebonAir C1 35mm Seal Head Upgrade Kit - Lyrik/Yari",
+   "url": "https://www.fanatikbike.com/products/rockshox-debonair-c1-35mm-seal-head-upgrade-kit?variant=31956024066094",
+   "variant": "",
+   "was": 30.0
+  },
   "last": "2026-11-28",
   "low": 20.25,
   "seed": true
@@ -21378,6 +21430,19 @@
  },
  "incycle:8633448005763": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Specialized",
+   "category": "bikes",
+   "pct": 0.18,
+   "price": 8199.99,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "S-Works Stumpjumper 15 EVO  - Shimano XTR Di2, FOX Factory (2026)",
+   "url": "https://www.incycle.com/products/2026-specialized-s-works-stumpjumper-15-evo-di2?variant=45421238190211",
+   "variant": "Gloss Solidity Metallic / Bordeaux Metallic / Brushed Chrome / S1",
+   "was": 9999.99
+  },
   "last": "2026-11-28",
   "low": 8199.99
  },
@@ -28191,7 +28256,7 @@
  },
  "planet-cyclery:8042734911660": {
   "first": "2026-11-16",
-  "last": "2026-11-17",
+  "last": "2026-11-28",
   "low": 34.99,
   "seed": true
  },
@@ -28490,7 +28555,7 @@
  },
  "planet-cyclery:8042816503980": {
   "first": "2026-11-16",
-  "last": "2026-11-20",
+  "last": "2026-11-28",
   "low": 31.99,
   "seed": true
  },
@@ -30781,6 +30846,11 @@
   "first": "2026-11-16",
   "last": "2026-11-28",
   "low": 34.99
+ },
+ "planet-cyclery:8043464786092": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 29.99
  },
  "planet-cyclery:8043464851628": {
   "first": "2026-11-16",
@@ -33921,7 +33991,7 @@
  },
  "planet-cyclery:8044116836524": {
   "first": "2026-11-16",
-  "last": "2026-11-20",
+  "last": "2026-11-28",
   "low": 37.49,
   "seed": true
  },
@@ -34404,7 +34474,7 @@
  },
  "planet-cyclery:8044207603884": {
   "first": "2026-11-16",
-  "last": "2026-11-26",
+  "last": "2026-11-28",
   "low": 47.99
  },
  "planet-cyclery:8044207636652": {
@@ -34937,7 +35007,20 @@
  },
  "planet-cyclery:8044250628268": {
   "first": "2026-11-16",
-  "last": "2026-11-20",
+  "info": {
+   "brand": "OneUp",
+   "category": "tools",
+   "pct": 0.357,
+   "price": 44.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "EDC V2 Tool System - Black",
+   "url": "https://www.planetcyclery.com/products/oneup-edc-v2-tool-system-black?variant=43769213124780",
+   "variant": "Black",
+   "was": 69.99
+  },
+  "last": "2026-11-28",
   "low": 44.99,
   "seed": true
  },
@@ -36952,7 +37035,7 @@
  },
  "planet-cyclery:8044474794156": {
   "first": "2026-11-16",
-  "last": "2026-11-26",
+  "last": "2026-11-28",
   "low": 64.99,
   "seed": true
  },
@@ -37337,12 +37420,12 @@
  },
  "planet-cyclery:8044541083820": {
   "first": "2026-11-19",
-  "last": "2026-11-20",
+  "last": "2026-11-28",
   "low": 37.49
  },
  "planet-cyclery:8044541411500": {
   "first": "2026-11-16",
-  "last": "2026-11-17",
+  "last": "2026-11-28",
   "low": 37.49,
   "seed": true
  },
@@ -38391,7 +38474,7 @@
    "variant": "Black / 30.9mm - 545mm / 210mm Drop",
    "was": 269.99
   },
-  "last": "2026-11-26",
+  "last": "2026-11-28",
   "low": 202.49,
   "seed": true
  },
@@ -38448,7 +38531,7 @@
    "variant": "Black / 30.9mm - 415mm / 150mm Drop",
    "was": 269.99
   },
-  "last": "2026-11-24",
+  "last": "2026-11-28",
   "low": 202.49,
   "seed": true
  },
@@ -40603,13 +40686,13 @@
  },
  "planet-cyclery:8177430790316": {
   "first": "2026-11-16",
-  "last": "2026-11-22",
+  "last": "2026-11-28",
   "low": 119.99,
   "seed": true
  },
  "planet-cyclery:8177430823084": {
   "first": "2026-11-16",
-  "last": "2026-11-19",
+  "last": "2026-11-28",
   "low": 119.99,
   "seed": true
  },
@@ -41228,7 +41311,7 @@
  },
  "planet-cyclery:8221786210476": {
   "first": "2026-11-16",
-  "last": "2026-11-26",
+  "last": "2026-11-28",
   "low": 59.99,
   "seed": true
  },
@@ -41364,7 +41447,7 @@
  },
  "planet-cyclery:8226705178796": {
   "first": "2026-11-16",
-  "last": "2026-11-22",
+  "last": "2026-11-28",
   "low": 119.99,
   "seed": true
  },
@@ -46661,6 +46744,11 @@
   "last": "2026-11-28",
   "low": 8499.99
  },
+ "sierra-bicycle-supply:9478984139000": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 6559.99
+ },
  "sierra-bicycle-supply:9478986727672": {
   "first": "2026-11-16",
   "last": "2026-11-28",
@@ -46734,6 +46822,19 @@
  },
  "sierra-bicycle-supply:9628269641976": {
   "first": "2026-11-27",
+  "info": {
+   "brand": "Pirelli",
+   "category": "tires",
+   "pct": 0.28,
+   "price": 92.09,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "P Zero Race TLR SL-R Tire",
+   "url": "https://shopbikesupply.com/products/p-zero-race-tlr-sl-r-tire?variant=48539714584824",
+   "variant": "Black / 28",
+   "was": 127.9
+  },
   "last": "2026-11-28",
   "low": 92.09
  },
@@ -46890,6 +46991,11 @@
   "first": "2026-11-21",
   "last": "2026-11-28",
   "low": 21.95
+ },
+ "sierra-bicycle-supply:9996282102008": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 399.99
  },
  "sierra-bicycle-supply:9996282462456": {
   "first": "2026-11-27",
@@ -51174,6 +51280,26 @@
   "low": 95.24,
   "seed": true
  },
+ "the-lost-co:8841169993926": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 96.41
+ },
+ "the-lost-co:8841170092230": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 96.41
+ },
+ "the-lost-co:8841170124998": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 96.41
+ },
+ "the-lost-co:8841170190534": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 96.41
+ },
  "the-lost-co:8856458264774": {
   "first": "2026-11-16",
   "info": {
@@ -52396,8 +52522,63 @@
   "last": "2026-11-28",
   "low": 68.76
  },
+ "the-lost-co:9081758253254": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 74.81
+ },
+ "the-lost-co:9081758515398": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 74.81
+ },
+ "the-lost-co:9081760022726": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 84.17
+ },
+ "the-lost-co:9081760514246": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 79.85
+ },
+ "the-lost-co:9081760579782": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 74.81
+ },
+ "the-lost-co:9081761366214": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 65.45
+ },
+ "the-lost-co:9081761890502": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 79.85
+ },
+ "the-lost-co:9081762152646": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 84.17
+ },
+ "the-lost-co:9081764282566": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 74.81
+ },
  "the-lost-co:9081764544710": {
   "first": "2026-11-27",
+  "last": "2026-11-28",
+  "low": 84.17
+ },
+ "the-lost-co:9081765789894": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 70.49
+ },
+ "the-lost-co:9081767887046": {
+  "first": "2026-11-28",
   "last": "2026-11-28",
   "low": 84.17
  },
@@ -52405,6 +52586,16 @@
   "first": "2026-11-27",
   "last": "2026-11-28",
   "low": 74.81
+ },
+ "the-lost-co:9081774833862": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 84.17
+ },
+ "the-lost-co:9081780175046": {
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "low": 84.17
  },
  "the-lost-co:9100887720134": {
   "first": "2026-11-16",
