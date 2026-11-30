@@ -6322,7 +6322,7 @@
  },
  "btd:scsn1": {
   "first": "2026-11-17",
-  "last": "2026-11-28",
+  "last": "2026-11-29",
   "low": 76.5
  },
  "btd:scsnm": {
@@ -7473,7 +7473,7 @@
  },
  "btd:shm9c": {
   "first": "2026-11-20",
-  "last": "2026-11-28",
+  "last": "2026-11-29",
   "low": 333.75
  },
  "btd:shmal": {
@@ -8808,7 +8808,7 @@
  },
  "btd:tpn12": {
   "first": "2026-11-25",
-  "last": "2026-11-28",
+  "last": "2026-11-29",
   "low": 38.36
  },
  "btd:tppak": {
@@ -8913,7 +8913,7 @@
  },
  "btd:v1tfl": {
   "first": "2026-11-20",
-  "last": "2026-11-28",
+  "last": "2026-11-29",
   "low": 46.5
  },
  "btd:v1tim": {
@@ -24192,8 +24192,8 @@
    "store": "mikes-bikes",
    "store_name": "Mike's Bikes",
    "title": "Heckler SL CC X0 Transmission Reserve",
-   "url": "https://mikesbikes.com/products/santa-cruz-heckler-sl-cc-x0-transmission-reserve-2024?variant=44649480618053",
-   "variant": "Silver / XX-Large",
+   "url": "https://mikesbikes.com/products/santa-cruz-heckler-sl-cc-x0-transmission-reserve-2024?variant=44649480650821",
+   "variant": "Gloss Magenta / XX-Large",
    "was": 11699.99
   },
   "last": "2026-11-29",
@@ -38444,8 +38444,8 @@
    "store": "planet-cyclery",
    "store_name": "Planet Cyclery",
    "title": "Dropper Post V3 - 90mm",
-   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-90mm?variant=43770416922796",
-   "variant": "Black / 30.9mm - 295mm / 90mm Drop",
+   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-90mm?variant=43770416955564",
+   "variant": "Black / 31.6mm - 295mm / 90mm Drop",
    "was": 269.99
   },
   "last": "2026-11-29",
@@ -47243,6 +47243,19 @@
  },
  "silca:4353359675490": {
   "first": "2026-11-17",
+  "info": {
+   "brand": "Silca",
+   "category": "cockpit",
+   "pct": 0.2,
+   "price": 40.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "NASTRO CUSCINO 3.75 Black/Black",
+   "url": "https://silca.cc/products/nastro-cuscino-bar-tape?variant=39417702187106",
+   "variant": "",
+   "was": 50.0
+  },
   "last": "2026-11-29",
   "low": 40.0
  },
