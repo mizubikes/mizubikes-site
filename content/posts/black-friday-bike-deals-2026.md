@@ -4,7 +4,6 @@ date: 2026-11-14T22:00:00-08:00
 lastmod: 2026-11-17T07:20:00-08:00
 description: 'Black Friday bike deals 2026: today''s best markdowns from 26 bike shops and brand stores, checked daily, plus the sales at Jenson, Performance, Specialized, OneUp and more.'
 slug: black-friday-bike-deals-2026
-weight: 1
 categories:
 - Deals
 tags:

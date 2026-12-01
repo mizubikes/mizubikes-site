@@ -1,5 +1,5 @@
 ---
-title: 'Crux 5 as a Road Bike: Is the Quiver Killer Here?'
+title: 'Crux 5 as a Road Bike: What Changes With Road Tires'
 date: 2026-05-28
 lastmod: 2026-11-06
 description: 'Can the Crux 5 work as a road bike? It weighs 789g, clears 55mm tires and runs 28mm road tires fine. When it can replace your road bike, and when it can’t.'

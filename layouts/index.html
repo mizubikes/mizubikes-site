@@ -12,6 +12,13 @@
 {{- /* sections below never repeat a post already shown higher up */ -}}
 {{- $shown := slice $featured }}
 {{- range $secondary }}{{ $shown = $shown | append . }}{{ end }}
+{{- /* most-read strip: top search pages, listed in data/most_read.yaml */ -}}
+{{- $popular := slice }}
+{{- range site.Data.most_read }}
+  {{- $u := . }}
+  {{- range $allPosts }}{{ if and (eq .RelPermalink $u) (not (in $shown .)) }}{{ $popular = $popular | append . }}{{ end }}{{ end }}
+{{- end }}
+{{- range $popular }}{{ $shown = $shown | append . }}{{ end }}
 {{- $more := slice }}
 {{- range $rest }}{{ if and (lt (len $more) 6) (not (in $shown .)) }}{{ $more = $more | append . }}{{ end }}{{ end }}
 {{- range $more }}{{ $shown = $shown | append . }}{{ end }}
@@ -84,6 +91,8 @@
 {{- end }}
 
 {{- partial "deals/home-strip.html" . }}
+
+{{- partial "home-section.html" (dict "title" "Most Read" "more" "" "pages" $popular) }}
 
 {{- partial "home-section.html" (dict "title" "More Posts" "more" "/posts/" "pages" $more) }}
 
