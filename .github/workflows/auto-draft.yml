@@ -17,12 +17,27 @@ jobs:
       - name: Check out site
         uses: actions/checkout@v4
 
+      # A topic only leaves topics.txt when its PR merges, so a draft still waiting for
+      # review would get written again. Scheduled runs skip until it's merged or closed;
+      # a manual run (workflow_dispatch) always drafts.
+      - name: Skip if a draft is waiting for review
+        id: wait
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --json headRefName \
+                --jq '[.[] | select(.headRefName | startswith("auto/"))] | length')
+          echo "open=$n" >> "$GITHUB_OUTPUT"
+          if [ "$n" != "0" ]; then echo "::notice::$n auto-draft PR(s) still open; skipping this run."; fi
+
       - name: Set up Python
+        if: steps.wait.outputs.open == '0' || github.event_name == 'workflow_dispatch'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Install dependencies
+        if: steps.wait.outputs.open == '0' || github.event_name == 'workflow_dispatch'
         run: pip install anthropic requests pillow
 
       - name: Skip if a draft is already waiting for review
@@ -35,6 +50,7 @@ jobs:
           if [ "$n" != "0" ]; then echo "An auto-draft is still open; not writing another one on the same topic list."; fi
 
       - name: Research, write, and fetch cover image
+        if: steps.wait.outputs.open == '0' || github.event_name == 'workflow_dispatch'
         if: steps.pending.outputs.open == '0'
         id: gen
         env:
@@ -43,6 +59,7 @@ jobs:
         run: python scripts/auto_post.py
 
       - name: Open pull request for review
+        if: steps.wait.outputs.open == '0' || github.event_name == 'workflow_dispatch'
         if: steps.pending.outputs.open == '0' && steps.gen.outputs.skip != 'true'
         uses: peter-evans/create-pull-request@v7
         with:
