@@ -25,7 +25,17 @@ jobs:
       - name: Install dependencies
         run: pip install anthropic requests pillow
 
+      - name: Skip if a draft is already waiting for review
+        id: pending
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh pr list -R "${{ github.repository }}" --state open --json headRefName -q '[.[] | select(.headRefName | startswith("auto/"))] | length')
+          echo "open=$n" >> "$GITHUB_OUTPUT"
+          if [ "$n" != "0" ]; then echo "An auto-draft is still open; not writing another one on the same topic list."; fi
+
       - name: Research, write, and fetch cover image
+        if: steps.pending.outputs.open == '0'
         id: gen
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -33,7 +43,7 @@ jobs:
         run: python scripts/auto_post.py
 
       - name: Open pull request for review
-        if: steps.gen.outputs.skip != 'true'
+        if: steps.pending.outputs.open == '0' && steps.gen.outputs.skip != 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: auto/${{ steps.gen.outputs.slug }}

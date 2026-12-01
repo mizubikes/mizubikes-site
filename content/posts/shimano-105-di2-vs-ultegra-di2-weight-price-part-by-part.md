@@ -7,8 +7,8 @@ categories: ["Road"]
 tags: ["Shimano", "105 Di2", "Ultegra Di2", "groupsets", "road bike"]
 cover:
   image: "/images/shimano-105-di2-vs-ultegra-di2-weight-price-part-by-part-cover.webp"
-  alt: "Close-up of a road bike rear derailleur and cassette"
-  caption: "Photo: markusspiske / Pixabay"
+  alt: "Shimano 105 Di2 groupset next to a Shimano Ultegra Di2 groupset"
+  caption: "105 Di2 (left) and Ultegra Di2 (right). Photos: Shimano"
   relative: false
 draft: false
 ---
