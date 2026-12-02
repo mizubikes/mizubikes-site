@@ -1431,7 +1431,7 @@
  },
  "btd:dbqsr": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-01",
   "low": 42.0
  },
  "btd:fiagk": {
@@ -1501,7 +1501,7 @@
  },
  "btd:fifr1": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-01",
   "low": 172.49
  },
  "btd:fifr3": {
@@ -7247,7 +7247,7 @@
  },
  "btd:shfhs": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-01",
   "low": 21.0
  },
  "btd:shfqe": {
@@ -12542,7 +12542,7 @@
  "contender:9271140876533": {
   "first": "2026-11-16",
   "last": "2026-12-01",
-  "low": 3749.99,
+  "low": 3249.99,
   "seed": true
  },
  "contender:9271263592693": {
@@ -12995,7 +12995,7 @@
  "contender:9369918439669": {
   "first": "2026-11-16",
   "last": "2026-12-01",
-  "low": 7224.99
+  "low": 5524.99
  },
  "contender:9388514574581": {
   "first": "2026-11-16",
@@ -13151,8 +13151,8 @@
   "info": {
    "brand": "Scott",
    "category": "bikes",
-   "pct": 0.325,
-   "price": 8099.99,
+   "pct": 0.4,
+   "price": 7199.99,
    "sponsored": false,
    "store": "contender",
    "store_name": "Contender Bicycles",
@@ -13162,7 +13162,7 @@
    "was": 11999.99
   },
   "last": "2026-12-01",
-  "low": 8099.99,
+  "low": 7199.99,
   "seed": true
  },
  "contender:9448488173813": {
@@ -13295,7 +13295,7 @@
  "contender:9507587031285": {
   "first": "2026-11-16",
   "last": "2026-12-01",
-  "low": 3994.99
+  "low": 3524.99
  },
  "contender:9507685400821": {
   "first": "2026-11-16",
@@ -13499,6 +13499,11 @@
   "last": "2026-12-01",
   "low": 55.99
  },
+ "contender:9542046122229": {
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "low": 1959.99
+ },
  "contender:9542046187765": {
   "first": "2026-11-16",
   "last": "2026-12-01",
@@ -13513,7 +13518,7 @@
  "contender:9542046679285": {
   "first": "2026-11-16",
   "last": "2026-12-01",
-  "low": 1359.99,
+  "low": 1189.99,
   "seed": true
  },
  "contender:9562479165685": {
@@ -13534,6 +13539,19 @@
  },
  "contender:9564025192693": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Scott",
+   "category": "framesets",
+   "pct": 0.3,
+   "price": 1959.99,
+   "sponsored": false,
+   "store": "contender",
+   "store_name": "Contender Bicycles",
+   "title": "Addict Gravel RC HMX Frameset 2026",
+   "url": "https://contenderbicycles.com/products/scott-addict-gravel-rc-hmx-frameset-2026?variant=47857264197877",
+   "variant": "Carbon Black / M",
+   "was": 2799.99
+  },
   "last": "2026-12-01",
   "low": 1959.99,
   "seed": true
@@ -13824,7 +13842,7 @@
  "contender:9706596892917": {
   "first": "2026-11-16",
   "last": "2026-12-01",
-  "low": 3999.99,
+  "low": 3499.99,
   "seed": true
  },
  "contender:9712036446453": {
@@ -18876,7 +18894,7 @@
    "variant": "Black / 700 x 26",
    "was": 89.99
   },
-  "last": "2026-11-26",
+  "last": "2026-12-01",
   "low": 28.97
  },
  "incycle:7785048801411": {
@@ -20032,8 +20050,8 @@
   "info": {
    "brand": "OneUp",
    "category": "suspension",
-   "pct": 0.25,
-   "price": 202.49,
+   "pct": 0.475,
+   "price": 141.74,
    "sponsored": false,
    "store": "incycle",
    "store_name": "inCycle",
@@ -20060,7 +20078,7 @@
    "variant": "",
    "was": 39.99
   },
-  "last": "2026-11-29",
+  "last": "2026-12-01",
   "low": 22.39
  },
  "incycle:8203933941891": {
@@ -20288,8 +20306,8 @@
    "store": "incycle",
    "store_name": "inCycle",
    "title": "Stumpjumper 15 Öhlins Coil (2025)",
-   "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-ohlins-edition?variant=44549931008131",
-   "variant": "Satin Copper Speckle / Satin Silver Dust / S6",
+   "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-ohlins-edition?variant=44549931237507",
+   "variant": "Satin Copper Speckle / Satin Silver Dust / S3",
    "was": 7999.99
   },
   "last": "2026-12-01",
@@ -20337,8 +20355,8 @@
   "info": {
    "brand": "Specialized",
    "category": "framesets",
-   "pct": 0.4,
-   "price": 1259.97,
+   "pct": 0.19,
+   "price": 1699.99,
    "sponsored": false,
    "store": "incycle",
    "store_name": "inCycle",
@@ -23952,7 +23970,7 @@
  },
  "mikes-bikes:6867816513605": {
   "first": "2026-11-16",
-  "last": "2026-11-29",
+  "last": "2026-12-01",
   "low": 2398.95
  },
  "mikes-bikes:6867974619205": {
@@ -26503,6 +26521,11 @@
   "last": "2026-11-29",
   "low": 1599.0
  },
+ "mikes-bikes:8393141092421": {
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "low": 52.99
+ },
  "obed:10385040375983": {
   "first": "2026-11-21",
   "last": "2026-11-21",
@@ -26512,6 +26535,11 @@
   "first": "2026-11-27",
   "last": "2026-11-27",
   "low": 135.0
+ },
+ "obed:10402434678959": {
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "low": 80.0
  },
  "obed:7201650475183": {
   "first": "2026-11-19",
@@ -26608,6 +26636,24 @@
    "store_name": "OneUp Components",
    "title": "EDC Lite Tool",
    "url": "https://www.oneupcomponents.com/products/edc-lite-tool?variant=32868656087137",
+   "variant": "Black",
+   "was": 39.99
+  },
+  "last": "2026-12-01",
+  "low": 23.99
+ },
+ "oneup:6560945864801": {
+  "first": "2026-12-01",
+  "info": {
+   "brand": "OneUp Components",
+   "category": "accessories",
+   "pct": 0.4,
+   "price": 23.99,
+   "sponsored": false,
+   "store": "oneup",
+   "store_name": "OneUp Components",
+   "title": "EDC Threadless Carrier",
+   "url": "https://www.oneupcomponents.com/products/edc-v2-threadless-carrier?variant=39308427624545",
    "variant": "Black",
    "was": 39.99
   },
@@ -27326,7 +27372,7 @@
  },
  "pearl-izumi:6950238388395": {
   "first": "2026-11-16",
-  "last": "2026-11-30",
+  "last": "2026-12-01",
   "low": 58.65
  },
  "pearl-izumi:6950247301291": {
@@ -27665,7 +27711,7 @@
  "pearl-izumi:7382468427947": {
   "first": "2026-11-16",
   "last": "2026-12-01",
-  "low": 29.75
+  "low": 21.0
  },
  "pearl-izumi:7382468460715": {
   "first": "2026-11-16",
@@ -27850,6 +27896,11 @@
   "last": "2026-11-25",
   "low": 24.75
  },
+ "pearl-izumi:7557659689131": {
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "low": 21.0
+ },
  "pearl-izumi:7557660180651": {
   "first": "2026-11-16",
   "last": "2026-12-01",
@@ -27950,6 +28001,11 @@
   "last": "2026-12-01",
   "low": 119.0
  },
+ "pearl-izumi:7696316924075": {
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "low": 20.0
+ },
  "pearl-izumi:7706802421931": {
   "first": "2026-11-23",
   "last": "2026-11-23",
@@ -28002,7 +28058,7 @@
  },
  "pearl-izumi:7872068288683": {
   "first": "2026-11-16",
-  "last": "2026-11-25",
+  "last": "2026-12-01",
   "low": 20.25
  },
  "pearl-izumi:7872068354219": {
@@ -28033,7 +28089,7 @@
  "pearl-izumi:7872068649131": {
   "first": "2026-11-16",
   "last": "2026-12-01",
-  "low": 49.0
+  "low": 21.0
  },
  "pearl-izumi:7872068681899": {
   "first": "2026-11-16",
@@ -32136,6 +32192,19 @@
  },
  "planet-cyclery:8043755045036": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Maxxis",
+   "category": "tires",
+   "pct": 0.183,
+   "price": 84.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Minion DHR II 27.5\" Folding MTB Tire - WT Wide Trail - EXOplus",
+   "url": "https://www.planetcyclery.com/products/maxxis-minion-dhr-ii-27-5-folding-mtb-tire-wt-wide-trail-exoplus?variant=43768271306924",
+   "variant": "Black / 2.4\" / TPI 120 - (3C) MaxxGrip - (WT) Wide Trail Casing - (EXO+)",
+   "was": 104.0
+  },
   "last": "2026-12-01",
   "low": 84.99
  },
@@ -32489,6 +32558,19 @@
  },
  "planet-cyclery:8043802099884": {
   "first": "2026-11-23",
+  "info": {
+   "brand": "Continental",
+   "category": "tires",
+   "pct": 0.2,
+   "price": 79.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Grand Prix 5000 700c Folding Road Tire",
+   "url": "https://www.planetcyclery.com/products/continental-grand-prix-5000-700c-folding-road-tire?variant=43768360894636",
+   "variant": "Black / 32c",
+   "was": 99.95
+  },
   "last": "2026-12-01",
   "low": 79.99
  },
@@ -32677,6 +32759,19 @@
  },
  "planet-cyclery:8043837128876": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Muc-Off",
+   "category": "tools",
+   "pct": 0.25,
+   "price": 37.49,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Ludicrous AF Bike Chain Race Lube",
+   "url": "https://www.planetcyclery.com/products/muc-off-ludicrous-af-bike-chain-race-lube?variant=43768414765228",
+   "variant": "Black - Pink / 50ml Drip",
+   "was": 49.99
+  },
   "last": "2026-12-01",
   "low": 37.49
  },
@@ -33197,6 +33292,19 @@
  },
  "planet-cyclery:8043861377196": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Muc-Off",
+   "category": "tools",
+   "pct": 0.25,
+   "price": 22.49,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Punk Powder Bike Cleaner",
+   "url": "https://www.planetcyclery.com/products/muc-off-punk-powder-bike-cleaner?variant=43768499536044",
+   "variant": "Pink / 4 Pack",
+   "was": 29.99
+  },
   "last": "2026-12-01",
   "low": 22.49,
   "seed": true
@@ -34577,6 +34685,11 @@
   "last": "2026-11-18",
   "low": 359.99,
   "seed": true
+ },
+ "planet-cyclery:8044205080748": {
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "low": 99.99
  },
  "planet-cyclery:8044205539500": {
   "first": "2026-11-16",
@@ -38608,6 +38721,19 @@
  },
  "planet-cyclery:8044639092908": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Muc-Off",
+   "category": "tools",
+   "pct": 0.25,
+   "price": 29.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Airmach Mini Pump - Black-Pink",
+   "url": "https://www.planetcyclery.com/products/muc-off-airmach-mini-pump-black-pink?variant=43770418364588",
+   "variant": "Black - Pink",
+   "was": 40.0
+  },
   "last": "2026-12-01",
   "low": 29.99,
   "seed": true
@@ -39058,6 +39184,19 @@
  },
  "planet-cyclery:8044666552492": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Muc-Off",
+   "category": "tools",
+   "pct": 0.25,
+   "price": 23.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Anti-Seize Copper Compound",
+   "url": "https://www.planetcyclery.com/products/muc-off-anti-seize-copper-compound?variant=43770509557932",
+   "variant": "450g Tub",
+   "was": 31.99
+  },
   "last": "2026-12-01",
   "low": 23.99,
   "seed": true
@@ -42236,7 +42375,7 @@
  },
  "planet-cyclery:8278811050156": {
   "first": "2026-11-16",
-  "last": "2026-11-23",
+  "last": "2026-12-01",
   "low": 147.0,
   "seed": true
  },
@@ -47184,6 +47323,24 @@
   "last": "2026-12-01",
   "low": 21.95
  },
+ "sierra-bicycle-supply:9996282003704": {
+  "first": "2026-12-01",
+  "info": {
+   "brand": "Wahoo Fitness",
+   "category": "electronics",
+   "pct": 0.183,
+   "price": 379.99,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "Elemnt Roam 3 GPS Cycling Computer",
+   "url": "https://shopbikesupply.com/products/elemnt-roam-3-gps-cycling-computer?variant=49654853435640",
+   "variant": "",
+   "was": 464.99
+  },
+  "last": "2026-12-01",
+  "low": 379.99
+ },
  "sierra-bicycle-supply:9996282102008": {
   "first": "2026-11-28",
   "last": "2026-12-01",
@@ -47191,6 +47348,19 @@
  },
  "sierra-bicycle-supply:9996282462456": {
   "first": "2026-11-27",
+  "info": {
+   "brand": "Wahoo Fitness",
+   "category": "electronics",
+   "pct": 0.2,
+   "price": 279.99,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "Elemnt Bolt 3 GPS Cycling Computer",
+   "url": "https://shopbikesupply.com/products/elemnt-bolt-3-gps-cycling-computer?variant=49654853959928",
+   "variant": "",
+   "was": 349.99
+  },
   "last": "2026-12-01",
   "low": 279.99
  },
@@ -47307,8 +47477,8 @@
   "info": {
    "brand": "Silca",
    "category": "tools",
-   "pct": 0.354,
-   "price": 64.0,
+   "pct": 0.253,
+   "price": 74.0,
    "sponsored": false,
    "store": "silca",
    "store_name": "Silca",
@@ -47764,15 +47934,15 @@
   "info": {
    "brand": "Silca",
    "category": "tools",
-   "pct": 0.202,
-   "price": 87.0,
+   "pct": 0.151,
+   "price": 135.0,
    "sponsored": false,
    "store": "silca",
    "store_name": "Silca",
    "title": "Pre-Waxed Race Chain",
-   "url": "https://silca.cc/products/pre-waxed-race-chain?variant=39622233522274",
-   "variant": "SHIMANO DURA-ACE 11S",
-   "was": 109.0
+   "url": "https://silca.cc/products/pre-waxed-race-chain?variant=40367740551266",
+   "variant": "SRAM XX1 Eagle 12s Gold",
+   "was": 159.0
   },
   "last": "2026-12-01",
   "low": 87.0
@@ -47913,8 +48083,8 @@
   "info": {
    "brand": "Silca",
    "category": "accessories",
-   "pct": 0.505,
-   "price": 49.0,
+   "pct": 0.354,
+   "price": 64.0,
    "sponsored": false,
    "store": "silca",
    "store_name": "Silca",
@@ -48261,8 +48431,8 @@
   "info": {
    "brand": "Silca",
    "category": "tools",
-   "pct": 0.497,
-   "price": 83.0,
+   "pct": 0.248,
+   "price": 124.0,
    "sponsored": false,
    "store": "silca",
    "store_name": "Silca",
@@ -48315,8 +48485,8 @@
   "info": {
    "brand": "Silca",
    "category": "tools",
-   "pct": 0.249,
-   "price": 139.0,
+   "pct": 0.2,
+   "price": 148.0,
    "sponsored": false,
    "store": "silca",
    "store_name": "Silca",
@@ -48350,7 +48520,7 @@
  },
  "specialized:1000127574": {
   "first": "2026-11-17",
-  "last": "2026-11-23",
+  "last": "2026-12-01",
   "low": 99.99
  },
  "specialized:1000135004": {
@@ -48413,7 +48583,7 @@
  },
  "specialized:1000232634": {
   "first": "2026-11-17",
-  "last": "2026-11-27",
+  "last": "2026-12-01",
   "low": 69.99
  },
  "specialized:1000233947": {
@@ -48468,7 +48638,7 @@
  },
  "specialized:199872": {
   "first": "2026-11-25",
-  "last": "2026-11-28",
+  "last": "2026-12-01",
   "low": 1994.99
  },
  "specialized:200598": {
@@ -48695,8 +48865,8 @@
   "info": {
    "brand": "Specialized",
    "category": "framesets",
-   "pct": 0.4,
-   "price": 1259.99,
+   "pct": 0.19,
+   "price": 1699.99,
    "sponsored": false,
    "store": "specialized",
    "store_name": "Specialized",
@@ -49568,6 +49738,19 @@
  },
  "the-lost-co:1398863757412": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "OneUp Components",
+   "category": "tools",
+   "pct": 0.2,
+   "price": 31.99,
+   "sponsored": false,
+   "store": "the-lost-co",
+   "store_name": "The Lost Co",
+   "title": "EDC Plug & Pliers Kit",
+   "url": "https://www.thelostco.com/products/oneup-components-edc-plug-pliers-kit?variant=12516449091684",
+   "variant": "",
+   "was": 39.99
+  },
   "last": "2026-12-01",
   "low": 31.99,
   "seed": true
@@ -49835,8 +50018,8 @@
    "store": "the-lost-co",
    "store_name": "The Lost Co",
    "title": "EDC Threadless Carrier",
-   "url": "https://www.thelostco.com/products/oneup-components-edc-threadless-carrier?variant=32604050784337",
-   "variant": "Blue",
+   "url": "https://www.thelostco.com/products/oneup-components-edc-threadless-carrier?variant=39569247469766",
+   "variant": "Gold",
    "was": 39.99
   },
   "last": "2026-12-01",
@@ -51553,6 +51736,11 @@
   "first": "2026-11-28",
   "last": "2026-12-01",
   "low": 96.41
+ },
+ "the-lost-co:8855744577734": {
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "low": 71.4
  },
  "the-lost-co:8856458264774": {
   "first": "2026-11-16",
