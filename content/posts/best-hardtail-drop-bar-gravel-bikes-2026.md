@@ -44,7 +44,7 @@ The same logic applies to bikepacking, mixed-terrain endurance events, and anyon
 
 The platform we built around here at Mizu. The Scalpel HT is a lightweight XC race hardtail with modern geometry — long reach, low stack, slack head angle — that translates well to drop bar use. It runs 29x2.2" tires with room to spare, has UDH compatibility for SRAM Transmission, and the rigid fork swap opens up the weight and handling further.
 
-The key advantages: you're starting with a frame engineered for efficiency and low weight, and you're adding versatility through component choices. Run 2.2" Race Kings for Leadville-style events, or 700x47mm gravel tires for mixed-surface touring. The Scalpel HT does both.
+The key advantages: you're starting with a frame engineered for efficiency and low weight, and you're adding versatility through component choices. Run 2.2" [Continental Race Kings](https://www.amazon.com/s?k=Continental+Race+King+29x2.2+ProTection&tag=mizubikes-web-20) for Leadville-style events, or 700x47mm gravel tires for mixed-surface touring. The Scalpel HT does both.
 
 **Tire clearance:** Up to 29x2.4" (suspension fork) / 29x2.2"+ (rigid fork)
 **Geometry:** Modern XC, long reach, low stack
@@ -138,3 +138,5 @@ The one thing that's clear: this isn't a niche experiment anymore. Drop bar moun
 *Building your own drop bar hardtail? Check out our [Cannondale Scalpel HT gravel build](/hardtail-gravel-bike-dropbar-conversion/) for the full parts list and process.*
 
 Prefer to build one yourself? Here's my [Cannondale Scalpel HT hardtail gravel conversion with Garbaruk's 10-52](/posts/mtb-to-gravel-garbaruk-10-52/), the [drop bar conversion parts list](/hardtail-gravel-bike-dropbar-conversion/), and what happened when I [put 2.35" MTB tires on it](/posts/2-35-mtb-tires-drop-bar-gravel-bike/). If you're thinking even bigger, here's why [32-inch wheels make more sense for gravel than XC](/posts/32-inch-wheels-gravel-not-xc/).
+
+*Mizubikes may earn a commission from links in this post.*

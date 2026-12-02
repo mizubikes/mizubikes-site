@@ -125,6 +125,8 @@ Frames marked **XPLR** are confirmed compatible with SRAM's Full Mount 13-speed 
 
 Several big gravel launches came after May, and they weren't on the Bike Finder when this list was made: the [third-generation Canyon Grail](/posts/canyon-grail-2027-launch/) (September 2026), the [Specialized Crux 5](/posts/specialized-crux-5-2026/), and Ridley's Kanzo Fast 2.0. All three are 1x-only frames built around wide tires. Confirm UDH and XPLR compatibility on SRAM's Bike Finder or the brand's spec sheet before you buy. The [2026 gravel tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/) covers the tire side of the decision.
 
+If your frame is on the list and you're going 13-speed, the two parts that make it work are the [SRAM Force AXS XPLR rear derailleur](https://amzn.to/4r7suZV), which bolts straight to the UDH dropout with no hanger, and the [XG-1371 XPLR 10-46 cassette](https://amzn.to/4xO86iQ). If you're running a regular hanger-mount derailleur on a UDH frame instead, a spare hanger is cheap insurance. Wolf Tooth makes a [Universal Derailleur Hanger](https://www.amazon.com/s?k=Wolf+Tooth+Universal+Derailleur+Hanger+UDH&tag=mizubikes-web-20) that fits any UDH frame.
+
 If you've already built one of these up, here's mine for reference: a [13-speed Force XPLR 1x road build](/posts/cannondale-supersix-evo-2026-xplr-1x-build/) and a [hardtail gravel conversion with Garbaruk's 10-52](/posts/mtb-to-gravel-garbaruk-10-52/).
 
 ## FAQ
@@ -136,3 +138,5 @@ If you've already built one of these up, here's mine for reference: a [13-speed 
 **How do I check if a frame has UDH?** Use [SRAM's Bike Finder](https://bikefinder.sram.com/?technology=UDH&rideType=Gravel&sort=Featured&sortOrder=asc&site=Road) with the UDH filter, or the frame maker's spec sheet. On a used bike, match the exact model year, since several frames changed dropouts partway through a generation.
 
 *This list was last updated May 2026. SRAM's Bike Finder is the authoritative source — [check it directly](https://bikefinder.sram.com/?technology=UDH&rideType=Gravel&sort=Featured&sortOrder=asc&site=Road) for the most current information.*
+
+*Mizubikes may earn a commission from links in this post.*

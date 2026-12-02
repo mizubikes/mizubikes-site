@@ -67,7 +67,7 @@ If you're going to use a Crux 5 as a road bike, the setup is simple, and almost 
 
 **Get a second wheelset.** This is the whole trick. Keep your gravel wheels set up tubeless with gravel tires, and put road tires on a second set so you can switch in a few minutes. Match the rotor sizes and cassette spacing between the two sets so the brakes and shifting don't need adjusting every time you swap.
 
-**Run 28 to 32mm road tires.** The 55mm clearance doesn't force you into big tires. A 28 or 30mm road tire fits like it would on any road frame, and on rough roads a 32mm is faster and more comfortable than it sounds.
+**Run 28 to 32mm road tires.** The 55mm clearance doesn't force you into big tires. A 28 or 30mm road tire fits like it would on any road frame, and on rough roads a 32mm is faster and more comfortable than it sounds. The [Continental Grand Prix 5000 S TR](https://www.amazon.com/s?k=Continental+Grand+Prix+5000+S+TR+700x30&tag=mizubikes-web-20) is the default pick here: it comes in 28, 30 and 32mm, sets up tubeless, and is one of the fastest-rolling road tires you can buy.
 
 **Gear it for the road.** The Crux 5 is 1x only, but it takes up to a 52T chainring. A bigger ring for road days gives you a top gear that keeps up in fast group rides, at the cost of a harder bottom gear. If your road rides include long climbs, keep the smaller ring and accept spinning out on descents.
 
@@ -96,3 +96,5 @@ For a lot of riders, the honest answer might be: one Crux 5, two wheelsets, and 
 Specialized has since launched the [Tarmac SL9](/posts/specialized-tarmac-sl9-launch/). Its claimed frame weight is 687g, 2g heavier than the SL8, and tire clearance is still 32mm. So the gap between the Crux 5 and the newest Tarmac is the same roughly 100g, and the Crux still clears tires more than 20mm wider. The SL9 is a better crit and road race bike. As a do-everything bike, the Crux 5 argument hasn't changed.
 
 If you go the one-bike route, the 1x gearing is the real tradeoff, and I break down what you give up in [1x vs 2x road gearing with 13-speed SRAM XPLR](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/). For the full Crux 5 spec and build breakdown, see [Specialized Crux 5: The Gravel Race Bike Goes Full Aero](/posts/specialized-crux-5-2026/). And if the second wheelset is the plan, [ENVE G SES vs Zipp 303 XPLR](/posts/enve-g-ses-vs-zipp-303-xplr-gravel-wheels/) covers the gravel side, and [whether the Zipp 454 NSW is still worth it](/posts/zipp-454-nsw-still-worth-it/) covers road wheels.
+
+*Mizubikes may earn a commission from links in this post.*

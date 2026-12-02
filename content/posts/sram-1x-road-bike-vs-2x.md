@@ -71,4 +71,8 @@ Where XPLR makes sense is if your riding doesn't demand sustained high-speed fla
 
 What Vingegaard is doing is interesting to watch. It's also purpose-built for a flat stage at race pace, swapped off the bike before the mountains. The XPLR version is the one that makes sense for the rest of us — but only on the right bike.
 
+If your frame has UDH, the two parts that make the XPLR setup work are the [SRAM Force AXS XPLR rear derailleur](https://amzn.to/4r7suZV) and the [XG-1371 XPLR 10-46 cassette](https://amzn.to/4xO86iQ).
+
 I ended up building one: my [SuperSix Evo with 13-speed Force XPLR 1x](/posts/cannondale-supersix-evo-2026-xplr-1x-build/). The cog-by-cog comparison is in [1x vs 2x Road Gearing: What You Actually Give Up](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/), and [check your dropout](/posts/udh-sram-1x13-gravel-frame-compatibility/) before you buy a Full Mount derailleur.
+
+*Mizubikes may earn a commission from links in this post.*
