@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 {{- if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) }}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name='impact-site-verification' value='06230b09-59b9-4327-9232-fc062ca03a9b'>
 {{- else }}
 <meta name="robots" content="noindex, nofollow">
 {{- end }}
