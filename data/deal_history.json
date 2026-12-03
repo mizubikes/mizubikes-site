@@ -10236,8 +10236,8 @@
    "store": "contender",
    "store_name": "Contender Bicycles",
    "title": "WIDE Frameset",
-   "url": "https://contenderbicycles.com/products/open-wide-frameset?variant=37272021467304",
-   "variant": "Ready To Paint / S",
+   "url": "https://contenderbicycles.com/products/open-wide-frameset?variant=37272021598376",
+   "variant": "Ready To Paint / L",
    "was": 3500.0
   },
   "last": "2026-12-03",
@@ -10967,7 +10967,7 @@
  },
  "contender:7999425478901": {
   "first": "2026-11-16",
-  "last": "2026-11-29",
+  "last": "2026-12-03",
   "low": 3463.95
  },
  "contender:8023870701813": {
@@ -11621,7 +11621,7 @@
  },
  "contender:8743881834741": {
   "first": "2026-11-16",
-  "last": "2026-11-29",
+  "last": "2026-12-03",
   "low": 4723.95
  },
  "contender:8744089256181": {
@@ -11632,12 +11632,12 @@
  },
  "contender:8744938471669": {
   "first": "2026-11-16",
-  "last": "2026-11-29",
+  "last": "2026-12-03",
   "low": 2833.95
  },
  "contender:8748723929333": {
   "first": "2026-11-16",
-  "last": "2026-11-29",
+  "last": "2026-12-03",
   "low": 4172.96,
   "seed": true
  },
@@ -17255,8 +17255,8 @@
   "info": {
    "brand": "RockShox",
    "category": "suspension",
-   "pct": 0.25,
-   "price": 450.0,
+   "pct": 0.333,
+   "price": 400.0,
    "sponsored": false,
    "store": "fanatik",
    "store_name": "Fanatik Bike Co",
@@ -17266,7 +17266,7 @@
    "was": 600.0
   },
   "last": "2026-12-03",
-  "low": 450.0,
+  "low": 400.0,
   "seed": true
  },
  "fanatik:7648321404974": {
@@ -17622,6 +17622,24 @@
   },
   "last": "2026-12-03",
   "low": 174.5
+ },
+ "hunt:15635461341218": {
+  "first": "2026-12-03",
+  "info": {
+   "brand": "Hunt",
+   "category": "wheels",
+   "pct": 0.25,
+   "price": 561.75,
+   "sponsored": false,
+   "store": "hunt",
+   "store_name": "Hunt Bike Wheels",
+   "title": "Enduro V3 MTB Mullet Wheelset | Previous Model IC483",
+   "url": "https://us.huntbikewheels.com/products/hunt-enduro-v3-mtb-mullet-wheelset-previous-model-ic483?variant=69958819020834",
+   "variant": "29\"F/27.5\"R Mullet (6-Bolt) / SRAM XD / Boost",
+   "was": 749.0
+  },
+  "last": "2026-12-03",
+  "low": 561.75
  },
  "hunt:15679087149090": {
   "first": "2026-12-01",
@@ -18103,7 +18121,7 @@
  },
  "incycle:6729737470083": {
   "first": "2026-11-24",
-  "last": "2026-12-02",
+  "last": "2026-12-03",
   "low": 1999.97
  },
  "incycle:6729738059907": {
@@ -23210,6 +23228,19 @@
  },
  "mikes-bikes:6637802520645": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Fizik",
+   "category": "cockpit",
+   "pct": 0.344,
+   "price": 114.77,
+   "sponsored": false,
+   "store": "mikes-bikes",
+   "store_name": "Mike's Bikes",
+   "title": "Vento Argo R3 Saddle",
+   "url": "https://mikesbikes.com/products/fizik-vento-argo-r3-saddle?variant=39522243313733",
+   "variant": "Black / 140mm",
+   "was": 174.99
+  },
   "last": "2026-12-03",
   "low": 114.77
  },
@@ -24026,6 +24057,11 @@
   "first": "2026-11-16",
   "last": "2026-12-03",
   "low": 162.77
+ },
+ "mikes-bikes:6867815628869": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 1038.95
  },
  "mikes-bikes:6867816513605": {
   "first": "2026-11-16",
@@ -26433,8 +26469,8 @@
    "store": "mikes-bikes",
    "store_name": "Mike's Bikes",
    "title": "Habit Neo 2",
-   "url": "https://mikesbikes.com/products/cannondale-habit-neo-2-2026?variant=45163834343493",
-   "variant": "Tiger Eye / Medium",
+   "url": "https://mikesbikes.com/products/cannondale-habit-neo-2-2026?variant=45163834376261",
+   "variant": "Tiger Eye / Large",
    "was": 8998.99
   },
   "last": "2026-12-03",
@@ -26586,6 +26622,11 @@
   "first": "2026-12-01",
   "last": "2026-12-03",
   "low": 80.0
+ },
+ "obed:10408432402607": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 50.0
  },
  "obed:7201650475183": {
   "first": "2026-11-19",
@@ -27926,6 +27967,11 @@
   "first": "2026-11-16",
   "last": "2026-12-01",
   "low": 38.5
+ },
+ "pearl-izumi:7557658804395": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 48.0
  },
  "pearl-izumi:7557658837163": {
   "first": "2026-11-16",
@@ -31700,6 +31746,19 @@
  },
  "planet-cyclery:8043629215916": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Ergon",
+   "category": "cockpit",
+   "pct": 0.2,
+   "price": 53.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "GP3 Grips - Black",
+   "url": "https://www.planetcyclery.com/products/ergon-gp3-grips-black?variant=43768030134444",
+   "variant": "Black / Large / Gripshift",
+   "was": 67.45
+  },
   "last": "2026-12-03",
   "low": 53.99
  },
@@ -34904,6 +34963,19 @@
  },
  "planet-cyclery:8044216418476": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Cane Creek",
+   "category": "cockpit",
+   "pct": 0.208,
+   "price": 41.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "40 Series ISCC Headset - Black",
+   "url": "https://www.planetcyclery.com/products/cane-creek-40-series-iscc-headset-black?variant=43769138512044",
+   "variant": "Black / 1\" - Short Cover",
+   "was": 52.99
+  },
   "last": "2026-12-03",
   "low": 41.99
  },
@@ -38813,8 +38885,8 @@
    "store": "planet-cyclery",
    "store_name": "Planet Cyclery",
    "title": "Dropper Post V3 - 210mm",
-   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-210mm?variant=43770418397356",
-   "variant": "Black / 30.9mm - 545mm / 210mm Drop",
+   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-210mm?variant=43770418430124",
+   "variant": "Black / 31.6mm - 545mm / 210mm Drop",
    "was": 269.99
   },
   "last": "2026-12-03",
@@ -39395,6 +39467,24 @@
   "last": "2026-12-03",
   "low": 59.99,
   "seed": true
+ },
+ "planet-cyclery:8044681822380": {
+  "first": "2026-12-03",
+  "info": {
+   "brand": "Fox Suspension",
+   "category": "suspension",
+   "pct": 0.652,
+   "price": 399.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "38 Float 170 Performance 29 Kabolt 110 - Black-Green Logo - OE",
+   "url": "https://www.planetcyclery.com/products/fox-suspension-38-float-170-performance-29-kabolt-110-black-green-logo-oe?variant=43770541179052",
+   "variant": "Black - Green Decals / GRIP - 44mm Rake",
+   "was": 1149.0
+  },
+  "last": "2026-12-03",
+  "low": 399.99
  },
  "planet-cyclery:8044682248364": {
   "first": "2026-11-16",
@@ -43316,7 +43406,7 @@
  },
  "planet-cyclery:8475974860972": {
   "first": "2026-11-16",
-  "last": "2026-11-23",
+  "last": "2026-12-03",
   "low": 64.99,
   "seed": true
  },
@@ -45989,6 +46079,19 @@
  },
  "sierra-bicycle-supply:9190861308152": {
   "first": "2026-12-03",
+  "info": {
+   "brand": "Specialized",
+   "category": "bikes",
+   "pct": 0.3,
+   "price": 3499.99,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "Turbo Vado 5.0",
+   "url": "https://shopbikesupply.com/products/turbo-vado-5-3?variant=46748103934200",
+   "variant": "White Mountains / Black Reflecitve / XL",
+   "was": 5000.0
+  },
   "last": "2026-12-03",
   "low": 3499.99
  },
@@ -46071,15 +46174,50 @@
   "last": "2026-12-03",
   "low": 21.95
  },
+ "sierra-bicycle-supply:9195557257464": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 112.0
+ },
+ "sierra-bicycle-supply:9195560501496": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 96.0
+ },
+ "sierra-bicycle-supply:9195560993016": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 42.4
+ },
  "sierra-bicycle-supply:9195566268664": {
   "first": "2026-11-21",
   "last": "2026-12-03",
   "low": 21.95
  },
+ "sierra-bicycle-supply:9195568201976": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 260.0
+ },
+ "sierra-bicycle-supply:9195571052792": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 84.0
+ },
  "sierra-bicycle-supply:9195576164600": {
   "first": "2026-11-21",
   "last": "2026-12-03",
   "low": 21.95
+ },
+ "sierra-bicycle-supply:9195580162296": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 66.4
+ },
+ "sierra-bicycle-supply:9195591041272": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 56.0
  },
  "sierra-bicycle-supply:9195658838264": {
   "first": "2026-11-21",
@@ -46585,6 +46723,19 @@
  },
  "sierra-bicycle-supply:9241453396216": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Lezyne",
+   "category": "cockpit",
+   "pct": 0.286,
+   "price": 49.99,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "M-Caddy Seat Bag",
+   "url": "https://shopbikesupply.com/products/m-caddy-seat-bag?variant=48822384492792",
+   "variant": "M-Caddy Seat Bag Tubeless Kit - Black",
+   "was": 69.99
+  },
   "last": "2026-12-03",
   "low": 49.99
  },
@@ -46793,7 +46944,7 @@
    "sponsored": false,
    "store": "sierra-bicycle-supply",
    "store_name": "Sierra Bicycle Supply",
-   "title": "Dissector",
+   "title": "Dissector MTB Tire",
    "url": "https://shopbikesupply.com/products/dissector-tire?variant=47724173394168",
    "variant": "Dissector, Tire, 27.5''x2.60, Folding, Tubeless Ready, 3C Maxx Terra, EXO, 60TPI, Black",
    "was": 104.0
@@ -46899,6 +47050,19 @@
  },
  "sierra-bicycle-supply:9367367516408": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Maxxis",
+   "category": "tires",
+   "pct": 0.25,
+   "price": 72.0,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "Minion DHR2",
+   "url": "https://shopbikesupply.com/products/minion-dhr-ii-tire?variant=47767863263480",
+   "variant": "Minion DHR2, Mountain Tire, 27.5''x2.30, Folding, Tubeless Ready, 3C Maxx Terra, EXO, 60TPI, Black",
+   "was": 96.0
+  },
   "last": "2026-12-03",
   "low": 72.0
  },
@@ -47126,6 +47290,11 @@
   "first": "2026-11-21",
   "last": "2026-12-03",
   "low": 24.95
+ },
+ "sierra-bicycle-supply:9400049762552": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 164.0
  },
  "sierra-bicycle-supply:9400054743288": {
   "first": "2026-11-16",
@@ -48617,7 +48786,7 @@
  },
  "specialized:1000195087": {
   "first": "2026-11-18",
-  "last": "2026-11-18",
+  "last": "2026-12-03",
   "low": 48.99
  },
  "specialized:1000195145": {
@@ -50691,6 +50860,19 @@
  },
  "the-lost-co:7814948421830": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Park Tool",
+   "category": "tools",
+   "pct": 0.272,
+   "price": 312.99,
+   "sponsored": false,
+   "store": "the-lost-co",
+   "store_name": "The Lost Co",
+   "title": "BBP-1.2 Bottom Bracket Bearing Press Set",
+   "url": "https://www.thelostco.com/products/park-tool-bbp-1-2-bottom-bracket-bearing-press-set?variant=42775500456134",
+   "variant": "",
+   "was": 429.84
+  },
   "last": "2026-12-03",
   "low": 312.99,
   "seed": true
@@ -50730,7 +50912,7 @@
  },
  "the-lost-co:7831046226118": {
   "first": "2026-11-16",
-  "last": "2026-11-19",
+  "last": "2026-12-03",
   "low": 164.0
  },
  "the-lost-co:7900032696518": {
@@ -51856,13 +52038,18 @@
  "the-lost-co:8899375726790": {
   "first": "2026-11-23",
   "last": "2026-12-03",
-  "low": 72.0
+  "low": 60.0
  },
  "the-lost-co:8899375792326": {
   "first": "2026-11-16",
   "last": "2026-12-03",
   "low": 195.0,
   "seed": true
+ },
+ "the-lost-co:8899377627334": {
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "low": 48.0
  },
  "the-lost-co:8899377725638": {
   "first": "2026-11-16",
@@ -61547,6 +61734,24 @@
   "first": "2026-11-16",
   "last": "2026-12-03",
   "low": 29.97
+ },
+ "wolf-tooth:7221469249571": {
+  "first": "2026-12-03",
+  "info": {
+   "brand": "Wolf Tooth",
+   "category": "accessories",
+   "pct": 0.583,
+   "price": 24.97,
+   "sponsored": false,
+   "store": "wolf-tooth",
+   "store_name": "Wolf Tooth Components",
+   "title": "Party Shirt",
+   "url": "https://www.wolftoothcomponents.com/products/party-shirt?variant=42384303390755",
+   "variant": "X-Small / Black",
+   "was": 59.95
+  },
+  "last": "2026-12-03",
+  "low": 24.97
  },
  "wolf-tooth:7288702469": {
   "first": "2026-11-16",
