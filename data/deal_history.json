@@ -18072,7 +18072,7 @@
  },
  "incycle:6618765754499": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 67.97,
   "seed": true
  },
@@ -18165,12 +18165,12 @@
  },
  "incycle:6729737470083": {
   "first": "2026-11-24",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 1999.97
  },
  "incycle:6729738059907": {
   "first": "2026-11-30",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 2619.97
  },
  "incycle:6739363659907": {
@@ -18888,7 +18888,7 @@
    "variant": "Dove Grey / XXL",
    "was": 74.99
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 24.97
  },
  "incycle:7746969010307": {
@@ -19548,7 +19548,7 @@
  },
  "incycle:7906992488579": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 279.97,
   "seed": true
  },
@@ -19634,19 +19634,19 @@
  },
  "incycle:7910992248963": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 92.97,
   "seed": true
  },
  "incycle:7912293630083": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 41.97,
   "seed": true
  },
  "incycle:7912293728387": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 53.97,
   "seed": true
  },
@@ -19658,17 +19658,17 @@
  },
  "incycle:7912592375939": {
   "first": "2026-11-20",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 1199.97
  },
  "incycle:7912592408707": {
   "first": "2026-11-20",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 1599.97
  },
  "incycle:7912592507011": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 1399.97,
   "seed": true
  },
@@ -19680,7 +19680,7 @@
  },
  "incycle:7918405779587": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 29.97,
   "seed": true
  },
@@ -20190,7 +20190,7 @@
  },
  "incycle:8204382404739": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 35.97,
   "seed": true
  },
@@ -20386,7 +20386,7 @@
    "variant": "Satin Green Tint / Gunmetal / Satin Metallic Sulphur / S1",
    "was": 7999.99
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 4799.97,
   "seed": true
  },
@@ -20413,17 +20413,17 @@
   "info": {
    "brand": "Specialized",
    "category": "framesets",
-   "pct": 0.316,
-   "price": 2051.97,
+   "pct": 0.372,
+   "price": 2259.97,
    "sponsored": false,
    "store": "incycle",
    "store_name": "inCycle",
    "title": "S-Works Stumpjumper 15 Frameset  - FOX FLOAT GENIE Factory (2025)",
    "url": "https://www.incycle.com/products/2025-specialized-s-works-stumpjumper-15-frame?variant=44549931532419",
    "variant": "Satin Nrly Blk / Blk / Cool Grey / Obsidian / Satin Dove Grey / S1",
-   "was": 2999.99
+   "was": 3599.99
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 2051.97
  },
  "incycle:8375877009539": {
@@ -20431,17 +20431,17 @@
   "info": {
    "brand": "Specialized",
    "category": "bikes",
-   "pct": 0.4,
-   "price": 3599.97,
+   "pct": 0.34,
+   "price": 3959.97,
    "sponsored": false,
    "store": "incycle",
    "store_name": "inCycle",
    "title": "Stumpjumper 15 Expert  - SRAM GX AXS, FOX Performance Elite (2025)",
-   "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-expert?variant=44549931597955",
-   "variant": "Satin Electric Green / Satin Forest Green / S6",
+   "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-expert?variant=44549932089475",
+   "variant": "Gloss Gunmetal / White Mountains / S1",
    "was": 5999.99
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 3599.97,
   "seed": true
  },
@@ -20456,8 +20456,8 @@
    "store": "incycle",
    "store_name": "inCycle",
    "title": "Stumpjumper 15 Alloy Frameset  - FOX FLOAT GENIE Performance (2025)",
-   "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-alloy-frame?variant=44549932646531",
-   "variant": "Satin Obsidian / Silver Dust / S6",
+   "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-alloy-frame?variant=44549932908675",
+   "variant": "Satin Obsidian / Silver Dust / S1",
    "was": 2099.99
   },
   "last": "2026-12-04",
@@ -20580,7 +20580,7 @@
  },
  "incycle:8421408997507": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 54.97,
   "seed": true
  },
@@ -20611,7 +20611,7 @@
  },
  "incycle:8425036218499": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 539.97,
   "seed": true
  },
@@ -20872,7 +20872,7 @@
  },
  "incycle:8495080407171": {
   "first": "2026-11-20",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 1999.97
  },
  "incycle:8495080734851": {
@@ -21226,7 +21226,7 @@
  },
  "incycle:8558006567043": {
   "first": "2026-11-20",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 1799.97
  },
  "incycle:8561582997635": {
@@ -21957,7 +21957,7 @@
    "variant": "Satin Pistachio / Oak Green / S5",
    "was": 8999.99
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 5999.99,
   "seed": true
  },
@@ -22073,7 +22073,7 @@
    "variant": "Metallic Obsidian / Shadow Silver / S6",
    "was": 8699.99
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 6599.99,
   "seed": true
  },
@@ -22097,7 +22097,7 @@
  },
  "incycle:8688079569027": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 26.97,
   "seed": true
  },
@@ -22449,7 +22449,7 @@
  },
  "incycle:8762605404291": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 125.99,
   "seed": true
  },
@@ -22560,7 +22560,7 @@
  },
  "incycle:9083621245059": {
   "first": "2026-11-24",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 3299.97
  },
  "incycle:9083621474435": {
@@ -22575,7 +22575,7 @@
  },
  "incycle:9083661582467": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 23.97,
   "seed": true
  },
@@ -26684,6 +26684,11 @@
   "first": "2026-12-03",
   "last": "2026-12-04",
   "low": 50.0
+ },
+ "obed:10408437350575": {
+  "first": "2026-12-04",
+  "last": "2026-12-04",
+  "low": 120.0
  },
  "obed:7201650475183": {
   "first": "2026-11-19",
@@ -37613,6 +37618,19 @@
  },
  "planet-cyclery:8044493504684": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Fox Suspension",
+   "category": "suspension",
+   "pct": 0.2,
+   "price": 20.0,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Seal Kit - DHX Rebuild",
+   "url": "https://www.planetcyclery.com/products/fox-suspension-seal-kit-dhx-rebuild?variant=43769993298092",
+   "variant": "Kit",
+   "was": 25.0
+  },
   "last": "2026-12-04",
   "low": 20.0
  },
@@ -44566,7 +44584,7 @@
  },
  "sierra-bicycle-supply:15464013431032": {
   "first": "2026-11-23",
-  "last": "2026-11-23",
+  "last": "2026-12-04",
   "low": 2199.99
  },
  "sierra-bicycle-supply:15464013562104": {
