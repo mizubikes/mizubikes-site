@@ -690,7 +690,7 @@
  "bikes-online:15369731637540": {
   "first": "2026-11-16",
   "last": "2026-12-04",
-  "low": 42.99,
+  "low": 39.99,
   "seed": true
  },
  "bikes-online:15369731670308": {
@@ -10518,6 +10518,11 @@
   "last": "2026-11-29",
   "low": 95.99
  },
+ "contender:6607456895144": {
+  "first": "2026-12-04",
+  "last": "2026-12-04",
+  "low": 63.75
+ },
  "contender:6647167615144": {
   "first": "2026-11-16",
   "last": "2026-12-04",
@@ -12513,7 +12518,7 @@
    "variant": "Standard",
    "was": 200.0
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 150.0
  },
  "contender:9231201337589": {
@@ -21478,7 +21483,7 @@
    "variant": "Gloss Metallic Obsidian / Burnt Gold Metallic / S5",
    "was": 9999.99
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 7649.99
  },
  "incycle:8589713932419": {
@@ -22183,7 +22188,7 @@
   "info": {
    "brand": "Garmin",
    "category": "electronics",
-   "pct": 0.333,
+   "pct": 0.167,
    "price": 499.99,
    "sponsored": false,
    "store": "incycle",
@@ -22191,7 +22196,7 @@
    "title": "Rally, RS110, Single Pedal Power Meter",
    "url": "https://www.incycle.com/products/garmin-rally-rs110-single-pedal-power-meter?variant=45652728414339",
    "variant": "",
-   "was": 749.99
+   "was": 599.99
   },
   "last": "2026-12-04",
   "low": 499.99
@@ -24326,7 +24331,7 @@
  },
  "mikes-bikes:6896268574789": {
   "first": "2026-11-20",
-  "last": "2026-11-24",
+  "last": "2026-12-04",
   "low": 1999.77
  },
  "mikes-bikes:6900383023173": {
@@ -27336,7 +27341,7 @@
  },
  "pearl-izumi:14722493219181": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 91.0
  },
  "pearl-izumi:14890751721837": {
@@ -27366,7 +27371,7 @@
  },
  "pearl-izumi:14890759160173": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 52.5
  },
  "pearl-izumi:14890759815533": {
@@ -27501,7 +27506,7 @@
  },
  "pearl-izumi:6950221938859": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 42.0
  },
  "pearl-izumi:6950222823595": {
@@ -27551,7 +27556,7 @@
  },
  "pearl-izumi:6950380765355": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 28.35
  },
  "pearl-izumi:6950441320619": {
@@ -27646,7 +27651,7 @@
  },
  "pearl-izumi:6950647136427": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 31.5
  },
  "pearl-izumi:6950717325483": {
@@ -27681,7 +27686,7 @@
  },
  "pearl-izumi:7215243722923": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 45.5
  },
  "pearl-izumi:7215243886763": {
@@ -27749,7 +27754,7 @@
  },
  "pearl-izumi:7215268429995": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 112.0
  },
  "pearl-izumi:7215282192555": {
@@ -27794,12 +27799,12 @@
  },
  "pearl-izumi:7227316207787": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 42.08
  },
  "pearl-izumi:7227316273323": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 98.0
  },
  "pearl-izumi:7227316502699": {
@@ -27904,7 +27909,7 @@
  },
  "pearl-izumi:7382470459563": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 122.5
  },
  "pearl-izumi:7382470852779": {
@@ -27944,7 +27949,7 @@
  },
  "pearl-izumi:7382471737515": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 112.0
  },
  "pearl-izumi:7382471835819": {
@@ -27979,7 +27984,7 @@
  },
  "pearl-izumi:7400231764139": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 199.5
  },
  "pearl-izumi:7449375899819": {
@@ -28022,12 +28027,12 @@
  },
  "pearl-izumi:7557657198763": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 31.5
  },
  "pearl-izumi:7557657460907": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 38.5
  },
  "pearl-izumi:7557658804395": {
@@ -28042,7 +28047,7 @@
  },
  "pearl-izumi:7557659230379": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 31.5
  },
  "pearl-izumi:7557659623595": {
@@ -28052,7 +28057,7 @@
  },
  "pearl-izumi:7557659689131": {
   "first": "2026-12-01",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 21.0
  },
  "pearl-izumi:7557660180651": {
@@ -28097,7 +28102,7 @@
  },
  "pearl-izumi:7696316301483": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 56.0
  },
  "pearl-izumi:7696316334251": {
@@ -28152,7 +28157,7 @@
  },
  "pearl-izumi:7696316891307": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 119.0
  },
  "pearl-izumi:7696316924075": {
@@ -28252,7 +28257,7 @@
  },
  "pearl-izumi:7872068714667": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 31.5
  },
  "pearl-izumi:7872115409067": {
@@ -28262,7 +28267,7 @@
  },
  "pearl-izumi:7872115441835": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 70.0
  },
  "pearl-izumi:7872115474603": {
@@ -28272,12 +28277,12 @@
  },
  "pearl-izumi:7872115769515": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 70.0
  },
  "pearl-izumi:7872115835051": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 77.0
  },
  "pearl-izumi:7872115933355": {
@@ -28322,7 +28327,7 @@
  },
  "pearl-izumi:7872116424875": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-04",
   "low": 31.5
  },
  "pearl-izumi:7872116555947": {
@@ -34072,7 +34077,7 @@
  },
  "planet-cyclery:8044028756140": {
   "first": "2026-11-16",
-  "last": "2026-11-29",
+  "last": "2026-12-04",
   "low": 38.99,
   "seed": true
  },
@@ -35586,6 +35591,11 @@
   "last": "2026-12-04",
   "low": 23.99,
   "seed": true
+ },
+ "planet-cyclery:8044252823724": {
+  "first": "2026-12-04",
+  "last": "2026-12-04",
+  "low": 21.74
  },
  "planet-cyclery:8044253053100": {
   "first": "2026-11-16",
@@ -38040,6 +38050,19 @@
  },
  "planet-cyclery:8044561137836": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "OneUp",
+   "category": "cockpit",
+   "pct": 0.25,
+   "price": 67.49,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "35 Alloy Riser MTB Handlebar - Black",
+   "url": "https://www.planetcyclery.com/products/oneup-35-alloy-riser-mtb-handlebar-black?variant=43770188300460",
+   "variant": "Black / 35.0mm - 800mm / 35mm Rise",
+   "was": 89.99
+  },
   "last": "2026-12-04",
   "low": 67.49,
   "seed": true
@@ -38907,7 +38930,7 @@
  },
  "planet-cyclery:8044628181164": {
   "first": "2026-11-20",
-  "last": "2026-11-28",
+  "last": "2026-12-04",
   "low": 69.95
  },
  "planet-cyclery:8044629131436": {
@@ -39007,7 +39030,7 @@
    "variant": "Black / 31.6mm - 545mm / 210mm Drop",
    "was": 269.99
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "low": 202.49,
   "seed": true
  },
@@ -39022,8 +39045,8 @@
    "store": "planet-cyclery",
    "store_name": "Planet Cyclery",
    "title": "Dropper Post V3 - 120mm",
-   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-120mm?variant=43770420461740",
-   "variant": "Black / 30.9mm - 350mm / 120mm Drop",
+   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-120mm?variant=43770420428972",
+   "variant": "Black / 27.2mm - 350mm / 120mm Drop",
    "was": 269.99
   },
   "last": "2026-12-04",
@@ -39911,7 +39934,7 @@
    "variant": "Black",
    "was": 39.99
   },
-  "last": "2026-11-30",
+  "last": "2026-12-04",
   "low": 23.99,
   "seed": true
  },
@@ -41287,18 +41310,18 @@
  },
  "planet-cyclery:8177430823084": {
   "first": "2026-11-16",
-  "last": "2026-11-29",
+  "last": "2026-12-04",
   "low": 119.99,
   "seed": true
  },
  "planet-cyclery:8177430855852": {
   "first": "2026-11-19",
-  "last": "2026-11-25",
+  "last": "2026-12-04",
   "low": 119.99
  },
  "planet-cyclery:8177430888620": {
   "first": "2026-11-16",
-  "last": "2026-11-22",
+  "last": "2026-12-04",
   "low": 119.99,
   "seed": true
  },
@@ -42040,6 +42063,11 @@
   "low": 67.5,
   "seed": true
  },
+ "planet-cyclery:8226705146028": {
+  "first": "2026-12-04",
+  "last": "2026-12-04",
+  "low": 119.99
+ },
  "planet-cyclery:8226705178796": {
   "first": "2026-11-16",
   "last": "2026-12-04",
@@ -42048,13 +42076,13 @@
  },
  "planet-cyclery:8226705211564": {
   "first": "2026-11-16",
-  "last": "2026-11-27",
+  "last": "2026-12-04",
   "low": 119.99,
   "seed": true
  },
  "planet-cyclery:8226705277100": {
   "first": "2026-11-19",
-  "last": "2026-11-29",
+  "last": "2026-12-04",
   "low": 119.99
  },
  "planet-cyclery:8226705309868": {
@@ -42071,7 +42099,7 @@
  },
  "planet-cyclery:8226705375404": {
   "first": "2026-11-16",
-  "last": "2026-11-28",
+  "last": "2026-12-04",
   "low": 119.99,
   "seed": true
  },
@@ -43463,7 +43491,7 @@
  },
  "planet-cyclery:8455498760364": {
   "first": "2026-11-16",
-  "last": "2026-11-30",
+  "last": "2026-12-04",
   "low": 119.99,
   "seed": true
  },
@@ -44551,6 +44579,19 @@
  },
  "sierra-bicycle-supply:10353554751736": {
   "first": "2026-11-27",
+  "info": {
+   "brand": "Pirelli",
+   "category": "tires",
+   "pct": 0.28,
+   "price": 84.17,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "Scorpion BLACKSTING Tire - Folding - Tubeless Ready - Black",
+   "url": "https://shopbikesupply.com/products/scorpion-blacksting-tire-folding-tubeless-ready-black?variant=50625732247800",
+   "variant": "27.5''x2.40 / Supersoft / DHWALL+ / 2x60TPI / 2.40",
+   "was": 116.9
+  },
   "last": "2026-12-04",
   "low": 84.17
  },
@@ -44844,8 +44885,8 @@
   "info": {
    "brand": "Specialized",
    "category": "framesets",
-   "pct": 0.43,
-   "price": 2051.99,
+   "pct": 0.194,
+   "price": 2899.99,
    "sponsored": false,
    "store": "sierra-bicycle-supply",
    "store_name": "Sierra Bicycle Supply",
@@ -44873,7 +44914,7 @@
    "was": 6149.99
   },
   "last": "2026-12-04",
-  "low": 3899.99
+  "low": 3699.99
  },
  "sierra-bicycle-supply:8722329370872": {
   "first": "2026-11-16",
@@ -47169,6 +47210,19 @@
  },
  "sierra-bicycle-supply:9367365910776": {
   "first": "2026-11-27",
+  "info": {
+   "brand": "Pirelli",
+   "category": "tires",
+   "pct": 0.28,
+   "price": 74.81,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "Scorpion XC M Tire",
+   "url": "https://shopbikesupply.com/products/scorpion-xc-m-tire?variant=47954754240760",
+   "variant": "Scorpion XC M Tire - 29 x 2.4, Tubeless, Folding, Yellow Label, Team Edition, ProWall, Race",
+   "was": 103.9
+  },
   "last": "2026-12-04",
   "low": 74.81
  },
