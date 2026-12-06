@@ -13,7 +13,7 @@ cover:
 draft: false
 ---
 
-**Quick answer:** Under $700, the [Reserve 30 GR Alloy](https://www.competitivecyclist.com/reserve-dt-350-30-gr-alloy-wheelset) ($699) is the alloy wheelset I'd buy: 27mm internal width, DT 350 hubs and a lifetime warranty with crash replacement. The best first carbon set is the Roval Terra C III ($1,200). For racing, the Reserve 48|53 GR ($1,799) gets you most of the way to the $3,000 wheels for a lot less money.
+**Quick answer:** Under $700, the [Reserve 30 GR Alloy](https://competitivecyclist.g39l.net/NG7PLN) ($699) is the alloy wheelset I'd buy: 27mm internal width, DT 350 hubs and a lifetime warranty with crash replacement. The best first carbon set is the Roval Terra C III ($1,200). For racing, the Reserve 48|53 GR ($1,799) gets you most of the way to the $3,000 wheels for a lot less money.
 
 *Mizubikes may earn a commission from links in this post.*
 
@@ -35,7 +35,7 @@ You don't need carbon to get a big improvement over stock wheels. In this price 
 
 ### Shimano GRX WH-RX570 ($480): the cheap, reliable option
 
-The [GRX RX570](https://www.amazon.com/s?k=Shimano+GRX+WH-RX570+wheelset+700c&tag=mizubikes-web-20) is the budget pick if you just want a dependable tubeless-ready set. It has a hooked 21.6mm-wide alloy rim, 22mm deep, laced with 24 straight-pull bladed spokes to Shimano's GRX hubs. Shimano claims 769g front and 951g rear, so about 1,720g for the set. That's no lighter than a lot of stock wheels. The reason to buy it is Shimano's hub durability and parts you can find anywhere. The 21.6mm width is the narrowest in this guide, so it suits 38–45mm tires better than 50s, and the warranty is only one year.
+The [GRX RX570](https://competitivecyclist.g39l.net/KB79bz) is the budget pick if you just want a dependable tubeless-ready set. It has a hooked 21.6mm-wide alloy rim, 22mm deep, laced with 24 straight-pull bladed spokes to Shimano's GRX hubs. Shimano claims 769g front and 951g rear, so about 1,720g for the set. That's no lighter than a lot of stock wheels. The reason to buy it is Shimano's hub durability and parts you can find anywhere. The 21.6mm width is the narrowest in this guide, so it suits 38–45mm tires better than 50s, and the warranty is only one year.
 
 ### DT Swiss G 1800 Spline ($609): wide rims on a budget
 
@@ -47,7 +47,7 @@ Hunt's [4 Season Gravel](https://us.huntbikewheels.com/products/4season-gravel-w
 
 ### Reserve 30 GR Alloy ($699): my pick under $700
 
-The [Reserve 30 GR Alloy](https://www.competitivecyclist.com/reserve-dt-350-30-gr-alloy-wheelset) is the alloy set I'd buy for myself. It has a 27mm internal width, which matches most carbon wheels, on a 30mm-deep semi-hooked rim built onto DT Swiss 350 hubs. The claimed weight is 1,645g, and Reserve recommends 30–50mm tires. What sets it apart is the lifetime warranty with no-fault crash replacement, which almost nobody else offers on alloy wheels. If you ride rough gravel and want wheels you'll never need to think about, this is the one.
+The [Reserve 30 GR Alloy](https://competitivecyclist.g39l.net/NG7PLN) is the alloy set I'd buy for myself. It has a 27mm internal width, which matches most carbon wheels, on a 30mm-deep semi-hooked rim built onto DT Swiss 350 hubs. The claimed weight is 1,645g, and Reserve recommends 30–50mm tires. What sets it apart is the lifetime warranty with no-fault crash replacement, which almost nobody else offers on alloy wheels. If you ride rough gravel and want wheels you'll never need to think about, this is the one.
 
 ## $1,200–$1,500: your first carbon wheels
 
@@ -67,7 +67,7 @@ For most riders, this is the best value. These wheels are light, wide and fast, 
 
 ### Roval Terra CL III ($1,700): for climbing and rough roads
 
-The [Terra CL III](https://www.competitivecyclist.com/roval-terra-cl-iii-wheel) uses the same shallow 25.5mm-deep, 27mm-wide hooked rim shape as the C III. It moves up to DT 350 hubs and drops to a claimed 1,263g. That's within a couple hundred grams of wheels that cost twice as much. A shallow rim isn't fast in a crosswind-free straight line, but it's light, comfortable and easy to handle, and on rough terrain the low weight counts for more than aero. This is the wheel I'd pick for mountainous gravel and long, chunky days.
+The [Terra CL III](https://competitivecyclist.g39l.net/YV7oeq) uses the same shallow 25.5mm-deep, 27mm-wide hooked rim shape as the C III. It moves up to DT 350 hubs and drops to a claimed 1,263g. That's within a couple hundred grams of wheels that cost twice as much. A shallow rim isn't fast in a crosswind-free straight line, but it's light, comfortable and easy to handle, and on rough terrain the low weight counts for more than aero. This is the wheel I'd pick for mountainous gravel and long, chunky days.
 
 ### Reserve 48|53 GR ($1,799): best value race wheel
 
