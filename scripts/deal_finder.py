@@ -244,23 +244,39 @@ def fetch_catalog(store: dict, cfg: dict) -> list[dict]:
 # ---------------------------------------------------------------- BikeTiresDirect
 
 BTD_CARD = re.compile(r"<a class='dpproduct[^']*'[^>]*data-mpc='([^']+)'[^>]*href='([^']+)'>(.*?)<!--end--></a>", re.S)
-BTD_SALE_LINK = re.compile(r"""href=['"](/search\?(?:sale|list)=[A-Za-z0-9]+)['"]""", re.I)
+# sale links appear as "/search?sale=X" on the home page and "search?sale=X" on sale pages
+BTD_SALE_LINK = re.compile(r"""href=['"](?:https://www\.biketiresdirect\.com)?/?(search\?(?:sale|list)=[A-Za-z0-9]+)['"]""", re.I)
+# brands whose name is more than one word, for cards that don't mark the brand
+MULTI_WORD_BRANDS = ["Pearl Izumi", "Chris King", "Wolf Tooth", "Cane Creek", "Industry Nine", "Santa Cruz",
+                     "Race Face", "Troy Lee Designs", "Lake Cycling", "Abbey Bike Tools", "Park Tool",
+                     "Muc Off", "Stan's NoTubes", "Rudy Project", "Lazer Sport", "Hammer Nutrition",
+                     "Skratch Labs", "Feedback Sports", "Pro Bike Tool", "Ride Wrap", "Sea Sucker"]
+
+
+def guess_brand(title: str) -> str:
+    low = title.lower()
+    for b in MULTI_WORD_BRANDS:
+        if low.startswith(b.lower() + " "):
+            return title[:len(b)]
+    return title.split()[0] if title.split() else ""
 
 
 def btd_cards(html: str) -> dict:
-    """Product cards on a BikeTiresDirect listing -> {mpc: Shopify-like dict}."""
+    """Product cards on a BikeTiresDirect listing -> {mpc: Shopify-like dict}.
+    Two card layouts exist: "2" (search and sale-code pages, brand in bold,
+    MSRP in dpregprice2) and "9" (the All Sale Items page, MSRP in dpmsrp9)."""
     out = {}
     for mpc, href, body in BTD_CARD.findall(html):
-        head = re.search(r"class='dpheading2 dpheading'>(.*?)</div>", body, re.S)
-        sale = re.search(r"dpsaleprice2'>\$([\d,.]+)", body)
-        was = re.search(r"dpregprice2'>\$([\d,.]+)", body)
+        head = re.search(r"class='dpheading\d dpheading'>(.*?)</div>", body, re.S)
+        sale = re.search(r"dpsaleprice\d'>\$([\d,.]+)", body)
+        was = re.search(r"(?:dpregprice\d|dpmsrp\d)'>\$([\d,.]+)", body)
         if not (head and sale and was):
             continue
         brand_m = re.search(r"<span class='bolder'>(.*?)</span>", head.group(1))
-        brand = html_lib.unescape(brand_m.group(1)).strip() if brand_m else ""
         title = html_lib.unescape(re.sub(r"<[^>]+>", "", head.group(1))).strip()
         title = " ".join(title.split())
-        img = re.search(r"<img class='dpimg2 dpmainimg' src='([^']+)'", body)
+        brand = html_lib.unescape(brand_m.group(1)).strip() if brand_m else guess_brand(title)
+        img = re.search(r"<img class='dpimg\d dpmainimg' src='([^']+)'", body)
         sale_v, was_v = sale.group(1).replace(",", ""), was.group(1).replace(",", "")
         out[mpc] = {
             "id": mpc,
@@ -288,7 +304,10 @@ def fetch_btd(store: dict, cfg: dict) -> list[dict]:
     for page in store.get("discover") or []:          # e.g. the Black Friday landing page
         try:
             html = get_html(f"{base}{page}")
-            listings += [m for m in BTD_SALE_LINK.findall(html) if m not in listings]
+            for m in BTD_SALE_LINK.findall(html):
+                path = "/" + re.sub(r"(?i)\?list=", "?sale=", m)      # ?list=X and ?sale=X are the same sale
+                if path.lower() not in {x.lower() for x in listings}:
+                    listings.append(path)
         except RuntimeError as e:
             print(f"      btd: couldn't read {page}: {e}")
         time.sleep(wait)
@@ -321,6 +340,86 @@ def fetch_btd(store: dict, cfg: dict) -> list[dict]:
                 n += 1
         print(f"      btd: {path}: {n} products read ({len(codes)} listed)")
         time.sleep(wait)
+    if not out:
+        raise RuntimeError("no products found on the sale pages")
+    return out
+
+
+# ---------------------------------------------------------------- Competitive Cyclist
+
+NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
+
+
+def cc_product(node: dict, base: str, ptype: str) -> dict | None:
+    """One product from a Competitive Cyclist listing -> Shopify-like dict.
+    Listings carry the lowest sale price and the list price range across the
+    product's sizes and colors. When list prices differ between variants, the
+    lowest list price is used, so the markdown shown is never overstated."""
+    agg = node.get("aggregates") or {}
+    dollars = lambda v: money(str(v)) if v is not None else None     # listings give whole dollars, not cents
+    sale, lo = dollars(agg.get("minSalePrice")), dollars(agg.get("minListPrice"))
+    if not (sale and lo):
+        return None
+    was = lo
+    if sale >= was or not node.get("url"):
+        return None
+    brand = ((node.get("brand") or {}).get("name") or "").strip()
+    name = " ".join((node.get("name") or "").split())
+    title = name if (not brand or name.lower().startswith(brand.lower())) else f"{brand} {name}"
+    colors = node.get("colors") or []
+    img = (colors[0].get("pliImage") or colors[0].get("tileImage") or "") if colors else ""
+    if img.startswith("/"):
+        img = base + img
+    return {
+        "id": node.get("id"),
+        "title": title,
+        "vendor": brand,
+        "product_type": ptype,
+        "tags": [],
+        "url_path": node["url"],
+        "images": [{"src": img}] if img else [],
+        "options": [],
+        "variants": [{"id": None, "title": "Default Title",
+                      "available": node.get("stockStatus") != "OUT_OF_STOCK",
+                      "price": f"{sale:.2f}", "compare_at_price": f"{was:.2f}"}],
+    }
+
+
+def fetch_cc(store: dict, cfg: dict) -> list[dict]:
+    """Products on Competitive Cyclist's public "on sale" collection pages
+    (/rc/...). Each page's HTML carries its product list in __NEXT_DATA__,
+    42 products per page; later pages are ?page=2, ?page=3 ..."""
+    base = store["base"].rstrip("/")
+    wait = max(2.0, float(cfg["delay_seconds"]))
+    cap = int(store.get("max_pages_per_listing", 40))
+    out, seen = [], set()
+    for entry in store.get("listings") or []:
+        path, ptype = (entry.get("path"), entry.get("type", "")) if isinstance(entry, dict) else (entry, "")
+        n, pages, page = 0, 1, 1
+        while page <= min(pages, cap):
+            url = f"{base}{path}" + (f"?page={page}" if page > 1 else "")
+            try:
+                m = NEXT_DATA.search(get_html(url))
+                if not m:
+                    raise RuntimeError("no __NEXT_DATA__ on the page")
+                pp = json.loads(m.group(1))["props"]["pageProps"]
+            except (RuntimeError, ValueError, KeyError) as e:
+                print(f"      cc: {path} page {page} failed: {e}")
+                break
+            pages = int(pp.get("totalPages") or 1)
+            coll = (((pp.get("plpData") or {}).get("data") or {}).get("collection") or {})
+            for edge in coll.get("edges") or []:
+                node = edge.get("node") or {}
+                if node.get("id") in seen:
+                    continue
+                p = cc_product(node, base, ptype)
+                if p:
+                    seen.add(node.get("id"))
+                    out.append(p)
+                    n += 1
+            page += 1
+            time.sleep(wait)
+        print(f"      cc: {path}: {n} products read ({pages} pages)")
     if not out:
         raise RuntimeError("no products found on the sale pages")
     return out
@@ -830,6 +929,7 @@ def scan_store(store: dict, cfg: dict, brands: "SiteBrands", seen: dict) -> tupl
     kind = store.get("type")
     products = fetch_specialized(store, cfg) if kind == "specialized" \
         else fetch_btd(store, cfg) if kind == "btd" \
+        else fetch_cc(store, cfg) if kind == "cc" \
         else fetch_catalog(store, cfg)
     this_year = dt.date.today().year
     deals = []

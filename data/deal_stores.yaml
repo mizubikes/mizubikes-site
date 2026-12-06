@@ -450,11 +450,35 @@ stores:
     name: BikeTiresDirect
     type: btd
     base: "https://www.biketiresdirect.com"
-    listings: ["/search?sale=1120SCH26", "/search?sale=CSTLBF26"]
-    discover: ["/black-friday-deals"]
+    # /sale2 is "All Sale Items", /closeout is closeouts. The home page links
+    # the current sale codes (search?sale=...), so it is in `discover`.
+    listings: ["/sale2", "/closeout", "/search?sale=1120SCH26", "/search?sale=CSTLBF26"]
+    discover: ["/", "/black-friday-deals"]
     max_products_per_sale: 400
     enabled: true
-    affiliate: ""
+    # Impact deep link (approved Dec 2026, 6%). partnerpropertyid = mizubikes.com
+    affiliate: "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u={url_encoded}"
+
+  # ---------------- Competitive Cyclist (not Shopify) ----------------
+  # Reads Competitive Cyclist's public "on sale" collection pages (/rc/...).
+  # robots.txt allows /rc/; /search is off limits, so search pages aren't used.
+  # Collections change with promotions: find current ones in the site menu
+  # under Sale. `type` tells the categorizer what the collection holds.
+  - id: competitive-cyclist
+    name: Competitive Cyclist
+    type: cc
+    base: "https://www.competitivecyclist.com"
+    listings:
+      - {path: "/rc/bikes-on-sale", type: "Bikes"}
+      - {path: "/rc/wheels-tires-tubes-on-sale", type: ""}
+      - {path: "/rc/bike-components-on-sale", type: ""}
+      - {path: "/rc/tools-bike-maintenance-on-sale", type: ""}
+      - {path: "/rc/cycling-shoes-on-sale", type: "Shoes"}
+      - {path: "/rc/bike-helmets-on-sale", type: "Helmets"}
+    max_pages_per_listing: 40
+    enabled: true
+    # Impact deep link (approved Dec 2026, 5%). partnerpropertyid = mizubikes.com
+    affiliate: "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u={url_encoded}"
 
   # ---------------- Brand-direct stores ----------------
   # Brands that sell through a Shopify store. Entries with enabled: false did
