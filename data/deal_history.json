@@ -899,6 +899,24 @@
   "last": "2026-11-25",
   "low": 1600.0
  },
+ "btd:cnbea": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Colnago",
+   "category": "bikes",
+   "pct": 0.16,
+   "price": 12978.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "C68 Custom Sram Red AXS/Enve SES 4.5 Road Bike",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcolnago-c68-custom-sram-red-axs-enve-ses-45-road-bike",
+   "variant": "",
+   "was": 15450.0
+  },
+  "last": "2026-12-05",
+  "low": 12978.0
+ },
  "btd:co4sv": {
   "first": "2026-11-24",
   "last": "2026-11-30",
@@ -1684,10 +1702,46 @@
   "last": "2026-11-30",
   "low": 1380.0
  },
+ "btd:gbbey": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Garmin",
+   "category": "electronics",
+   "pct": 0.2,
+   "price": 559.99,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Rally XC100 Single Sensing Power Meter Pedals",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fgarmin-rally-xc100-single-sensing-power-meter-pedals",
+   "variant": "",
+   "was": 699.99
+  },
+  "last": "2026-12-05",
+  "low": 559.99
+ },
  "btd:gbbhg": {
   "first": "2026-11-25",
   "last": "2026-12-01",
   "low": 199.99
+ },
+ "btd:gbclq": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Garmin",
+   "category": "electronics",
+   "pct": 0.2,
+   "price": 959.99,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Rally XC200 Dual Sensing Power Meter Pedals",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fgarmin-rally-xc200-dual-sensing-power-meter-pedals",
+   "variant": "",
+   "was": 1199.99
+  },
+  "last": "2026-12-05",
+  "low": 959.99
  },
  "btd:gbggt": {
   "first": "2026-11-19",
@@ -1818,15 +1872,15 @@
    "category": "electronics",
    "pct": 0.111,
    "price": 799.99,
-   "sponsored": false,
+   "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
    "title": "Rally RS210 Dual Sensing Power Meter Pedals",
-   "url": "https://www.biketiresdirect.com/product/garmin-rally-rs210-dual-sensing-power-meter-pedals",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fgarmin-rally-rs210-dual-sensing-power-meter-pedals",
    "variant": "",
    "was": 899.99
   },
-  "last": "2026-12-01",
+  "last": "2026-12-05",
   "low": 799.99
  },
  "btd:gbrso": {
@@ -1854,15 +1908,15 @@
    "category": "electronics",
    "pct": 0.25,
    "price": 149.99,
-   "sponsored": false,
+   "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
    "title": "Varia RTL515 Radar With Tail Light",
-   "url": "https://www.biketiresdirect.com/product/garmin-varia-rtl515-radar-with-tail-light",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fgarmin-varia-rtl515-radar-with-tail-light",
    "variant": "",
    "was": 199.99
   },
-  "last": "2026-12-01",
+  "last": "2026-12-05",
   "low": 139.99
  },
  "btd:gbsco": {
@@ -1872,15 +1926,15 @@
    "category": "electronics",
    "pct": 0.111,
    "price": 799.99,
-   "sponsored": false,
+   "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
    "title": "Rally XC210 Dual Sensing Power Meter Pedals",
-   "url": "https://www.biketiresdirect.com/product/garmin-rally-xc210-dual-sensing-power-meter-pedals",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fgarmin-rally-xc210-dual-sensing-power-meter-pedals",
    "variant": "",
    "was": 899.99
   },
-  "last": "2026-12-01",
+  "last": "2026-12-05",
   "low": 799.99
  },
  "btd:gbuiw": {
@@ -2585,7 +2639,7 @@
    "variant": "",
    "was": 6800.0
   },
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 3060.0
  },
  "btd:lotpl": {
@@ -2666,7 +2720,7 @@
  },
  "btd:maksu": {
   "first": "2026-11-20",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 664.3
  },
  "btd:mamyt": {
@@ -2726,7 +2780,7 @@
  },
  "btd:mbbba": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbbbn": {
@@ -3749,6 +3803,11 @@
   "last": "2026-11-30",
   "low": 33.52
  },
+ "btd:p4hde": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 11625.0
+ },
  "btd:p4hge": {
   "first": "2026-11-20",
   "last": "2026-11-25",
@@ -3758,6 +3817,11 @@
   "first": "2026-11-20",
   "last": "2026-11-30",
   "low": 5330.0
+ },
+ "btd:p4uyt": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 10075.0
  },
  "btd:p4yhg": {
   "first": "2026-11-20",
@@ -4846,7 +4910,7 @@
  },
  "btd:qoasi": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:qoaxe": {
@@ -4866,7 +4930,7 @@
  },
  "btd:qocub": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 157.5
  },
  "btd:qocwt": {
@@ -4876,7 +4940,7 @@
  },
  "btd:qocya": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 262.5
  },
  "btd:qocyl": {
@@ -4896,7 +4960,7 @@
  },
  "btd:qodzx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 60.0
  },
  "btd:qoele": {
@@ -4926,7 +4990,7 @@
  },
  "btd:qoley": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 225.0
  },
  "btd:qonwq": {
@@ -4946,7 +5010,7 @@
  },
  "btd:qoomm": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 172.5
  },
  "btd:qopca": {
@@ -4986,17 +5050,17 @@
  },
  "btd:qopuh": {
   "first": "2026-11-27",
-  "last": "2026-11-29",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:qopus": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 150.0
  },
  "btd:qoput": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 67.5
  },
  "btd:qoqao": {
@@ -5011,7 +5075,7 @@
  },
  "btd:qoqxx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 112.5
  },
  "btd:qosqt": {
@@ -5036,12 +5100,12 @@
  },
  "btd:qousp": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 45.0
  },
  "btd:qovam": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 217.5
  },
  "btd:qowsx": {
@@ -7003,17 +7067,17 @@
   "info": {
    "brand": "Shimano",
    "category": "wheels",
-   "pct": 0.35,
-   "price": 1485.25,
-   "sponsored": false,
+   "pct": 0.25,
+   "price": 1713.75,
+   "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
    "title": "WH-R9270 C36-TL Dura-Ace Carbon Disc Wheelset",
-   "url": "https://www.biketiresdirect.com/product/shimano-wh-r9270-c36-tl-dura-ace-carbon-disc-wheelset",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fshimano-wh-r9270-c36-tl-dura-ace-carbon-disc-wheelset",
    "variant": "",
    "was": 2285.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 1485.25
  },
  "btd:shddt": {
@@ -7119,12 +7183,12 @@
    "variant": "",
    "was": 525.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 393.75
  },
  "btd:shexx": {
   "first": "2026-11-27",
-  "last": "2026-12-03",
+  "last": "2026-12-05",
   "low": 202.5
  },
  "btd:shf01": {
@@ -7249,7 +7313,7 @@
  },
  "btd:shhbn": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 71.25
  },
  "btd:shhg0": {
@@ -7264,15 +7328,15 @@
    "category": "apparel",
    "pct": 0.25,
    "price": 393.75,
-   "sponsored": false,
+   "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
    "title": "SH-RC910 S-PHYRE Road Cycling Shoe",
-   "url": "https://www.biketiresdirect.com/product/shimano-span-classredfont-bolder-embargo-spansh-rc910-s-phyre-road-cycling-shoe",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fshimano-span-classredfont-bolder-embargo-spansh-rc910-s-phyre-road-cycling-shoe",
    "variant": "",
    "was": 525.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 393.75
  },
  "btd:shhhv": {
@@ -7512,7 +7576,7 @@
  },
  "btd:shoke": {
   "first": "2026-11-20",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 133.25
  },
  "btd:sholi": {
@@ -7898,7 +7962,7 @@
  },
  "btd:shupd": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 150.0
  },
  "btd:shutd": {
@@ -7997,7 +8061,7 @@
  },
  "btd:shwhr": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 1380.0
  },
  "btd:shwhw": {
@@ -8060,7 +8124,7 @@
  },
  "btd:shxcq": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 225.0
  },
  "btd:shxct": {
@@ -8330,15 +8394,15 @@
    "category": "cockpit",
    "pct": 0.5,
    "price": 80.0,
-   "sponsored": false,
+   "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
    "title": "Grinta Adventure Saddle Bag",
-   "url": "https://www.biketiresdirect.com/product/silca-grinta-adventure-saddle-bag",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-grinta-adventure-saddle-bag",
    "variant": "",
    "was": 160.0
   },
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 80.0
  },
  "btd:snsmg": {
@@ -8538,7 +8602,7 @@
  },
  "btd:taf2s": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 499.99
  },
  "btd:tanmp": {
@@ -8703,7 +8767,20 @@
  },
  "btd:tpjbb": {
   "first": "2026-11-25",
-  "last": "2026-12-02",
+  "info": {
+   "brand": "Topeak",
+   "category": "tools",
+   "pct": 0.2,
+   "price": 191.96,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "JoeBlow Booster Floor Pump w/SmartHead DX3",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Ftopeak-joeblow-booster-floor-pump-w-smarthead-dx3",
+   "variant": "",
+   "was": 239.95
+  },
+  "last": "2026-12-05",
   "low": 191.96
  },
  "btd:tpjbm": {
@@ -8718,12 +8795,38 @@
  },
  "btd:tpjpx": {
   "first": "2026-11-25",
-  "last": "2026-12-02",
+  "info": {
+   "brand": "Topeak",
+   "category": "tools",
+   "pct": 0.2,
+   "price": 127.96,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "JoeBlow Pro X Floor Pump",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Ftopeak-joeblow-pro-x-floor-pump",
+   "variant": "",
+   "was": 159.95
+  },
+  "last": "2026-12-05",
   "low": 127.96
  },
  "btd:tpjs3": {
   "first": "2026-11-25",
-  "last": "2026-12-02",
+  "info": {
+   "brand": "Topeak",
+   "category": "tools",
+   "pct": 0.2,
+   "price": 55.96,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "JoeBlow Sport III Floor Pump",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Ftopeak-joeblow-sport-iii-floor-pump",
+   "variant": "",
+   "was": 69.95
+  },
+  "last": "2026-12-05",
   "low": 55.96
  },
  "btd:tpmaw": {
@@ -8783,7 +8886,20 @@
  },
  "btd:tpsna": {
   "first": "2026-11-25",
-  "last": "2026-12-02",
+  "info": {
+   "brand": "Topeak",
+   "category": "tools",
+   "pct": 0.2,
+   "price": 34.36,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Nano Shock Pump",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Ftopeak-nano-shock-pump",
+   "variant": "",
+   "was": 42.95
+  },
+  "last": "2026-12-05",
   "low": 34.36
  },
  "btd:tpspt": {
@@ -8815,6 +8931,11 @@
   "first": "2026-11-25",
   "last": "2026-12-02",
   "low": 30.36
+ },
+ "btd:v1fte": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 638.25
  },
  "btd:v1mei": {
   "first": "2026-11-20",
@@ -8863,7 +8984,7 @@
  },
  "btd:v1tim": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 254.15
  },
  "btd:v1tml": {
@@ -9529,7 +9650,7 @@
  },
  "btd:wtwgs": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 90.23
  },
  "btd:wtwks": {
@@ -9574,7 +9695,7 @@
  },
  "btd:wtwrs": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.11
  },
  "btd:wtwrt": {
@@ -9584,12 +9705,12 @@
  },
  "btd:wtwsl": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 96.95
  },
  "btd:wtwso": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.95
  },
  "btd:wtwss": {
@@ -19574,14 +19695,14 @@
    "brand": "Specialized",
    "category": "wheels",
    "pct": 0.4,
-   "price": 554.97,
+   "price": 824.97,
    "sponsored": false,
    "store": "incycle",
    "store_name": "inCycle",
    "title": "Roval Traverse SL II 240 6B",
-   "url": "https://www.incycle.com/products/roval-traverse-sl-ii-carbon-wheel-dt240-29-6b-xd-carb-blk?variant=47252861091971",
-   "variant": "Satin Carbon / Gloss Black / 29 Front 28H",
-   "was": 924.99
+   "url": "https://www.incycle.com/products/roval-traverse-sl-ii-carbon-wheel-dt240-29-6b-xd-carb-blk?variant=43268715053187",
+   "variant": "Satin Carbon / Gloss Black / 29 Rear 28H",
+   "was": 1374.99
   },
   "last": "2026-12-05",
   "low": 554.97,
@@ -61877,8 +61998,8 @@
    "store": "wolf-tooth",
    "store_name": "Wolf Tooth Components",
    "title": "Premium ZS Headsets - Zero Stack - Closeout",
-   "url": "https://www.wolftoothcomponents.com/products/wolf-tooth-premium-zs-headsets-zero-stack-purple?variant=40727413162019",
-   "variant": "Upper / ZS44/28.6 25mm Stack / Black",
+   "url": "https://www.wolftoothcomponents.com/products/wolf-tooth-premium-zs-headsets-zero-stack-purple?variant=44107179032611",
+   "variant": "Upper / ZS44/28.6 25mm Stack / Gold",
    "was": 69.95
   },
   "last": "2026-12-05",
