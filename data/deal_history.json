@@ -10337,6 +10337,7076 @@
   "last": "2026-12-05",
   "low": 999.0
  },
+ "competitive-cyclist:CKG001S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 147.0
+ },
+ "competitive-cyclist:CKG0037": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 178.5
+ },
+ "competitive-cyclist:CKGA00P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 172.0
+ },
+ "competitive-cyclist:CNE000D": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Cane Creek",
+   "category": "accessories",
+   "pct": 0.497,
+   "price": 20.12,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "40 IS41/28.6 Short Cover Top",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fcane-creek-40-is41-28.6-short-cover-top",
+   "variant": "",
+   "was": 39.99
+  },
+  "last": "2026-12-05",
+  "low": 20.12
+ },
+ "competitive-cyclist:CNE1WVU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 98.25
+ },
+ "competitive-cyclist:CNE1WW0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 52.04
+ },
+ "competitive-cyclist:CNE1WWE": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.99
+ },
+ "competitive-cyclist:CNE1WWH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 83.99
+ },
+ "competitive-cyclist:CONF04K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 49.46
+ },
+ "competitive-cyclist:CPG005J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 724.5
+ },
+ "competitive-cyclist:CPG005R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 99.99
+ },
+ "competitive-cyclist:CPGA048": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 271.6
+ },
+ "competitive-cyclist:CPGA06C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3339.84
+ },
+ "competitive-cyclist:CPGA06J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 500.47
+ },
+ "competitive-cyclist:CPGA06K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 636.48
+ },
+ "competitive-cyclist:CPGA06M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 584.97
+ },
+ "competitive-cyclist:CRN001O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 103.99
+ },
+ "competitive-cyclist:CRN001W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.99
+ },
+ "competitive-cyclist:CRN002A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 76.99
+ },
+ "competitive-cyclist:CRN003L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.74
+ },
+ "competitive-cyclist:CRN003M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 149.99
+ },
+ "competitive-cyclist:CRNH009": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 156.99
+ },
+ "competitive-cyclist:CRNH00E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 121.5
+ },
+ "competitive-cyclist:CRNH00F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 148.5
+ },
+ "competitive-cyclist:CRNH00P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 71.49
+ },
+ "competitive-cyclist:CRNH012": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 95.99
+ },
+ "competitive-cyclist:CRNH015": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 107.99
+ },
+ "competitive-cyclist:CRNH016": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 103.99
+ },
+ "competitive-cyclist:CRNH01C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 148.49
+ },
+ "competitive-cyclist:CRNH02C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 215.7
+ },
+ "competitive-cyclist:CRNH02E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 149.08
+ },
+ "competitive-cyclist:CRNH02O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.24
+ },
+ "competitive-cyclist:CRNH02P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 152.45
+ },
+ "competitive-cyclist:CRNH02Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 101.99
+ },
+ "competitive-cyclist:CVL1WWD": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Cervelo",
+   "category": "framesets",
+   "pct": 0.5,
+   "price": 2500.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Aspero 5 Frameset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fcervelo-aspero-5-frameset-cvl1wwd",
+   "variant": "",
+   "was": 5000.0
+  },
+  "last": "2026-12-05",
+  "low": 2500.0
+ },
+ "competitive-cyclist:CVL1WXI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 9750.0
+ },
+ "competitive-cyclist:CVL1WXL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4125.0
+ },
+ "competitive-cyclist:CVL1WXR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 260.0
+ },
+ "competitive-cyclist:CVL1X1R": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Cervelo",
+   "category": "framesets",
+   "pct": 0.538,
+   "price": 1200.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Aspero SC Gravel Frameset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fcervelo-aspero-sc-gravel-frameset",
+   "variant": "",
+   "was": 2600.0
+  },
+  "last": "2026-12-05",
+  "low": 1200.0
+ },
+ "competitive-cyclist:CVL1X1U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1599.0
+ },
+ "competitive-cyclist:CVL1X1Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3799.0
+ },
+ "competitive-cyclist:CVL1X2Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 8400.0
+ },
+ "competitive-cyclist:CVL1X2U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3249.99
+ },
+ "competitive-cyclist:CVL1X30": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2550.0
+ },
+ "competitive-cyclist:CVL1X4B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6080.0
+ },
+ "competitive-cyclist:CVL1X4C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6000.0
+ },
+ "competitive-cyclist:CVL1X4D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5360.0
+ },
+ "competitive-cyclist:CVL1X54": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4280.0
+ },
+ "competitive-cyclist:CVL1X56": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5880.0
+ },
+ "competitive-cyclist:CVL1X57": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 8200.0
+ },
+ "competitive-cyclist:CVL1X58": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 11520.0
+ },
+ "competitive-cyclist:CVL1X59": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3599.99
+ },
+ "competitive-cyclist:CVL1X5E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 10612.5
+ },
+ "competitive-cyclist:CVL1X5F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 11520.0
+ },
+ "competitive-cyclist:CVL1X5H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7575.0
+ },
+ "competitive-cyclist:DTS999I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 127.72
+ },
+ "competitive-cyclist:DTS999Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 287.18
+ },
+ "competitive-cyclist:DTS99A1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 755.92
+ },
+ "competitive-cyclist:DTS99AT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.0
+ },
+ "competitive-cyclist:EAS001Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 35.5
+ },
+ "competitive-cyclist:EAS002H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 104.71
+ },
+ "competitive-cyclist:EAS002L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 239.99
+ },
+ "competitive-cyclist:EAS002P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.03
+ },
+ "competitive-cyclist:EASI156": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 430.19
+ },
+ "competitive-cyclist:EASI15B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 146.82
+ },
+ "competitive-cyclist:EASI15C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 35.66
+ },
+ "competitive-cyclist:EASI15F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 79.99
+ },
+ "competitive-cyclist:EASI15L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 25.34
+ },
+ "competitive-cyclist:EASI15R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.48
+ },
+ "competitive-cyclist:ENV006N": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "ENVE",
+   "category": "cockpit",
+   "pct": 0.4,
+   "price": 240.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "G Series Non In-Route Compatible Gravel Handlebar",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fenve-g-series-gravel-handlebar",
+   "variant": "",
+   "was": 400.0
+  },
+  "last": "2026-12-05",
+  "low": 240.0
+ },
+ "competitive-cyclist:ENV007Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1530.0
+ },
+ "competitive-cyclist:ENV2SPZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 42.0
+ },
+ "competitive-cyclist:ENV2SRK": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "ENVE",
+   "category": "wheels",
+   "pct": 0.4,
+   "price": 840.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "AM30 Industry Nine 1/1 27.5in Super Boost Wheelset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fenve-am30-industry-nine-1-1-27.5in-super-boost-wheelset",
+   "variant": "",
+   "was": 1400.0
+  },
+  "last": "2026-12-05",
+  "low": 840.0
+ },
+ "competitive-cyclist:ENV2SRN": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "ENVE",
+   "category": "cockpit",
+   "pct": 0.4,
+   "price": 240.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Compact Road Handlebar",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fenve-compact-road-handlebar",
+   "variant": "",
+   "was": 400.0
+  },
+  "last": "2026-12-05",
+  "low": 240.0
+ },
+ "competitive-cyclist:ENV2SS6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 462.0
+ },
+ "competitive-cyclist:ENV2STR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 539.0
+ },
+ "competitive-cyclist:ENV2SY2": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1348.99
+ },
+ "competitive-cyclist:ENV2SY6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2676.99
+ },
+ "competitive-cyclist:FRS00AR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 21.55
+ },
+ "competitive-cyclist:FRSC068": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "FOX Racing Shox",
+   "category": "suspension",
+   "pct": 0.4,
+   "price": 185.4,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Transfer Performance Elite Dropper Seatpost-Internal Routing",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Ffox-racing-shox-transfer-performance-elite-dropper-seatpost-internal-routing",
+   "variant": "",
+   "was": 309.0
+  },
+  "last": "2026-12-05",
+  "low": 185.4
+ },
+ "competitive-cyclist:FRSC07N": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "FOX Racing Shox",
+   "category": "suspension",
+   "pct": 0.35,
+   "price": 226.85,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Transfer SL 27.2 Performance Elite Dropper Seatpost",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Ffox-racing-shox-transfer-sl-27.2-performance-elite-dropper-seatpost-frsc07n",
+   "variant": "",
+   "was": 349.0
+  },
+  "last": "2026-12-05",
+  "low": 226.85
+ },
+ "competitive-cyclist:FRSC08B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 25.24
+ },
+ "competitive-cyclist:FRSC08O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 58.33
+ },
+ "competitive-cyclist:FRSC08R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 42.0
+ },
+ "competitive-cyclist:FRSC09G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 328.34
+ },
+ "competitive-cyclist:FRSC0A7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 734.3
+ },
+ "competitive-cyclist:FRSC0AG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 247.2
+ },
+ "competitive-cyclist:FRSC0AK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 207.2
+ },
+ "competitive-cyclist:FSA001A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.37
+ },
+ "competitive-cyclist:FSA001K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.7
+ },
+ "competitive-cyclist:FSA002H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 33.6
+ },
+ "competitive-cyclist:FSA003D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 270.9
+ },
+ "competitive-cyclist:FSA003G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.19
+ },
+ "competitive-cyclist:FSA0222": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 150.76
+ },
+ "competitive-cyclist:FSAD128": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 43.2
+ },
+ "competitive-cyclist:FSAD129": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 77.41
+ },
+ "competitive-cyclist:FSAD12E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.26
+ },
+ "competitive-cyclist:FSAD12F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 286.7
+ },
+ "competitive-cyclist:FSAD12L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.2
+ },
+ "competitive-cyclist:FSAD12M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 70.51
+ },
+ "competitive-cyclist:FSAD12N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 136.3
+ },
+ "competitive-cyclist:FSAD12O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.7
+ },
+ "competitive-cyclist:FSAD12Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 37.41
+ },
+ "competitive-cyclist:FSAD12S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 35.7
+ },
+ "competitive-cyclist:FSAD12U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 133.6
+ },
+ "competitive-cyclist:FSAD12W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.85
+ },
+ "competitive-cyclist:FSAD12Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 163.53
+ },
+ "competitive-cyclist:FSAD13E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 326.8
+ },
+ "competitive-cyclist:FSAD13F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 94.0
+ },
+ "competitive-cyclist:FSAD13I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 47.84
+ },
+ "competitive-cyclist:FSAD13K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 299.4
+ },
+ "competitive-cyclist:FSAD13M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 109.35
+ },
+ "competitive-cyclist:FSAD13S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 42.4
+ },
+ "competitive-cyclist:FSAD140": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 53.2
+ },
+ "competitive-cyclist:FSAD14B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 401.24
+ },
+ "competitive-cyclist:FSAD14G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 311.66
+ },
+ "competitive-cyclist:FSAD153": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 42.9
+ },
+ "competitive-cyclist:FSAD158": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 36.8
+ },
+ "competitive-cyclist:FSAD15R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 113.96
+ },
+ "competitive-cyclist:FSAD160": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 35.0
+ },
+ "competitive-cyclist:FSAD1AH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 714.28
+ },
+ "competitive-cyclist:FSAD1AK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 357.14
+ },
+ "competitive-cyclist:FSAD1AO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 401.24
+ },
+ "competitive-cyclist:FSAD1AQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 478.28
+ },
+ "competitive-cyclist:FXRZ3TN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 58.47
+ },
+ "competitive-cyclist:FXRZ4FB": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 106.5
+ },
+ "competitive-cyclist:FXRZ4RO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 157.48
+ },
+ "competitive-cyclist:FXRZ4RS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.97
+ },
+ "competitive-cyclist:FXRZ4SJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 58.47
+ },
+ "competitive-cyclist:FXRZ57Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 174.99
+ },
+ "competitive-cyclist:FXRZ58C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 164.97
+ },
+ "competitive-cyclist:FXRZ5RV": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Fox Racing",
+   "category": "apparel",
+   "pct": 0.3,
+   "price": 209.96,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Proframe Helmet - Kids'",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Ffox-racing-proframe-helmet-kids",
+   "variant": "",
+   "was": 299.95
+  },
+  "last": "2026-12-05",
+  "low": 209.96
+ },
+ "competitive-cyclist:FXRZ5SU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 193.69
+ },
+ "competitive-cyclist:FXRZ5XM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 178.79
+ },
+ "competitive-cyclist:GIR005V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 49.98
+ },
+ "competitive-cyclist:GIR008C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.97
+ },
+ "competitive-cyclist:GIR00DB": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.97
+ },
+ "competitive-cyclist:GIR00DL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 174.98
+ },
+ "competitive-cyclist:GIR00FV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 244.96
+ },
+ "competitive-cyclist:GIR00K5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 110.47
+ },
+ "competitive-cyclist:GIR00KI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.98
+ },
+ "competitive-cyclist:GIR00KK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 44.98
+ },
+ "competitive-cyclist:GIR00KL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 39.98
+ },
+ "competitive-cyclist:GIR00KN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 62.98
+ },
+ "competitive-cyclist:GIR00MI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 99.0
+ },
+ "competitive-cyclist:GIR00MJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 206.22
+ },
+ "competitive-cyclist:GIR00ML": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Giro",
+   "category": "apparel",
+   "pct": 0.45,
+   "price": 233.72,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Imperial Cycling Shoe - Men's",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fgiro-imperial-cycling-shoe-mens",
+   "variant": "",
+   "was": 424.95
+  },
+  "last": "2026-12-05",
+  "low": 233.72
+ },
+ "competitive-cyclist:GIR00MM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 119.98
+ },
+ "competitive-cyclist:GIRZ31F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 164.97
+ },
+ "competitive-cyclist:GIRZ31K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 65.97
+ },
+ "competitive-cyclist:GIRZ31M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 103.97
+ },
+ "competitive-cyclist:GIRZ31P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 69.98
+ },
+ "competitive-cyclist:GIRZ31Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 89.98
+ },
+ "competitive-cyclist:GIRZ31R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.98
+ },
+ "competitive-cyclist:GIRZ326": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 112.48
+ },
+ "competitive-cyclist:GIRZ32Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 99.3
+ },
+ "competitive-cyclist:GIRZ33D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 68.72
+ },
+ "competitive-cyclist:GIRZ33E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 62.48
+ },
+ "competitive-cyclist:GIRZ33G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 112.48
+ },
+ "competitive-cyclist:GIRZ33I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 39.98
+ },
+ "competitive-cyclist:GIRZ33K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.48
+ },
+ "competitive-cyclist:GIRZ33M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 77.97
+ },
+ "competitive-cyclist:GIRZ33N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 82.47
+ },
+ "competitive-cyclist:GIRZ33Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 62.48
+ },
+ "competitive-cyclist:GIRZ34Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 79.98
+ },
+ "competitive-cyclist:GIRZ34S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 209.96
+ },
+ "competitive-cyclist:GIRZ34T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 119.98
+ },
+ "competitive-cyclist:GIRZ34U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 104.97
+ },
+ "competitive-cyclist:GIRZ34V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 131.97
+ },
+ "competitive-cyclist:GIRZ350": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 69.98
+ },
+ "competitive-cyclist:GIRZ351": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 71.97
+ },
+ "competitive-cyclist:GIRZ352": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 51.97
+ },
+ "competitive-cyclist:GIRZ355": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.98
+ },
+ "competitive-cyclist:GIRZ36I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 219.97
+ },
+ "competitive-cyclist:GIRZ38B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 131.97
+ },
+ "competitive-cyclist:GIRZ38C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 244.96
+ },
+ "competitive-cyclist:GIRZ38F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 149.98
+ },
+ "competitive-cyclist:GIRZ38H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 212.48
+ },
+ "competitive-cyclist:GIRZ39O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 99.98
+ },
+ "competitive-cyclist:GIRZ39Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 159.98
+ },
+ "competitive-cyclist:GIRZ39R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 53.98
+ },
+ "competitive-cyclist:GIRZ39T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 139.96
+ },
+ "competitive-cyclist:GIRZ3HU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 224.97
+ },
+ "competitive-cyclist:GYR1WUD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.47
+ },
+ "competitive-cyclist:GYR1WUE": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.47
+ },
+ "competitive-cyclist:GYR1WUF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 44.97
+ },
+ "competitive-cyclist:GYR1WUG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.47
+ },
+ "competitive-cyclist:GYR1WV5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.72
+ },
+ "competitive-cyclist:GYR1WV6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.72
+ },
+ "competitive-cyclist:GYR1WV7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.72
+ },
+ "competitive-cyclist:HPEB00S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 94.24
+ },
+ "competitive-cyclist:HUTF04V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 49.4
+ },
+ "competitive-cyclist:IBSB052": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.97
+ },
+ "competitive-cyclist:IBSB0C4": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Ibis",
+   "category": "framesets",
+   "pct": 0.375,
+   "price": 2499.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "HD6 Mountain Bike Frame",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fibis-hd6-mountain-bike-frame",
+   "variant": "",
+   "was": 3999.0
+  },
+  "last": "2026-12-05",
+  "low": 2499.0
+ },
+ "competitive-cyclist:IBSB0DV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5475.0
+ },
+ "competitive-cyclist:IBSB0E3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1912.0
+ },
+ "competitive-cyclist:IBSB0FG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7199.0
+ },
+ "competitive-cyclist:IBSB0FJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7199.0
+ },
+ "competitive-cyclist:IBSB0FL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7999.0
+ },
+ "competitive-cyclist:IBSB0FN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3499.0
+ },
+ "competitive-cyclist:IBSB0FX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3499.0
+ },
+ "competitive-cyclist:LCYD03F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 70.5
+ },
+ "competitive-cyclist:LCYD03M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 69.55
+ },
+ "competitive-cyclist:LCYD03R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 33.0
+ },
+ "competitive-cyclist:LCYD03S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.8
+ },
+ "competitive-cyclist:LCYD03T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 79.54
+ },
+ "competitive-cyclist:LCYD048": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 55.3
+ },
+ "competitive-cyclist:MAVZ25C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.91
+ },
+ "competitive-cyclist:MAVZ26D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 83.6
+ },
+ "competitive-cyclist:MAVZ26E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 109.5
+ },
+ "competitive-cyclist:MAVZ26F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 195.3
+ },
+ "competitive-cyclist:MAVZ26Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 192.74
+ },
+ "competitive-cyclist:MAVZ26V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 153.3
+ },
+ "competitive-cyclist:MAVZ271": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 124.5
+ },
+ "competitive-cyclist:MAVZ28M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1402.5
+ },
+ "competitive-cyclist:MAVZ28P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1275.0
+ },
+ "competitive-cyclist:MAVZ28Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4292.5
+ },
+ "competitive-cyclist:MAVZ2A1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 143.52
+ },
+ "competitive-cyclist:MAVZ2A2": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 149.4
+ },
+ "competitive-cyclist:MAVZ2A3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 149.5
+ },
+ "competitive-cyclist:MAVZ2AA": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 287.55
+ },
+ "competitive-cyclist:MAVZ2BW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 447.85
+ },
+ "competitive-cyclist:MAVZ2CF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2319.65
+ },
+ "competitive-cyclist:MAVZ2CG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2319.65
+ },
+ "competitive-cyclist:MAVZ2CP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 58.0
+ },
+ "competitive-cyclist:MAVZ2CU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1096.7
+ },
+ "competitive-cyclist:MAVZ2CW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 430.0
+ },
+ "competitive-cyclist:MAVZ2CX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 211.75
+ },
+ "competitive-cyclist:MAVZ2DG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1351.99
+ },
+ "competitive-cyclist:MAVZ2DR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 541.99
+ },
+ "competitive-cyclist:MAVZ2EG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 336.0
+ },
+ "competitive-cyclist:MAVZ2G4": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 479.0
+ },
+ "competitive-cyclist:MAVZ2G8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 500.0
+ },
+ "competitive-cyclist:MAVZ2GA": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 741.99
+ },
+ "competitive-cyclist:MAVZ2GC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 500.0
+ },
+ "competitive-cyclist:MGR002L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 26.52
+ },
+ "competitive-cyclist:MGRG00G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 30.55
+ },
+ "competitive-cyclist:MOS1WUC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 93.75
+ },
+ "competitive-cyclist:MOS1WUD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 280.0
+ },
+ "competitive-cyclist:MUCB03C": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Muc-Off",
+   "category": "accessories",
+   "pct": 0.2,
+   "price": 25.59,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "V2 Tubeless Valve Kit",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fmuc-off-tubeless-valve-kit-v2",
+   "variant": "",
+   "was": 31.99
+  },
+  "last": "2026-12-05",
+  "low": 25.59
+ },
+ "competitive-cyclist:MUCB03R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 41.85
+ },
+ "competitive-cyclist:MUCB04J": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Muc-Off",
+   "category": "accessories",
+   "pct": 0.376,
+   "price": 31.22,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Big Bore Lite Tubeless Valves",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fmuc-off-big-bore-tubeless-valves-lite",
+   "variant": "",
+   "was": 50.0
+  },
+  "last": "2026-12-05",
+  "low": 31.22
+ },
+ "competitive-cyclist:MXX003M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXX003O": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Maxxis",
+   "category": "tires",
+   "pct": 0.25,
+   "price": 63.75,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Minion DHR II Dual Compound/EXO/TR 29in Tire",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fmaxxis-minion-dhr-ii-29",
+   "variant": "",
+   "was": 85.0
+  },
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXX004H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
+ },
+ "competitive-cyclist:MXX004S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXX004T": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Maxxis",
+   "category": "tires",
+   "pct": 0.25,
+   "price": 72.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Minion DHF Wide Trail 3C/EXO/TR 27.5in Tire",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fmaxxis-minion-dhf-wide-trail-3c-exo-tr-tire-27.5in",
+   "variant": "",
+   "was": 96.0
+  },
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXX004U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXX004X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXX005C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXX005E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 82.5
+ },
+ "competitive-cyclist:MXX005F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:MXX005K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.25
+ },
+ "competitive-cyclist:MXX005L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXX005M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 82.5
+ },
+ "competitive-cyclist:MXX005N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 92.8
+ },
+ "competitive-cyclist:MXX005R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
+ },
+ "competitive-cyclist:MXX005V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 67.6
+ },
+ "competitive-cyclist:MXX005X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 81.75
+ },
+ "competitive-cyclist:MXX006G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 82.5
+ },
+ "competitive-cyclist:MXX006S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXX006T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 81.75
+ },
+ "competitive-cyclist:MXX006V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 81.75
+ },
+ "competitive-cyclist:MXX006Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXX006Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 68.25
+ },
+ "competitive-cyclist:MXX007B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXX007C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXX007D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
+ },
+ "competitive-cyclist:MXX007I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXX007Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXXE01D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 81.75
+ },
+ "competitive-cyclist:MXXE01F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE01K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE01L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXXE01N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.5
+ },
+ "competitive-cyclist:MXXE01O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXXE01R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
+ },
+ "competitive-cyclist:MXXE01S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
+ },
+ "competitive-cyclist:MXXE01X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXXE027": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXXE028": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXXE029": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 82.5
+ },
+ "competitive-cyclist:MXXE02A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXXE02B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:MXXE02D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE02E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 68.25
+ },
+ "competitive-cyclist:MXXE02N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 71.25
+ },
+ "competitive-cyclist:MXXE02O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 65.25
+ },
+ "competitive-cyclist:MXXE02T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXXE02U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.25
+ },
+ "competitive-cyclist:MXXE02V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 68.25
+ },
+ "competitive-cyclist:MXXE02X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXXE039": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
+ },
+ "competitive-cyclist:MXXE03A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 46.8
+ },
+ "competitive-cyclist:MXXE03D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE03E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE03F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE03I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE03K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE03L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.0
+ },
+ "competitive-cyclist:MXXE03V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXXE03Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXXE03Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXXE040": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXXE04C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE04D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 68.25
+ },
+ "competitive-cyclist:MXXE04K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.25
+ },
+ "competitive-cyclist:MXXE04R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 68.25
+ },
+ "competitive-cyclist:MXXE04X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
+ },
+ "competitive-cyclist:MXXE050": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
+ },
+ "competitive-cyclist:MXXE053": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXXE054": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXXE055": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE056": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE057": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXXE059": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE05A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE05B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:MXXE05C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:MXXE05D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:MXXE05Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:MXXE068": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:MXXE06Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:MXXE06R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
+ },
+ "competitive-cyclist:MXXE06S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:NIN000G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 121.55
+ },
+ "competitive-cyclist:NIN000N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 128.7
+ },
+ "competitive-cyclist:NIN003G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 116.25
+ },
+ "competitive-cyclist:NIN0047": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 573.75
+ },
+ "competitive-cyclist:NIN004C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 420.75
+ },
+ "competitive-cyclist:NIN1WU1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 193.98
+ },
+ "competitive-cyclist:NIN1WU5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.0
+ },
+ "competitive-cyclist:NIN1WU7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 115.55
+ },
+ "competitive-cyclist:NIN1WV5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 792.0
+ },
+ "competitive-cyclist:NIN1WVF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1017.5
+ },
+ "competitive-cyclist:NIN1WVI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 753.75
+ },
+ "competitive-cyclist:NIN1WVO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1413.0
+ },
+ "competitive-cyclist:NIN1WVR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1743.75
+ },
+ "competitive-cyclist:NIN1WVV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1317.25
+ },
+ "competitive-cyclist:NIN1WWG": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Industry Nine",
+   "category": "accessories",
+   "pct": 0.45,
+   "price": 382.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Hydra Classic Hubset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Findustry-nine-hydra-classic-hubset",
+   "variant": "",
+   "was": 695.0
+  },
+  "last": "2026-12-05",
+  "low": 382.0
+ },
+ "competitive-cyclist:NIN1WWU": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Industry Nine",
+   "category": "accessories",
+   "pct": 0.42,
+   "price": 406.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Hydra2 Classic Boost Hubset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Findustry-nine-hydra2-classic-boost-hubset",
+   "variant": "",
+   "was": 700.0
+  },
+  "last": "2026-12-05",
+  "low": 406.0
+ },
+ "competitive-cyclist:NIN1WWZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1317.25
+ },
+ "competitive-cyclist:NIN1WXM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 547.25
+ },
+ "competitive-cyclist:NIN1WXN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1207.5
+ },
+ "competitive-cyclist:NIN1WXQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 725.0
+ },
+ "competitive-cyclist:NIN1WYJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 479.4
+ },
+ "competitive-cyclist:NIN1WYK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 479.4
+ },
+ "competitive-cyclist:NIN1WYV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 755.99
+ },
+ "competitive-cyclist:NIN1WYX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 584.73
+ },
+ "competitive-cyclist:NIN1WYZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 544.99
+ },
+ "competitive-cyclist:NIN1WZ1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 534.99
+ },
+ "competitive-cyclist:NIN1WZ3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 571.99
+ },
+ "competitive-cyclist:NIN1WZ5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1441.99
+ },
+ "competitive-cyclist:NIN1WZ7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 893.99
+ },
+ "competitive-cyclist:NIN1WZ9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2159.99
+ },
+ "competitive-cyclist:NIN1WZB": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1385.99
+ },
+ "competitive-cyclist:NNR0001": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.0
+ },
+ "competitive-cyclist:NNR0014": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.0
+ },
+ "competitive-cyclist:OGS1WU0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.37
+ },
+ "competitive-cyclist:OUC0009": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.7
+ },
+ "competitive-cyclist:OUC0023": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.99
+ },
+ "competitive-cyclist:OUC002P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 599.99
+ },
+ "competitive-cyclist:OUC002R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 599.99
+ },
+ "competitive-cyclist:PEDF02Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 21.0
+ },
+ "competitive-cyclist:PINI06J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2499.0
+ },
+ "competitive-cyclist:PINI06V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5560.0
+ },
+ "competitive-cyclist:PINI06Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3200.0
+ },
+ "competitive-cyclist:PINI07W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 11625.0
+ },
+ "competitive-cyclist:PIR0046": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 52.14
+ },
+ "competitive-cyclist:PIR1WU9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 57.14
+ },
+ "competitive-cyclist:PIR1WUB": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 57.14
+ },
+ "competitive-cyclist:PIR1WUC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.11
+ },
+ "competitive-cyclist:PIR1WUY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 64.74
+ },
+ "competitive-cyclist:PIR1WVG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 47.84
+ },
+ "competitive-cyclist:PIR1WW5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.9
+ },
+ "competitive-cyclist:PIR1WWH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 29.94
+ },
+ "competitive-cyclist:PIV1X4C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5799.99
+ },
+ "competitive-cyclist:PIV1X52": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6499.99
+ },
+ "competitive-cyclist:PIV1X54": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Pivot",
+   "category": "bikes",
+   "pct": 0.302,
+   "price": 8299.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Mach 4 SL World Cup XX SL Eagle Transmission Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fpivot-mach-4-sl-team-xx-sl-eagle-transmission-mountain-bike",
+   "variant": "",
+   "was": 11899.0
+  },
+  "last": "2026-12-05",
+  "low": 8299.99
+ },
+ "competitive-cyclist:PIV1X55": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Pivot",
+   "category": "bikes",
+   "pct": 0.45,
+   "price": 4399.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Shadowcat Eagle 70/90 Brunch Ride Carbon Wheel Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fpivot-shadowcat-eagle-70-90-brunch-ride-carbon-wheel-mountain-bike",
+   "variant": "",
+   "was": 7999.0
+  },
+  "last": "2026-12-05",
+  "low": 4399.99
+ },
+ "competitive-cyclist:PIV1X57": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3999.99
+ },
+ "competitive-cyclist:PIV1X5B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 9999.99
+ },
+ "competitive-cyclist:PIV1X5I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7499.99
+ },
+ "competitive-cyclist:PIV1X5J": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Pivot",
+   "category": "bikes",
+   "pct": 0.353,
+   "price": 5499.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Shuttle SL Ride Eagle 70/90 E-Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fpivot-shuttle-sl-ride-eagle-70-90-e-bike",
+   "variant": "",
+   "was": 8499.0
+  },
+  "last": "2026-12-05",
+  "low": 5499.99
+ },
+ "competitive-cyclist:PLZ00U7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 33.25
+ },
+ "competitive-cyclist:PLZ00UA": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 44.0
+ },
+ "competitive-cyclist:PLZ00UB": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.88
+ },
+ "competitive-cyclist:PLZ00UC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.95
+ },
+ "competitive-cyclist:PLZO8HG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:PLZO8K1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 170.0
+ },
+ "competitive-cyclist:PLZO8KQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 44.0
+ },
+ "competitive-cyclist:POC0175": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.0
+ },
+ "competitive-cyclist:POCZ1A0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 180.0
+ },
+ "competitive-cyclist:POCZ1A1": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "POC",
+   "category": "apparel",
+   "pct": 0.5,
+   "price": 109.98,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Kortal Helmet",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fpoc-kortal-helmet",
+   "variant": "",
+   "was": 219.95
+  },
+  "last": "2026-12-05",
+  "low": 109.98
+ },
+ "competitive-cyclist:POCZ1A3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.98
+ },
+ "competitive-cyclist:POCZ1BV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 149.98
+ },
+ "competitive-cyclist:POCZ1D8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 55.0
+ },
+ "competitive-cyclist:POCZ1DD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 412.5
+ },
+ "competitive-cyclist:POCZ1DE": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 277.5
+ },
+ "competitive-cyclist:POCZ1E3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 300.0
+ },
+ "competitive-cyclist:POCZ1E4": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 90.0
+ },
+ "competitive-cyclist:POCZ1EG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 85.0
+ },
+ "competitive-cyclist:POCZ1ES": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 180.0
+ },
+ "competitive-cyclist:POCZ1HD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 150.0
+ },
+ "competitive-cyclist:POCZ1HP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 360.0
+ },
+ "competitive-cyclist:POCZ1IG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 375.0
+ },
+ "competitive-cyclist:POCZ1KG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 352.5
+ },
+ "competitive-cyclist:POCZ1KT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 352.5
+ },
+ "competitive-cyclist:POCZ1M4": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 195.0
+ },
+ "competitive-cyclist:POCZ1M5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 270.0
+ },
+ "competitive-cyclist:POCZ1M6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 315.0
+ },
+ "competitive-cyclist:POCZ1MI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 165.0
+ },
+ "competitive-cyclist:POCZ1MJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 165.0
+ },
+ "competitive-cyclist:POCZ1MK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 210.0
+ },
+ "competitive-cyclist:POCZ1ML": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 187.5
+ },
+ "competitive-cyclist:POCZ1MR": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "POC",
+   "category": "apparel",
+   "pct": 0.45,
+   "price": 159.5,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Ventral Air MIPS Helmet",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fpoc-ventral-air-mips-helmet",
+   "variant": "",
+   "was": 290.0
+  },
+  "last": "2026-12-05",
+  "low": 159.5
+ },
+ "competitive-cyclist:POCZ1MS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 255.0
+ },
+ "competitive-cyclist:POCZ1OF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:PRS000H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 201.92
+ },
+ "competitive-cyclist:PRSJ00R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.5
+ },
+ "competitive-cyclist:QRQ802I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 343.2
+ },
+ "competitive-cyclist:QRQ802J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 343.2
+ },
+ "competitive-cyclist:QRQ802L": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Quarq",
+   "category": "tools",
+   "pct": 0.2,
+   "price": 26.4,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "8-Bolt Torx Interface Tool",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fquarq-8-bolt-torx-interface-tool",
+   "variant": "",
+   "was": 33.0
+  },
+  "last": "2026-12-05",
+  "low": 26.4
+ },
+ "competitive-cyclist:QRQ802R": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Quarq",
+   "category": "electronics",
+   "pct": 0.35,
+   "price": 545.35,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "DZERO DUB Road Power Meter Crankset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fquarq-dzero-dub-road-power-meter-crankset",
+   "variant": "",
+   "was": 839.0
+  },
+  "last": "2026-12-05",
+  "low": 545.35
+ },
+ "competitive-cyclist:QRQ802S": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Quarq",
+   "category": "electronics",
+   "pct": 0.35,
+   "price": 412.1,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "DFOUR DUB Road Power Meter Crankset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fquarq-dfour-dub-road-power-meter-crankset",
+   "variant": "",
+   "was": 634.0
+  },
+  "last": "2026-12-05",
+  "low": 412.1
+ },
+ "competitive-cyclist:RCF004R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 27.19
+ },
+ "competitive-cyclist:RCF005F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.75
+ },
+ "competitive-cyclist:RCF006B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.62
+ },
+ "competitive-cyclist:RCF008G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.71
+ },
+ "competitive-cyclist:RCF008I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 300.99
+ },
+ "competitive-cyclist:RCF008K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 325.07
+ },
+ "competitive-cyclist:RCFW08Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 366.79
+ },
+ "competitive-cyclist:RCFW09V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.75
+ },
+ "competitive-cyclist:RCFW09Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.71
+ },
+ "competitive-cyclist:RCFW09Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 28.59
+ },
+ "competitive-cyclist:RCFW0AO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 21.13
+ },
+ "competitive-cyclist:RCFW0AS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.79
+ },
+ "competitive-cyclist:RCFW0AY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 143.19
+ },
+ "competitive-cyclist:RCFW0AZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 108.96
+ },
+ "competitive-cyclist:RCFW0B0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 112.22
+ },
+ "competitive-cyclist:RCFW0B9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.86
+ },
+ "competitive-cyclist:RCFW0DC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 33.0
+ },
+ "competitive-cyclist:RCFW0DH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 26.4
+ },
+ "competitive-cyclist:RCFW0DJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 26.4
+ },
+ "competitive-cyclist:RCFW0DK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 190.12
+ },
+ "competitive-cyclist:RCFW0DL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 209.6
+ },
+ "competitive-cyclist:REN0025": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.5
+ },
+ "competitive-cyclist:REN0026": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 99.4
+ },
+ "competitive-cyclist:REN0029": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 116.34
+ },
+ "competitive-cyclist:REN002K": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Renthal",
+   "category": "accessories",
+   "pct": 0.325,
+   "price": 148.36,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Fatbar Carbon V2",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frenthal-fatbar-carbon",
+   "variant": "",
+   "was": 219.95
+  },
+  "last": "2026-12-05",
+  "low": 148.36
+ },
+ "competitive-cyclist:RIDC074": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Ridley",
+   "category": "framesets",
+   "pct": 0.417,
+   "price": 3499.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Falcn RS Frameset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fridley-falcn-rs-frameset",
+   "variant": "",
+   "was": 6000.0
+  },
+  "last": "2026-12-05",
+  "low": 3499.99
+ },
+ "competitive-cyclist:RIDC07Z": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Ridley",
+   "category": "bikes",
+   "pct": 0.427,
+   "price": 2749.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "ASTR Apex XPLR AXS Gravel Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fridley-astr-apex-xplr-axs-gravel-bike",
+   "variant": "",
+   "was": 4800.0
+  },
+  "last": "2026-12-05",
+  "low": 2749.99
+ },
+ "competitive-cyclist:RIDC082": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Ridley",
+   "category": "framesets",
+   "pct": 0.4,
+   "price": 1499.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "ASTR Gravel Frameset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fridley-astr-gravel-frameset",
+   "variant": "",
+   "was": 2500.0
+  },
+  "last": "2026-12-05",
+  "low": 1499.99
+ },
+ "competitive-cyclist:RIDC085": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3499.99
+ },
+ "competitive-cyclist:RIDC08C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1749.99
+ },
+ "competitive-cyclist:RIDC08I": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Ridley",
+   "category": "framesets",
+   "pct": 0.371,
+   "price": 2199.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Noah Disc 3 Frameset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fridley-noah-disc-3-frameset",
+   "variant": "",
+   "was": 3500.0
+  },
+  "last": "2026-12-05",
+  "low": 2199.99
+ },
+ "competitive-cyclist:RIDC08J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3999.99
+ },
+ "competitive-cyclist:RSX001J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 36.67
+ },
+ "competitive-cyclist:RSX0044": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 26.6
+ },
+ "competitive-cyclist:RSX008W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 28.02
+ },
+ "competitive-cyclist:RSX009B": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "RockShox",
+   "category": "suspension",
+   "pct": 0.526,
+   "price": 165.75,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Charger 2 Damper Upgrade Kit for SID",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frockshox-charger-2-damper-upgrade-kit-for-sid",
+   "variant": "",
+   "was": 350.0
+  },
+  "last": "2026-12-05",
+  "low": 165.75
+ },
+ "competitive-cyclist:RSX009E": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "RockShox",
+   "category": "suspension",
+   "pct": 0.443,
+   "price": 479.75,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Reverb AXS Dropper Seatpost Gen 1",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frockshox-reverb-axs-dropper-seatpost-rsx009e",
+   "variant": "",
+   "was": 861.0
+  },
+  "last": "2026-12-05",
+  "low": 479.75
+ },
+ "competitive-cyclist:RSXB046": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 53.4
+ },
+ "competitive-cyclist:RSXB050": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.8
+ },
+ "competitive-cyclist:RSXB051": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.2
+ },
+ "competitive-cyclist:RSXB052": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 33.38
+ },
+ "competitive-cyclist:RSXB05E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 29.25
+ },
+ "competitive-cyclist:RSXB05Q": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "RockShox",
+   "category": "accessories",
+   "pct": 0.35,
+   "price": 24.05,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "SID SL Ultimate Decal Kit",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frockshox-sid-sl-ultimate-decal-kit",
+   "variant": "",
+   "was": 37.0
+  },
+  "last": "2026-12-05",
+  "low": 24.05
+ },
+ "competitive-cyclist:RSXB05R": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "RockShox",
+   "category": "accessories",
+   "pct": 0.448,
+   "price": 20.44,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "SID Ultimate Decal Kit",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frockshox-sid-ultimate-decal-kit",
+   "variant": "",
+   "was": 37.0
+  },
+  "last": "2026-12-05",
+  "low": 20.44
+ },
+ "competitive-cyclist:RSXB05T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.0
+ },
+ "competitive-cyclist:RSXB06Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 68.0
+ },
+ "competitive-cyclist:RSXB076": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "RockShox",
+   "category": "suspension",
+   "pct": 0.55,
+   "price": 403.2,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "ZEB Select Charger RC 27.5in Boost Fork",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frockshox-zeb-select-charger-rc-27.5in-boost-fork",
+   "variant": "",
+   "was": 896.0
+  },
+  "last": "2026-12-05",
+  "low": 403.2
+ },
+ "competitive-cyclist:RSXB077": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 537.6
+ },
+ "competitive-cyclist:RSXB07B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.87
+ },
+ "competitive-cyclist:RSXB07M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.0
+ },
+ "competitive-cyclist:RSXB07N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 93.6
+ },
+ "competitive-cyclist:RSXB07Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.28
+ },
+ "competitive-cyclist:RSXB07Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.6
+ },
+ "competitive-cyclist:RSXB080": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 405.3
+ },
+ "competitive-cyclist:RSXB083": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.8
+ },
+ "competitive-cyclist:RSXB084": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 404.25
+ },
+ "competitive-cyclist:RSXB085": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 377.3
+ },
+ "competitive-cyclist:RSXB08C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 35.34
+ },
+ "competitive-cyclist:RSXB08J": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "RockShox",
+   "category": "suspension",
+   "pct": 0.35,
+   "price": 1071.85,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Pike Ultimate Flight Attendant 29in Boost Fork",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frockshox-pike-ultimate-flight-attendant-29in-boost-fork",
+   "variant": "",
+   "was": 1649.0
+  },
+  "last": "2026-12-05",
+  "low": 1071.85
+ },
+ "competitive-cyclist:RSXB08N": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "RockShox",
+   "category": "suspension",
+   "pct": 0.3,
+   "price": 895.3,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "ZEB Ultimate Charger 3.1 RC2 27.5in Boost Fork",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frockshox-zeb-ultimate-charger-3.1-rc2-27.5in-boost-fork",
+   "variant": "",
+   "was": 1279.0
+  },
+  "last": "2026-12-05",
+  "low": 895.3
+ },
+ "competitive-cyclist:RSXB08P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1319.25
+ },
+ "competitive-cyclist:RSXB08Q": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "RockShox",
+   "category": "suspension",
+   "pct": 0.3,
+   "price": 839.3,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Lyrik Ultimate Charger 3.1 RC2 27.5in Boost Fork",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frockshox-lyrik-ultimate-charger-3.1-rc2-27.5in-boost-fork",
+   "variant": "",
+   "was": 1199.0
+  },
+  "last": "2026-12-05",
+  "low": 839.3
+ },
+ "competitive-cyclist:RSXB08T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 418.69
+ },
+ "competitive-cyclist:RSXB08U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 219.72
+ },
+ "competitive-cyclist:RSXB08X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.85
+ },
+ "competitive-cyclist:RSXB0AT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.95
+ },
+ "competitive-cyclist:RSXB0AW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.74
+ },
+ "competitive-cyclist:RSXB0B0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 30.58
+ },
+ "competitive-cyclist:RSXB0B7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 73.95
+ },
+ "competitive-cyclist:RVJ000O": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Roval",
+   "category": "cockpit",
+   "pct": 0.4,
+   "price": 359.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Alpinist SL Cockpit",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Froval-alpinist-cockpit",
+   "variant": "",
+   "was": 599.99
+  },
+  "last": "2026-12-05",
+  "low": 359.99
+ },
+ "competitive-cyclist:RVJ0015": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 913.75
+ },
+ "competitive-cyclist:RVJ001R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 346.86
+ },
+ "competitive-cyclist:RVJ001T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 307.5
+ },
+ "competitive-cyclist:RVJ0028": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 416.25
+ },
+ "competitive-cyclist:RVJ002A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 360.0
+ },
+ "competitive-cyclist:RVJ002B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 675.3
+ },
+ "competitive-cyclist:RVJ002F": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Roval",
+   "category": "wheels",
+   "pct": 0.25,
+   "price": 487.5,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Traverse SL II I9 1/1 Carbon Wheel - 29in",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Froval-traverse-sl-ii-i9-1-1-carbon-wheel-29in",
+   "variant": "",
+   "was": 650.0
+  },
+  "last": "2026-12-05",
+  "low": 487.5
+ },
+ "competitive-cyclist:RVJ002L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 846.3
+ },
+ "competitive-cyclist:RVJ0034": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1148.99
+ },
+ "competitive-cyclist:RVJ003A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1739.99
+ },
+ "competitive-cyclist:RVV002J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 615.12
+ },
+ "competitive-cyclist:RVV002L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1231.44
+ },
+ "competitive-cyclist:RVV0031": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 419.4
+ },
+ "competitive-cyclist:RVV003Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 479.4
+ },
+ "competitive-cyclist:RVV003X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 879.45
+ },
+ "competitive-cyclist:RVV004O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1505.99
+ },
+ "competitive-cyclist:RVV004Q": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Reserve",
+   "category": "tires",
+   "pct": 0.212,
+   "price": 699.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "30 HD Alloy DT 350 Wheelset + Vittoria Tire Bundle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Freserve-30-hd-alloy-dt-350-wheelset-vittoria-tire-bundle",
+   "variant": "",
+   "was": 886.98
+  },
+  "last": "2026-12-05",
+  "low": 699.0
+ },
+ "competitive-cyclist:RVV004S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 699.0
+ },
+ "competitive-cyclist:RVV004U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1696.99
+ },
+ "competitive-cyclist:RVV004W": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Reserve",
+   "category": "tires",
+   "pct": 0.212,
+   "price": 699.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "30 SL Alloy DT 350 Wheelset + Vittoria Tire Bundle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Freserve-30-sl-alloy-dt-350-wheelset-vittoria-tire-bundle",
+   "variant": "",
+   "was": 886.98
+  },
+  "last": "2026-12-05",
+  "low": 699.0
+ },
+ "competitive-cyclist:RVV004Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 556.0
+ },
+ "competitive-cyclist:RVV0050": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1505.99
+ },
+ "competitive-cyclist:RVV0058": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2360.99
+ },
+ "competitive-cyclist:RVV005C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1730.99
+ },
+ "competitive-cyclist:RVV005I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2341.99
+ },
+ "competitive-cyclist:SCHG01B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.92
+ },
+ "competitive-cyclist:SCO00K9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 71.99
+ },
+ "competitive-cyclist:SCOL17L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 118.99
+ },
+ "competitive-cyclist:SCOL194": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 65.99
+ },
+ "competitive-cyclist:SCOL1F2": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 314.96
+ },
+ "competitive-cyclist:SCOL1HV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3749.99
+ },
+ "competitive-cyclist:SCOL1HW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6749.99
+ },
+ "competitive-cyclist:SCOL1HX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3999.0
+ },
+ "competitive-cyclist:SCOL1HZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3999.99
+ },
+ "competitive-cyclist:SCOL1JJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2239.99
+ },
+ "competitive-cyclist:SCOL1JO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 12000.0
+ },
+ "competitive-cyclist:SCOL1WF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 174.99
+ },
+ "competitive-cyclist:SCOL1WN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6749.99
+ },
+ "competitive-cyclist:SCQ00IH": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Specialized",
+   "category": "apparel",
+   "pct": 0.65,
+   "price": 148.75,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "S-Works Ares Road Shoe",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-s-works-ares-road-shoe-mens-scq00ih",
+   "variant": "",
+   "was": 424.99
+  },
+  "last": "2026-12-05",
+  "low": 148.75
+ },
+ "competitive-cyclist:SCQ00LJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4250.0
+ },
+ "competitive-cyclist:SCQ00TT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 49.99
+ },
+ "competitive-cyclist:SCQ00UY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 150.0
+ },
+ "competitive-cyclist:SCQ00UZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 224.99
+ },
+ "competitive-cyclist:SCQ00V0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 324.99
+ },
+ "competitive-cyclist:SCQ00V9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.99
+ },
+ "competitive-cyclist:SCQ1WVX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 47.21
+ },
+ "competitive-cyclist:SCQ1WWC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.0
+ },
+ "competitive-cyclist:SCQ1WX8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 62.93
+ },
+ "competitive-cyclist:SCQ1WZ4": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Specialized",
+   "category": "framesets",
+   "pct": 0.171,
+   "price": 4559.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "S-Works Tarmac SL8 Frameset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-s-works-tarmac-sl8-frameset",
+   "variant": "",
+   "was": 5500.0
+  },
+  "last": "2026-12-05",
+  "low": 4559.99
+ },
+ "competitive-cyclist:SCQ1X05": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 174.99
+ },
+ "competitive-cyclist:SCQ1X0A": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Specialized",
+   "category": "apparel",
+   "pct": 0.25,
+   "price": 149.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Torch 2.0 Cycling Shoe",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-torch-2.0-cycling-shoe",
+   "variant": "",
+   "was": 199.99
+  },
+  "last": "2026-12-05",
+  "low": 149.99
+ },
+ "competitive-cyclist:SCQ1X0B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 209.99
+ },
+ "competitive-cyclist:SCQ1X4D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4425.0
+ },
+ "competitive-cyclist:SELA09T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 209.93
+ },
+ "competitive-cyclist:SELA0AJ": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Selle Italia",
+   "category": "cockpit",
+   "pct": 0.35,
+   "price": 246.94,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "FLITE Boost Kit Carbonio Saddle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fselle-italia-flite-boost-kit-carbon-saddle-mens",
+   "variant": "",
+   "was": 379.9
+  },
+  "last": "2026-12-05",
+  "low": 246.94
+ },
+ "competitive-cyclist:SELA0BM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 71.0
+ },
+ "competitive-cyclist:SELA0BU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 55.0
+ },
+ "competitive-cyclist:SELA0D1": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Selle Italia",
+   "category": "cockpit",
+   "pct": 0.3,
+   "price": 335.93,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "SLR Boost 3D Superflow Carbon Saddle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fselle-italia-slr-boost-3d-superflow-carbon-saddle",
+   "variant": "",
+   "was": 479.9
+  },
+  "last": "2026-12-05",
+  "low": 335.93
+ },
+ "competitive-cyclist:SHI000M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 21.0
+ },
+ "competitive-cyclist:SHI000N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.5
+ },
+ "competitive-cyclist:SHI000T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 30.83
+ },
+ "competitive-cyclist:SHI000Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.27
+ },
+ "competitive-cyclist:SHI001I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 77.5
+ },
+ "competitive-cyclist:SHI002D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 27.0
+ },
+ "competitive-cyclist:SHI002I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 28.8
+ },
+ "competitive-cyclist:SHI002Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 26.41
+ },
+ "competitive-cyclist:SHI005I": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "drivetrain",
+   "pct": 0.485,
+   "price": 455.78,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "XTR Di2 RD-M9050 Rear Derailleur",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-xtr-di2-rd-m9050-rear-derailleur",
+   "variant": "",
+   "was": 885.0
+  },
+  "last": "2026-12-05",
+  "low": 455.78
+ },
+ "competitive-cyclist:SHI007P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 22.49
+ },
+ "competitive-cyclist:SHI007U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 36.0
+ },
+ "competitive-cyclist:SHI007V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 84.5
+ },
+ "competitive-cyclist:SHI008G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:SHI008U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.24
+ },
+ "competitive-cyclist:SHI008V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.6
+ },
+ "competitive-cyclist:SHI0096": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 75.0
+ },
+ "competitive-cyclist:SHI00AO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 52.14
+ },
+ "competitive-cyclist:SHI00B6": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "brakes",
+   "pct": 0.25,
+   "price": 206.25,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Saint M820 Disc Brakes",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-saint-m820-disc-brakes",
+   "variant": "",
+   "was": 275.0
+  },
+  "last": "2026-12-05",
+  "low": 206.25
+ },
+ "competitive-cyclist:SHI00BD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 29.25
+ },
+ "competitive-cyclist:SHI00BJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.58
+ },
+ "competitive-cyclist:SHI00BX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 49.99
+ },
+ "competitive-cyclist:SHI00CC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 33.08
+ },
+ "competitive-cyclist:SHI00CD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.22
+ },
+ "competitive-cyclist:SHI00CF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 145.0
+ },
+ "competitive-cyclist:SHI00CG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 246.42
+ },
+ "competitive-cyclist:SHI00CH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 86.88
+ },
+ "competitive-cyclist:SHI00CL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 99.19
+ },
+ "competitive-cyclist:SHI00CR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 37.5
+ },
+ "competitive-cyclist:SHI00CS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.25
+ },
+ "competitive-cyclist:SHI00DF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 27.95
+ },
+ "competitive-cyclist:SHI00DN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 39.86
+ },
+ "competitive-cyclist:SHI00DQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 200.68
+ },
+ "competitive-cyclist:SHI00DR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 454.23
+ },
+ "competitive-cyclist:SHI00DS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 92.39
+ },
+ "competitive-cyclist:SHI00DT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 317.85
+ },
+ "competitive-cyclist:SHI00DU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 225.0
+ },
+ "competitive-cyclist:SHI00DV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 225.0
+ },
+ "competitive-cyclist:SHI00EI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 58.52
+ },
+ "competitive-cyclist:SHI00EN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 129.27
+ },
+ "competitive-cyclist:SHI00EO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 247.5
+ },
+ "competitive-cyclist:SHI00EP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 217.5
+ },
+ "competitive-cyclist:SHI00ET": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.94
+ },
+ "competitive-cyclist:SHI00EV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 115.5
+ },
+ "competitive-cyclist:SHI00EW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 99.31
+ },
+ "competitive-cyclist:SHI00EX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 77.44
+ },
+ "competitive-cyclist:SHI00FP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 139.75
+ },
+ "competitive-cyclist:SHI00FQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 30.24
+ },
+ "competitive-cyclist:SHI00FR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 21.7
+ },
+ "competitive-cyclist:SHI00FT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 382.5
+ },
+ "competitive-cyclist:SHI00FY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.39
+ },
+ "competitive-cyclist:SHI00FZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.88
+ },
+ "competitive-cyclist:SHI00G0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 190.97
+ },
+ "competitive-cyclist:SHI00G2": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 203.0
+ },
+ "competitive-cyclist:SHI00G3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 150.0
+ },
+ "competitive-cyclist:SHI00G4": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 81.99
+ },
+ "competitive-cyclist:SHI00GA": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 250.25
+ },
+ "competitive-cyclist:SHI00HE": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.75
+ },
+ "competitive-cyclist:SHI00HF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 71.25
+ },
+ "competitive-cyclist:SHI00I4": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.78
+ },
+ "competitive-cyclist:SHI00KF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 73.5
+ },
+ "competitive-cyclist:SHI00KH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 37.71
+ },
+ "competitive-cyclist:SHI00KI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.0
+ },
+ "competitive-cyclist:SHI00KK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 52.5
+ },
+ "competitive-cyclist:SHI00KL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 39.97
+ },
+ "competitive-cyclist:SHI00KN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 35.32
+ },
+ "competitive-cyclist:SHI00KO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.25
+ },
+ "competitive-cyclist:SHI00KV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 29.25
+ },
+ "competitive-cyclist:SHI00L2": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 325.38
+ },
+ "competitive-cyclist:SHI00L3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 303.06
+ },
+ "competitive-cyclist:SHI00L5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 401.47
+ },
+ "competitive-cyclist:SHI00L6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 75.68
+ },
+ "competitive-cyclist:SHI00L7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 212.95
+ },
+ "competitive-cyclist:SHI00L8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 223.43
+ },
+ "competitive-cyclist:SHI00L9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 198.0
+ },
+ "competitive-cyclist:SHI00LB": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 99.16
+ },
+ "competitive-cyclist:SHI00LK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 41.81
+ },
+ "competitive-cyclist:SHI00LM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.6
+ },
+ "competitive-cyclist:SHI00LN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 137.04
+ },
+ "competitive-cyclist:SHI00MF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 150.0
+ },
+ "competitive-cyclist:SHI00MK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.2
+ },
+ "competitive-cyclist:SHI00MM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 22.0
+ },
+ "competitive-cyclist:SHI00MP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 36.0
+ },
+ "competitive-cyclist:SHI00MU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 459.98
+ },
+ "competitive-cyclist:SHI00MW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 434.99
+ },
+ "competitive-cyclist:SHI00N4": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.75
+ },
+ "competitive-cyclist:SHI00N6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 86.25
+ },
+ "competitive-cyclist:SHI00N7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 90.0
+ },
+ "competitive-cyclist:SHI00N9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 108.75
+ },
+ "competitive-cyclist:SHI00NN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 206.25
+ },
+ "competitive-cyclist:SHI00NO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 228.0
+ },
+ "competitive-cyclist:SHI00NW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 93.75
+ },
+ "competitive-cyclist:SHI00NX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:SHI00NY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 150.0
+ },
+ "competitive-cyclist:SHI00NZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 157.5
+ },
+ "competitive-cyclist:SHI00OQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 89.38
+ },
+ "competitive-cyclist:SHI0101": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 22.1
+ },
+ "competitive-cyclist:SHI0259": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.0
+ },
+ "competitive-cyclist:SHI0332": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.11
+ },
+ "competitive-cyclist:SHI0394": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 25.71
+ },
+ "competitive-cyclist:SHI0398": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.2
+ },
+ "competitive-cyclist:SHI0430": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 30.05
+ },
+ "competitive-cyclist:SHI0461": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 33.0
+ },
+ "competitive-cyclist:SHI0493": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 23.65
+ },
+ "competitive-cyclist:SHI0513": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 35.4
+ },
+ "competitive-cyclist:SHI0535": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 27.0
+ },
+ "competitive-cyclist:SHI0625": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 110.5
+ },
+ "competitive-cyclist:SHI0650": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 96.4
+ },
+ "competitive-cyclist:SHIU17C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 53.38
+ },
+ "competitive-cyclist:SHIU182": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.65
+ },
+ "competitive-cyclist:SHIU183": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 348.75
+ },
+ "competitive-cyclist:SHIU189": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 136.5
+ },
+ "competitive-cyclist:SHIU18C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 181.55
+ },
+ "competitive-cyclist:SHIU18D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 164.85
+ },
+ "competitive-cyclist:SHIU18F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.1
+ },
+ "competitive-cyclist:SHIU18G": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "brakes",
+   "pct": 0.4,
+   "price": 120.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "XT BR-M8100 Disc Brake",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-xt-br-m8100-disc-brake",
+   "variant": "",
+   "was": 200.0
+  },
+  "last": "2026-12-05",
+  "low": 120.0
+ },
+ "competitive-cyclist:SHIU18H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 198.75
+ },
+ "competitive-cyclist:SHIU18I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 85.73
+ },
+ "competitive-cyclist:SHIU18J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:SHIU18L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.1
+ },
+ "competitive-cyclist:SHIU18M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.0
+ },
+ "competitive-cyclist:SHIU18O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 58.93
+ },
+ "competitive-cyclist:SHIU18Z": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "brakes",
+   "pct": 0.34,
+   "price": 174.95,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "SLX BR-M7120 Disc Brake",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-slx-br-m7120-disc-brake",
+   "variant": "",
+   "was": 265.0
+  },
+  "last": "2026-12-05",
+  "low": 174.95
+ },
+ "competitive-cyclist:SHIU192": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.78
+ },
+ "competitive-cyclist:SHIU193": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 109.99
+ },
+ "competitive-cyclist:SHIU195": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 159.0
+ },
+ "competitive-cyclist:SHIU196": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 169.99
+ },
+ "competitive-cyclist:SHIU199": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 139.99
+ },
+ "competitive-cyclist:SHIU19J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 229.99
+ },
+ "competitive-cyclist:SHIU19L": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "brakes",
+   "pct": 0.376,
+   "price": 289.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "GRX ST-RX815 Di2 Shifter & Disc Brake Caliper",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-grx-st-rx815-di2-shifter-disc-brake-caliper",
+   "variant": "",
+   "was": 465.0
+  },
+  "last": "2026-12-05",
+  "low": 289.99
+ },
+ "competitive-cyclist:SHIU19M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 187.5
+ },
+ "competitive-cyclist:SHIU19N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 189.99
+ },
+ "competitive-cyclist:SHIU19Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 356.25
+ },
+ "competitive-cyclist:SHIU19R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 360.0
+ },
+ "competitive-cyclist:SHIU19S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.94
+ },
+ "competitive-cyclist:SHIU19U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 288.75
+ },
+ "competitive-cyclist:SHIU19W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 170.5
+ },
+ "competitive-cyclist:SHIU1A0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1A1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 112.5
+ },
+ "competitive-cyclist:SHIU1A5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 27.75
+ },
+ "competitive-cyclist:SHIU1A6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 29.64
+ },
+ "competitive-cyclist:SHIU1AU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 67.5
+ },
+ "competitive-cyclist:SHIU1BI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1BK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 112.5
+ },
+ "competitive-cyclist:SHIU1C1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.2
+ },
+ "competitive-cyclist:SHIU1C2": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 22.4
+ },
+ "competitive-cyclist:SHIU1C3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.5
+ },
+ "competitive-cyclist:SHIU1C6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.25
+ },
+ "competitive-cyclist:SHIU1C7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:SHIU1C9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.0
+ },
+ "competitive-cyclist:SHIU1CA": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 75.0
+ },
+ "competitive-cyclist:SHIU1CC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 37.76
+ },
+ "competitive-cyclist:SHIU1CD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.0
+ },
+ "competitive-cyclist:SHIU1CF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.25
+ },
+ "competitive-cyclist:SHIU1CG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.5
+ },
+ "competitive-cyclist:SHIU1CH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 62.55
+ },
+ "competitive-cyclist:SHIU1CI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 62.48
+ },
+ "competitive-cyclist:SHIU1CK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 52.5
+ },
+ "competitive-cyclist:SHIU1CN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 23.93
+ },
+ "competitive-cyclist:SHIU1CR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 21.45
+ },
+ "competitive-cyclist:SHIU1CU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.25
+ },
+ "competitive-cyclist:SHIU1D4": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.5
+ },
+ "competitive-cyclist:SHIU1D8": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "drivetrain",
+   "pct": 0.374,
+   "price": 115.78,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "XT FC-M8130 1x Crank Arms",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-xt-fc-m8130-1x-crank-arms",
+   "variant": "",
+   "was": 185.0
+  },
+  "last": "2026-12-05",
+  "low": 115.78
+ },
+ "competitive-cyclist:SHIU1DB": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 44.8
+ },
+ "competitive-cyclist:SHIU1DG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 82.5
+ },
+ "competitive-cyclist:SHIU1DL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.8
+ },
+ "competitive-cyclist:SHIU1EC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 169.99
+ },
+ "competitive-cyclist:SHIU1EI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 499.99
+ },
+ "competitive-cyclist:SHIU1EO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1371.0
+ },
+ "competitive-cyclist:SHIU1EP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1256.75
+ },
+ "competitive-cyclist:SHIU1EQ": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "wheels",
+   "pct": 0.45,
+   "price": 1355.75,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Dura-Ace WH-R9270 C60 Carbon Road Wheelset - Tubeless",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-dura-ace-wh-r9270-c60-carbon-road-wheelset-tubeless",
+   "variant": "",
+   "was": 2465.0
+  },
+  "last": "2026-12-05",
+  "low": 1355.75
+ },
+ "competitive-cyclist:SHIU1ER": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 50.48
+ },
+ "competitive-cyclist:SHIU1EV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 28.5
+ },
+ "competitive-cyclist:SHIU1EW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.52
+ },
+ "competitive-cyclist:SHIU1FC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1177.5
+ },
+ "competitive-cyclist:SHIU1FE": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "wheels",
+   "pct": 0.25,
+   "price": 1335.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Ultegra WH-R8170 C60 Carbon Road Wheelset - Tubeless",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-ultegra-wh-r8170-c60-carbon-road-wheelset-tubeless",
+   "variant": "",
+   "was": 1780.0
+  },
+  "last": "2026-12-05",
+  "low": 1335.0
+ },
+ "competitive-cyclist:SHIU1FG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 86.15
+ },
+ "competitive-cyclist:SHIU1FH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 338.63
+ },
+ "competitive-cyclist:SHIU1FX": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "drivetrain",
+   "pct": 0.25,
+   "price": 146.25,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Saint PD-M821 SPD Pedals",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-saint-pd-m821-spd-pedal",
+   "variant": "",
+   "was": 195.0
+  },
+  "last": "2026-12-05",
+  "low": 146.25
+ },
+ "competitive-cyclist:SHIU1G0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.75
+ },
+ "competitive-cyclist:SHIU1GE": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 23.09
+ },
+ "competitive-cyclist:SHIU1GG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.5
+ },
+ "competitive-cyclist:SHIU1GH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.5
+ },
+ "competitive-cyclist:SHIU1GJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1GK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 243.75
+ },
+ "competitive-cyclist:SHIU1GL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 360.0
+ },
+ "competitive-cyclist:SHIU1GN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 288.0
+ },
+ "competitive-cyclist:SHIU1GO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1GP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1GQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1GR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 210.0
+ },
+ "competitive-cyclist:SHIU1GS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 102.0
+ },
+ "competitive-cyclist:SHIU1GT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 180.0
+ },
+ "competitive-cyclist:SHIU1GX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 76.5
+ },
+ "competitive-cyclist:SHIU1HF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 184.99
+ },
+ "competitive-cyclist:SHIU1HI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 162.72
+ },
+ "competitive-cyclist:SHIU1HJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1263.75
+ },
+ "competitive-cyclist:SHIU1HK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 618.75
+ },
+ "competitive-cyclist:SHIU1HL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.2
+ },
+ "competitive-cyclist:SHIU1HM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 52.5
+ },
+ "competitive-cyclist:SHIU1HO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 963.75
+ },
+ "competitive-cyclist:SHIU1HP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 468.75
+ },
+ "competitive-cyclist:SHIU1HQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 963.75
+ },
+ "competitive-cyclist:SHIU1HR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 468.75
+ },
+ "competitive-cyclist:SHIU1HU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.0
+ },
+ "competitive-cyclist:SHIU1HZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.0
+ },
+ "competitive-cyclist:SHIU1I0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 147.0
+ },
+ "competitive-cyclist:SHIU1I8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 243.75
+ },
+ "competitive-cyclist:SHIU1IC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1IF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 112.5
+ },
+ "competitive-cyclist:SHIU1IG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 112.5
+ },
+ "competitive-cyclist:SHIU1IH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 150.0
+ },
+ "competitive-cyclist:SHIU1II": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 247.5
+ },
+ "competitive-cyclist:SHIU1IJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 112.5
+ },
+ "competitive-cyclist:SHIU1IK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 112.5
+ },
+ "competitive-cyclist:SHIU1IL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1IM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 187.5
+ },
+ "competitive-cyclist:SHIU1IO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.5
+ },
+ "competitive-cyclist:SHIU1M4": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 618.75
+ },
+ "competitive-cyclist:SHIU1M5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1248.75
+ },
+ "competitive-cyclist:SHIU1MD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 91.0
+ },
+ "competitive-cyclist:SHIU1ME": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 187.5
+ },
+ "competitive-cyclist:SHIU1MF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 243.75
+ },
+ "competitive-cyclist:SHIU1ML": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 202.5
+ },
+ "competitive-cyclist:SHIU1MM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 202.5
+ },
+ "competitive-cyclist:SHIU1MN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 202.5
+ },
+ "competitive-cyclist:SHIU1MO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 393.75
+ },
+ "competitive-cyclist:SHIU1MP": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "apparel",
+   "pct": 0.25,
+   "price": 393.75,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "RC903PWR S-PHYRE Wide Cycling Shoe - Men's",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-rc903pwr-s-phyre-wide-cycling-shoe-mens",
+   "variant": "",
+   "was": 525.0
+  },
+  "last": "2026-12-05",
+  "low": 393.75
+ },
+ "competitive-cyclist:SHIU1MQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 288.75
+ },
+ "competitive-cyclist:SHIU1MR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 360.0
+ },
+ "competitive-cyclist:SHIU1MS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 360.0
+ },
+ "competitive-cyclist:SHIU1MT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 187.5
+ },
+ "competitive-cyclist:SHIU1MX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 90.0
+ },
+ "competitive-cyclist:SHIU1MY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 90.0
+ },
+ "competitive-cyclist:SHIU1MZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1N0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1N1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1O2": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 225.0
+ },
+ "competitive-cyclist:SHIU1O3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 206.25
+ },
+ "competitive-cyclist:SHIU1O5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 150.0
+ },
+ "competitive-cyclist:SHIU1O6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1O7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1O8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1O9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 360.0
+ },
+ "competitive-cyclist:SHIU1OA": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 360.0
+ },
+ "competitive-cyclist:SHIU1OB": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 90.0
+ },
+ "competitive-cyclist:SHIU1OC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 90.0
+ },
+ "competitive-cyclist:SHIU1OD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1OE": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1OF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 105.0
+ },
+ "competitive-cyclist:SHIU1OG": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1OH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1OI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 142.5
+ },
+ "competitive-cyclist:SHIU1OJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 195.0
+ },
+ "competitive-cyclist:SHIU1OK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 195.0
+ },
+ "competitive-cyclist:SHIU1OL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 195.0
+ },
+ "competitive-cyclist:SHIU1OM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 360.0
+ },
+ "competitive-cyclist:SHIU1PC": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "wheels",
+   "pct": 0.25,
+   "price": 187.5,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Deore XT M8200 27.5in Wheel - Tubeless",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-deore-xt-m8200-27.5in-wheel-tubeless",
+   "variant": "",
+   "was": 250.0
+  },
+  "last": "2026-12-05",
+  "low": 187.5
+ },
+ "competitive-cyclist:SHIU1PD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 187.5
+ },
+ "competitive-cyclist:SHIU1PE": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 427.5
+ },
+ "competitive-cyclist:SHIU1QD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 862.5
+ },
+ "competitive-cyclist:SHIU1QE": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "wheels",
+   "pct": 0.25,
+   "price": 1800.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "XTR M9200 29in Wheelset - Tubeless",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-xtr-m9200-29in-wheelset-tubeless",
+   "variant": "",
+   "was": 2400.0
+  },
+  "last": "2026-12-05",
+  "low": 1800.0
+ },
+ "competitive-cyclist:SHIU1QH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 600.0
+ },
+ "competitive-cyclist:SHIU1QI": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "wheels",
+   "pct": 0.25,
+   "price": 1286.25,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "XTR M9220 29in Wheelset - Tubeless",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-xtr-m9220-29in-wheelset-tubeless",
+   "variant": "",
+   "was": 1715.0
+  },
+  "last": "2026-12-05",
+  "low": 1286.25
+ },
+ "competitive-cyclist:SHIU1QN": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "drivetrain",
+   "pct": 0.25,
+   "price": 195.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "XTR PD-M9220 Pedal",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-xtr-pd-m9220-pedal",
+   "variant": "",
+   "was": 260.0
+  },
+  "last": "2026-12-05",
+  "low": 195.0
+ },
+ "competitive-cyclist:SHIU1TZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 427.5
+ },
+ "competitive-cyclist:SHIU302": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 225.0
+ },
+ "competitive-cyclist:SHIU304": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 225.0
+ },
+ "competitive-cyclist:SHIU30X": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "apparel",
+   "pct": 0.6,
+   "price": 180.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "RC903 S-PHYRE Cycling Shoe - Men's",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-rc903-s-phyre-cycling-shoe-mens",
+   "variant": "",
+   "was": 450.0
+  },
+  "last": "2026-12-05",
+  "low": 180.0
+ },
+ "competitive-cyclist:SHIU33O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 30.95
+ },
+ "competitive-cyclist:SHIU345": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 362.5
+ },
+ "competitive-cyclist:SHIU36L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 570.0
+ },
+ "competitive-cyclist:SHIU36N": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "tires",
+   "pct": 0.248,
+   "price": 570.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Deore XT M8200 TLR Wheelset + Vittoria Tire Bundle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-deore-xt-m8200-tlr-wheelset-vittoria-tire-bundle",
+   "variant": "",
+   "was": 757.98
+  },
+  "last": "2026-12-05",
+  "low": 570.0
+ },
+ "competitive-cyclist:SHIU36P": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "tires",
+   "pct": 0.382,
+   "price": 1507.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Dura-Ace WH-R9270 C36 Carb Rd TLR Whlset+Vittoria Tire Bndle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-dura-ace-wh-r9270-c36-carb-rd-tlr-whlsetvittoria-tire-bndle",
+   "variant": "",
+   "was": 2438.98
+  },
+  "last": "2026-12-05",
+  "low": 1507.99
+ },
+ "competitive-cyclist:SHIU36R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1524.99
+ },
+ "competitive-cyclist:SHIU36T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1586.99
+ },
+ "competitive-cyclist:SHIU36Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 475.0
+ },
+ "competitive-cyclist:SHIU371": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 475.0
+ },
+ "competitive-cyclist:SHIU373": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 480.0
+ },
+ "competitive-cyclist:SHIU37B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 510.0
+ },
+ "competitive-cyclist:SHIU37D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 385.0
+ },
+ "competitive-cyclist:SHIU37F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 465.0
+ },
+ "competitive-cyclist:SLCD03Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 169.99
+ },
+ "competitive-cyclist:SLCD03S": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.101,
+   "price": 169.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Complete Chain Waxing Kit - Summit Club+ Exclusive",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-complete-chain-waxing-kit-summit-club-exclusive",
+   "variant": "",
+   "was": 188.99
+  },
+  "last": "2026-12-05",
+  "low": 169.99
+ },
+ "competitive-cyclist:SLCD03W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 57.99
+ },
+ "competitive-cyclist:SLCD046": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.99
+ },
+ "competitive-cyclist:SLCD04A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 213.99
+ },
+ "competitive-cyclist:SMI00HX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 120.0
+ },
+ "competitive-cyclist:SMI00KV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 171.0
+ },
+ "competitive-cyclist:SMI00KW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 171.0
+ },
+ "competitive-cyclist:SMIZ99F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 262.5
+ },
+ "competitive-cyclist:SMIZ9G9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 90.0
+ },
+ "competitive-cyclist:SMIZ9GC": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.0
+ },
+ "competitive-cyclist:SMIZ9HY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 149.5
+ },
+ "competitive-cyclist:SMIZ9HZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 138.0
+ },
+ "competitive-cyclist:SNZK1N3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4099.0
+ },
+ "competitive-cyclist:SNZK1NS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5799.0
+ },
+ "competitive-cyclist:SNZK1NV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7949.0
+ },
+ "competitive-cyclist:SNZK1NW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 9949.0
+ },
+ "competitive-cyclist:SNZK1NX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7949.0
+ },
+ "competitive-cyclist:SNZK1NY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 11449.0
+ },
+ "competitive-cyclist:SNZK1O2": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3249.0
+ },
+ "competitive-cyclist:SNZK1O3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7499.0
+ },
+ "competitive-cyclist:SNZK1O4": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.199,
+   "price": 6649.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Bronson CC X0 AXS Transmission Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-bronson-cc-x0-axs-transmission-mountain-bike",
+   "variant": "",
+   "was": 8299.0
+  },
+  "last": "2026-12-05",
+  "low": 6649.0
+ },
+ "competitive-cyclist:SNZK1OF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5449.0
+ },
+ "competitive-cyclist:SNZK1OJ": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.198,
+   "price": 7499.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Hightower CC X0 AXS Transmission Carbon Wheel Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-hightower-cc-x0-axs-transmission-carbon-wheel-mountain-bike",
+   "variant": "",
+   "was": 9349.0
+  },
+  "last": "2026-12-05",
+  "low": 7499.0
+ },
+ "competitive-cyclist:SNZK1OK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6649.0
+ },
+ "competitive-cyclist:SNZK1OL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 9099.0
+ },
+ "competitive-cyclist:SNZK1OM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6149.0
+ },
+ "competitive-cyclist:SNZK1ON": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3549.0
+ },
+ "competitive-cyclist:SNZK1OO": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 8299.0
+ },
+ "competitive-cyclist:SNZK1OP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7399.0
+ },
+ "competitive-cyclist:SNZK1OQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5799.0
+ },
+ "competitive-cyclist:SNZK1OR": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.2,
+   "price": 7799.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Nomad CC X0 AXS Transmission Carbon Wheel Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-nomad-c-x0-axs-transmission-carbon-wheel-mountain-bike-snzk1or",
+   "variant": "",
+   "was": 9749.0
+  },
+  "last": "2026-12-05",
+  "low": 7799.0
+ },
+ "competitive-cyclist:SNZK1OS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6949.0
+ },
+ "competitive-cyclist:SNZK1OT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3349.0
+ },
+ "competitive-cyclist:SNZK1OU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5799.0
+ },
+ "competitive-cyclist:SNZK1OV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6349.0
+ },
+ "competitive-cyclist:SNZK1P0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4049.0
+ },
+ "competitive-cyclist:SNZK1PL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4849.0
+ },
+ "competitive-cyclist:SNZK1PP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6649.0
+ },
+ "competitive-cyclist:SNZK1PQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7749.0
+ },
+ "competitive-cyclist:SNZK1PR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 8649.0
+ },
+ "competitive-cyclist:SNZK1PS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 10649.0
+ },
+ "competitive-cyclist:SNZK1Q0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5199.0
+ },
+ "competitive-cyclist:SNZK1Q8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6649.0
+ },
+ "competitive-cyclist:SNZK1Q9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7749.0
+ },
+ "competitive-cyclist:SNZK1QH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5799.0
+ },
+ "competitive-cyclist:SNZK1QJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6649.0
+ },
+ "competitive-cyclist:SNZK1QK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6949.0
+ },
+ "competitive-cyclist:SNZK1QR": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4649.0
+ },
+ "competitive-cyclist:SNZK1QS": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5299.0
+ },
+ "competitive-cyclist:SNZK1QT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 8549.0
+ },
+ "competitive-cyclist:SNZK1QU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 9599.0
+ },
+ "competitive-cyclist:SNZK1QV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 10349.0
+ },
+ "competitive-cyclist:SNZK1RK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6750.0
+ },
+ "competitive-cyclist:SNZK1RM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6000.0
+ },
+ "competitive-cyclist:SNZK1SI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 7299.0
+ },
+ "competitive-cyclist:SRM001F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 52.5
+ },
+ "competitive-cyclist:SRM002K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 187.2
+ },
+ "competitive-cyclist:SRM005R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.25
+ },
+ "competitive-cyclist:SRM006Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 102.7
+ },
+ "competitive-cyclist:SRM007P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 130.61
+ },
+ "competitive-cyclist:SRM007R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 231.7
+ },
+ "competitive-cyclist:SRM008A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 132.0
+ },
+ "competitive-cyclist:SRM008B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 108.35
+ },
+ "competitive-cyclist:SRM009R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 69.6
+ },
+ "competitive-cyclist:SRM009X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 386.4
+ },
+ "competitive-cyclist:SRM00AH": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 80.25
+ },
+ "competitive-cyclist:SRM00AI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 85.6
+ },
+ "competitive-cyclist:SRM00BJ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 166.03
+ },
+ "competitive-cyclist:SRM00BV": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 57.75
+ },
+ "competitive-cyclist:SRM00CQ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 96.0
+ },
+ "competitive-cyclist:SRM00CU": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 182.25
+ },
+ "competitive-cyclist:SRM00CX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 415.5
+ },
+ "competitive-cyclist:SRM00CY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 443.2
+ },
+ "competitive-cyclist:SRM00D0": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 226.2
+ },
+ "competitive-cyclist:SRM00D1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 282.75
+ },
+ "competitive-cyclist:SRM00D4": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 28.8
+ },
+ "competitive-cyclist:SRM00D7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 28.28
+ },
+ "competitive-cyclist:SRM00DX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.75
+ },
+ "competitive-cyclist:SRM00DZ": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 92.38
+ },
+ "competitive-cyclist:SRM00F5": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.83
+ },
+ "competitive-cyclist:SRM00FP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 69.6
+ },
+ "competitive-cyclist:SRM00G6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 116.8
+ },
+ "competitive-cyclist:SRM00G7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 263.9
+ },
+ "competitive-cyclist:SRM00G8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 153.02
+ },
+ "competitive-cyclist:SRM00G9": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 151.0
+ },
+ "competitive-cyclist:SRM00GD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.25
+ },
+ "competitive-cyclist:SRM00GI": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 258.4
+ },
+ "competitive-cyclist:SRM00GK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 85.6
+ },
+ "competitive-cyclist:SRM00GL": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 80.25
+ },
+ "competitive-cyclist:SRM00GM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 80.25
+ },
+ "competitive-cyclist:SRM00GN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 96.0
+ },
+ "competitive-cyclist:SRM00H4": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "electronics",
+   "pct": 0.2,
+   "price": 386.4,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Force/Red AXS Power Meter Spider",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-axs-power-meter-spider",
+   "variant": "",
+   "was": 483.0
+  },
+  "last": "2026-12-05",
+  "low": 386.4
+ },
+ "competitive-cyclist:SRM0159": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 22.4
+ },
+ "competitive-cyclist:SRM0334": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 36.8
+ },
+ "competitive-cyclist:SRM0358": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.8
+ },
+ "competitive-cyclist:SRM0378": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.8
+ },
+ "competitive-cyclist:SRM0514": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 297.75
+ },
+ "competitive-cyclist:SRMD11M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 393.01
+ },
+ "competitive-cyclist:SRMD12O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 76.19
+ },
+ "competitive-cyclist:SRMD12Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.4
+ },
+ "competitive-cyclist:SRMD12V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 143.2
+ },
+ "competitive-cyclist:SRMD12Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 218.91
+ },
+ "competitive-cyclist:SRMD13P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 443.2
+ },
+ "competitive-cyclist:SRMD144": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 77.0
+ },
+ "competitive-cyclist:SRMD145": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 84.0
+ },
+ "competitive-cyclist:SRMD146": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "electronics",
+   "pct": 0.45,
+   "price": 202.4,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Rival AXS 12-Speed Power Meter Crankset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-rival-axs-12-speed-power-meter-crankset",
+   "variant": "",
+   "was": 368.0
+  },
+  "last": "2026-12-05",
+  "low": 202.4
+ },
+ "competitive-cyclist:SRMD149": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 136.5
+ },
+ "competitive-cyclist:SRMD14E": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "brakes",
+   "pct": 0.5,
+   "price": 130.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Rival AXS Shifter/Brake System",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-rival-axs-shifter-brake-system",
+   "variant": "",
+   "was": 260.0
+  },
+  "last": "2026-12-05",
+  "low": 130.0
+ },
+ "competitive-cyclist:SRMD14I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 128.8
+ },
+ "competitive-cyclist:SRMD14L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 473.2
+ },
+ "competitive-cyclist:SRMD14M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 80.8
+ },
+ "competitive-cyclist:SRMD14N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 80.8
+ },
+ "competitive-cyclist:SRMD15G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 184.1
+ },
+ "competitive-cyclist:SRMD15I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 157.8
+ },
+ "competitive-cyclist:SRMD15K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 208.31
+ },
+ "competitive-cyclist:SRMD15O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 42.4
+ },
+ "competitive-cyclist:SRMD15R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.96
+ },
+ "competitive-cyclist:SRMD15T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 95.9
+ },
+ "competitive-cyclist:SRMD15Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 66.51
+ },
+ "competitive-cyclist:SRMD16Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 85.6
+ },
+ "competitive-cyclist:SRMD174": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 514.25
+ },
+ "competitive-cyclist:SRMD175": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 113.23
+ },
+ "competitive-cyclist:SRMD176": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 103.75
+ },
+ "competitive-cyclist:SRMD17D": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "electronics",
+   "pct": 0.3,
+   "price": 560.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Force D2 AXS 2x Power Meter Crankset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-force-axs-2x-power-meter-crankset",
+   "variant": "",
+   "was": 800.0
+  },
+  "last": "2026-12-05",
+  "low": 560.0
+ },
+ "competitive-cyclist:SRMD17E": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "brakes",
+   "pct": 0.35,
+   "price": 227.5,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Force D2 AXS HRD Shift/Brake System",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-force-axs-hrd-shift-brake-system",
+   "variant": "",
+   "was": 350.0
+  },
+  "last": "2026-12-05",
+  "low": 227.5
+ },
+ "competitive-cyclist:SRMD17N": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.45,
+   "price": 879.45,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "X0 Eagle AXS Transmission E-MTB Groupset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-x0-eagle-axs-transmission-e-mtb-groupset",
+   "variant": "",
+   "was": 1599.0
+  },
+  "last": "2026-12-05",
+  "low": 879.45
+ },
+ "competitive-cyclist:SRMD17V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 33.6
+ },
+ "competitive-cyclist:SRMD181": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 165.0
+ },
+ "competitive-cyclist:SRMD182": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 71.5
+ },
+ "competitive-cyclist:SRMD18N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 182.13
+ },
+ "competitive-cyclist:SRMD18O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 280.0
+ },
+ "competitive-cyclist:SRMD19C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 109.6
+ },
+ "competitive-cyclist:SRMD19D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 27.3
+ },
+ "competitive-cyclist:SRMD1A3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.95
+ },
+ "competitive-cyclist:SRMD1AD": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 69.6
+ },
+ "competitive-cyclist:SRMD1AF": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.8
+ },
+ "competitive-cyclist:SRMD1AN": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.5
+ },
+ "competitive-cyclist:SRMD1B3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 61.75
+ },
+ "competitive-cyclist:SRMD1B6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.0
+ },
+ "competitive-cyclist:SRMD1B8": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 100.0
+ },
+ "competitive-cyclist:SRMD1BA": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.3,
+   "price": 21.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Eagle 70 Trigger 12-Speed Trigger Shifter",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-eagle-70-trigger-12-speed-trigger-shifter",
+   "variant": "",
+   "was": 30.0
+  },
+  "last": "2026-12-05",
+  "low": 21.0
+ },
+ "competitive-cyclist:SRMD1BM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 29.4
+ },
+ "competitive-cyclist:SRMD1BY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 28.0
+ },
+ "competitive-cyclist:SRMD1C1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.13
+ },
+ "competitive-cyclist:SRMD1C3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 23.8
+ },
+ "competitive-cyclist:SRMD1C7": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.2,
+   "price": 51.2,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Eagle 90 T-Type Rear Derailleur B-Knuckle Kit",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-eagle-90-t-type-rear-derailleur-b-knuckle-kit",
+   "variant": "",
+   "was": 64.0
+  },
+  "last": "2026-12-05",
+  "low": 51.2
+ },
+ "competitive-cyclist:SRMD1CK": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "brakes",
+   "pct": 0.3,
+   "price": 77.7,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Motive Silver Disc Brake Aluminum Lever Assembly",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-motive-silver-disc-brake-aluminum-lever-assembly",
+   "variant": "",
+   "was": 111.0
+  },
+  "last": "2026-12-05",
+  "low": 77.7
+ },
+ "competitive-cyclist:SRMD1CM": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 101.5
+ },
+ "competitive-cyclist:SRMD1CP": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 85.6
+ },
+ "competitive-cyclist:SRMD1DE": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.16
+ },
+ "competitive-cyclist:SRMD1LS": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.35,
+   "price": 2274.35,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "LTD 1987 T-Type Eagle Transmission AXS Groupset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-ltd-1987-t-type-eagle-transmission-axs-groupset",
+   "variant": "",
+   "was": 3499.0
+  },
+  "last": "2026-12-05",
+  "low": 2274.35
+ },
+ "competitive-cyclist:SZZB013": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.25
+ },
+ "competitive-cyclist:TOP000F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 62.36
+ },
+ "competitive-cyclist:TOP000U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 46.21
+ },
+ "competitive-cyclist:TOP001N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 431.96
+ },
+ "competitive-cyclist:TOP002J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 47.96
+ },
+ "competitive-cyclist:TOPB03K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 64.97
+ },
+ "competitive-cyclist:TOPB03L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 63.96
+ },
+ "competitive-cyclist:TOPB03O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 62.36
+ },
+ "competitive-cyclist:TOPB03R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.97
+ },
+ "competitive-cyclist:TOPB049": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.96
+ },
+ "competitive-cyclist:TOPB04A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.47
+ },
+ "competitive-cyclist:TOPB04D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 47.96
+ },
+ "competitive-cyclist:TOPB05A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 271.96
+ },
+ "competitive-cyclist:TOPB05D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 99.96
+ },
+ "competitive-cyclist:TOPB05G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.36
+ },
+ "competitive-cyclist:TOPB05I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 66.36
+ },
+ "competitive-cyclist:TOPB05J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.36
+ },
+ "competitive-cyclist:TOPB068": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.97
+ },
+ "competitive-cyclist:TOPB06M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 23.83
+ },
+ "competitive-cyclist:TOPB06N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.57
+ },
+ "competitive-cyclist:TOPB06V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 55.36
+ },
+ "competitive-cyclist:TOPB07B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 30.36
+ },
+ "competitive-cyclist:TOPB07Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 35.96
+ },
+ "competitive-cyclist:TRPA015": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 263.99
+ },
+ "competitive-cyclist:TRPA01F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 262.49
+ },
+ "competitive-cyclist:TRPA01I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.99
+ },
+ "competitive-cyclist:VIT003V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 44.99
+ },
+ "competitive-cyclist:VIT004C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 37.6
+ },
+ "competitive-cyclist:VIT004E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.9
+ },
+ "competitive-cyclist:VIT004M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.9
+ },
+ "competitive-cyclist:VIT004N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 66.03
+ },
+ "competitive-cyclist:VIT004O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 40.5
+ },
+ "competitive-cyclist:VIT004W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.2
+ },
+ "competitive-cyclist:VIT005J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 30.6
+ },
+ "competitive-cyclist:VIT005K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 31.0
+ },
+ "competitive-cyclist:VIT005L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.5
+ },
+ "competitive-cyclist:VIT005U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.2
+ },
+ "competitive-cyclist:VIT005W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.2
+ },
+ "competitive-cyclist:VIT005Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.2
+ },
+ "competitive-cyclist:VIT006A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 34.2
+ },
+ "competitive-cyclist:VITC035": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.0
+ },
+ "competitive-cyclist:VITC038": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 72.74
+ },
+ "competitive-cyclist:VITC039": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.9
+ },
+ "competitive-cyclist:VITC03B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.9
+ },
+ "competitive-cyclist:VITC03K": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.99
+ },
+ "competitive-cyclist:VITC03V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.99
+ },
+ "competitive-cyclist:VITC042": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.0
+ },
+ "competitive-cyclist:VITC044": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 73.71
+ },
+ "competitive-cyclist:VITC04E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 80.24
+ },
+ "competitive-cyclist:VITC04N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 25.5
+ },
+ "competitive-cyclist:VITC052": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.99
+ },
+ "competitive-cyclist:VITC054": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 68.99
+ },
+ "competitive-cyclist:VITC056": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 75.99
+ },
+ "competitive-cyclist:VITC07Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 146.99
+ },
+ "competitive-cyclist:VITC087": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 64.99
+ },
+ "competitive-cyclist:VITC089": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 109.04
+ },
+ "competitive-cyclist:VITC08B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.99
+ },
+ "competitive-cyclist:VITC08D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.99
+ },
+ "competitive-cyclist:VITC08H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 68.99
+ },
+ "competitive-cyclist:VITC08N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 67.99
+ },
+ "competitive-cyclist:VITC08P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 75.99
+ },
+ "competitive-cyclist:VITC08R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 67.99
+ },
+ "competitive-cyclist:VITC08T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.99
+ },
+ "competitive-cyclist:VITC08V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 67.99
+ },
+ "competitive-cyclist:VITC08X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.99
+ },
+ "competitive-cyclist:VITC099": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 71.99
+ },
+ "competitive-cyclist:VITC09B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 82.99
+ },
+ "competitive-cyclist:VITC09D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 66.99
+ },
+ "competitive-cyclist:VITC09F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 65.99
+ },
+ "competitive-cyclist:VITC09H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.99
+ },
+ "competitive-cyclist:VITC09J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.99
+ },
+ "competitive-cyclist:VITC09L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.99
+ },
+ "competitive-cyclist:VITC09R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 51.99
+ },
+ "competitive-cyclist:VSTB009": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 462.0
+ },
+ "competitive-cyclist:VSTB00E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 462.0
+ },
+ "competitive-cyclist:VSTB00Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 210.5
+ },
+ "competitive-cyclist:VSTB00R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1491.6
+ },
+ "competitive-cyclist:VSTB00S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1268.0
+ },
+ "competitive-cyclist:VSTB00V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.35
+ },
+ "competitive-cyclist:VSTB00W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1652.7
+ },
+ "competitive-cyclist:VSTB011": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 33.39
+ },
+ "competitive-cyclist:VSTB019": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2313.99
+ },
+ "competitive-cyclist:VSTB01S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 605.99
+ },
+ "competitive-cyclist:VSTB01T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 676.99
+ },
+ "competitive-cyclist:VSTB02B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2364.99
+ },
+ "competitive-cyclist:VSTB02D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1634.99
+ },
+ "competitive-cyclist:VSTB02F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 656.99
+ },
+ "competitive-cyclist:VSTB02L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 727.99
+ },
+ "competitive-cyclist:VSTB02N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 391.0
+ },
+ "competitive-cyclist:VSTB02P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 285.48
+ },
+ "competitive-cyclist:WFCA013": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 21.85
+ },
+ "competitive-cyclist:WFCA01P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.67
+ },
+ "competitive-cyclist:WFCA01Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 20.2
+ },
+ "competitive-cyclist:WFCA038": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.45
+ },
+ "competitive-cyclist:WTB003F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.21
+ },
+ "competitive-cyclist:WTBF13H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.71
+ },
+ "competitive-cyclist:WTBF13I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.71
+ },
+ "competitive-cyclist:WTBF13S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.46
+ },
+ "competitive-cyclist:WTBF13T": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.71
+ },
+ "competitive-cyclist:WTBF13V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.46
+ },
+ "competitive-cyclist:WTBF13W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.71
+ },
+ "competitive-cyclist:WTBF13Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.71
+ },
+ "competitive-cyclist:WTBF143": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 26.38
+ },
+ "competitive-cyclist:WTBF14E": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.98
+ },
+ "competitive-cyclist:WTBF14I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 38.48
+ },
+ "competitive-cyclist:WTBF14J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.71
+ },
+ "competitive-cyclist:WTBF14O": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.71
+ },
+ "competitive-cyclist:WTBF154": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 243.71
+ },
+ "competitive-cyclist:WTBF156": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.71
+ },
+ "competitive-cyclist:WTBF157": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 89.96
+ },
+ "competitive-cyclist:WTBF15C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.46
+ },
+ "competitive-cyclist:WTBF15F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.71
+ },
+ "competitive-cyclist:WTBF15G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.71
+ },
+ "competitive-cyclist:WTBF15H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.71
+ },
+ "competitive-cyclist:WTBF15L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 89.96
+ },
+ "competitive-cyclist:WTBF15P": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 89.96
+ },
+ "competitive-cyclist:WTBF15R": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 56.21
+ },
+ "competitive-cyclist:WTBF15S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 32.98
+ },
+ "competitive-cyclist:WTBF15X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 22.46
+ },
+ "competitive-cyclist:WTBF160": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.71
+ },
+ "competitive-cyclist:WTBF162": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.71
+ },
+ "competitive-cyclist:WTBF165": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.71
+ },
+ "competitive-cyclist:WTBF169": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 172.46
+ },
+ "competitive-cyclist:WTBF16A": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 78.71
+ },
+ "competitive-cyclist:WTBF16B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.46
+ },
+ "competitive-cyclist:WTBF16C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 172.46
+ },
+ "competitive-cyclist:WTBF16D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 97.46
+ },
+ "competitive-cyclist:WTBF16H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 22.46
+ },
+ "competitive-cyclist:WTBF16J": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 22.46
+ },
+ "competitive-cyclist:WTBF16Z": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 67.46
+ },
+ "competitive-cyclist:WTBF170": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 67.46
+ },
+ "competitive-cyclist:WTBF172": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 67.46
+ },
+ "competitive-cyclist:WTBF17C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 562.46
+ },
+ "competitive-cyclist:WTBF17G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 247.45
+ },
+ "competitive-cyclist:WTBF17W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.96
+ },
+ "competitive-cyclist:WTBF17Y": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 59.96
+ },
+ "competitive-cyclist:YTIR1OT": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5999.99
+ },
+ "competitive-cyclist:YTIR1OW": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5399.99
+ },
+ "competitive-cyclist:YTIR1OX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 4749.99
+ },
+ "competitive-cyclist:YTIR1P2": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6999.99
+ },
+ "competitive-cyclist:YTIR1P3": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6249.99
+ },
+ "competitive-cyclist:YTIR1P7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6249.99
+ },
+ "competitive-cyclist:YTIR1Q6": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3399.99
+ },
+ "competitive-cyclist:YTIR1QI": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Yeti Cycles",
+   "category": "bikes",
+   "pct": 0.22,
+   "price": 7249.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "SB140 T3 X0 Transmission Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fyeti-cycles-sb140-t3-x0-transmission-mountain-bike",
+   "variant": "",
+   "was": 9300.0
+  },
+  "last": "2026-12-05",
+  "low": 7249.99
+ },
+ "competitive-cyclist:YTIR1QK": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3499.99
+ },
+ "competitive-cyclist:YTIR1QX": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 6299.99
+ },
+ "competitive-cyclist:YTIR1QY": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 5999.99
+ },
+ "competitive-cyclist:ZIP000F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 87.38
+ },
+ "competitive-cyclist:ZIP004N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 43.2
+ },
+ "competitive-cyclist:ZIP006W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 74.55
+ },
+ "competitive-cyclist:ZIP007V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 60.6
+ },
+ "competitive-cyclist:ZIP0122": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 120.8
+ },
+ "competitive-cyclist:ZIP0220": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "brakes",
+   "pct": 0.2,
+   "price": 37.6,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Tangente Platinum Pro Evo Brake Pad",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-tangente-platinum-pro-evo-brake-pad",
+   "variant": "",
+   "was": 47.0
+  },
+  "last": "2026-12-05",
+  "low": 37.6
+ },
+ "competitive-cyclist:ZIPZ048": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 100.38
+ },
+ "competitive-cyclist:ZIPZ049": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 47.2
+ },
+ "competitive-cyclist:ZIPZ04L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 403.8
+ },
+ "competitive-cyclist:ZIPZ04W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 900.0
+ },
+ "competitive-cyclist:ZIPZ056": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.0
+ },
+ "competitive-cyclist:ZIPZ057": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 48.0
+ },
+ "competitive-cyclist:ZIPZ05B": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 47.2
+ },
+ "competitive-cyclist:ZIPZ05C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 47.67
+ },
+ "competitive-cyclist:ZIPZ05D": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "cockpit",
+   "pct": 0.196,
+   "price": 237.86,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "SL 70 Ergonomic Handlebar",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-sl-70-ergonomic-handlebar",
+   "variant": "",
+   "was": 296.0
+  },
+  "last": "2026-12-05",
+  "low": 237.86
+ },
+ "competitive-cyclist:ZIPZ05I": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 96.8
+ },
+ "competitive-cyclist:ZIPZ05K": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "cockpit",
+   "pct": 0.2,
+   "price": 137.6,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Service Course SL C2 Seatpost",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-service-course-sl-c2-seatpost",
+   "variant": "",
+   "was": 172.0
+  },
+  "last": "2026-12-05",
+  "low": 137.6
+ },
+ "competitive-cyclist:ZIPZ05L": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 242.15
+ },
+ "competitive-cyclist:ZIPZ05M": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "cockpit",
+   "pct": 0.199,
+   "price": 228.17,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "SL Sprint Carbon A3 Stem",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-sl-sprint-carbon-a3-stem",
+   "variant": "",
+   "was": 285.0
+  },
+  "last": "2026-12-05",
+  "low": 228.17
+ },
+ "competitive-cyclist:ZIPZ05N": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 96.0
+ },
+ "competitive-cyclist:ZIPZ05V": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "accessories",
+   "pct": 0.2,
+   "price": 21.6,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Vuka Clip Riser Kit",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-vuka-clip-riser-kit",
+   "variant": "",
+   "was": 27.0
+  },
+  "last": "2026-12-05",
+  "low": 21.6
+ },
+ "competitive-cyclist:ZIPZ05X": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 233.63
+ },
+ "competitive-cyclist:ZIPZ05Y": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "accessories",
+   "pct": 0.2,
+   "price": 137.6,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Vuka Extensions",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-vuka-extensions",
+   "variant": "",
+   "was": 172.0
+  },
+  "last": "2026-12-05",
+  "low": 137.6
+ },
+ "competitive-cyclist:ZIPZ061": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.0
+ },
+ "competitive-cyclist:ZIPZ063": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.0
+ },
+ "competitive-cyclist:ZIPZ064": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "accessories",
+   "pct": 0.22,
+   "price": 49.91,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Vuka Alumina Extensions",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-vuka-alumina-extensions",
+   "variant": "",
+   "was": 64.0
+  },
+  "last": "2026-12-05",
+  "low": 49.91
+ },
+ "competitive-cyclist:ZIPZ068": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 583.05
+ },
+ "competitive-cyclist:ZIPZ069": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 651.3
+ },
+ "competitive-cyclist:ZIPZ06C": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1392.6
+ },
+ "competitive-cyclist:ZIPZ06F": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 823.2
+ },
+ "competitive-cyclist:ZIPZ06H": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1276.55
+ },
+ "competitive-cyclist:ZIPZ06I": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "wheels",
+   "pct": 0.45,
+   "price": 1320.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "858 NSW Carbon Disc Brake Wheel - Tubeless",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-858-nsw-carbon-disc-brake-wheel-tubeless",
+   "variant": "",
+   "was": 2400.0
+  },
+  "last": "2026-12-05",
+  "low": 1320.0
+ },
+ "competitive-cyclist:ZIPZ06V": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 35.09
+ },
+ "competitive-cyclist:ZIPZ06W": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 929.99
+ },
+ "competitive-cyclist:ZIPZ072": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "accessories",
+   "pct": 0.2,
+   "price": 26.4,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "1ZERO HITOP Universal Valve",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-1zero-hitop-universal-valve",
+   "variant": "",
+   "was": 33.0
+  },
+  "last": "2026-12-05",
+  "low": 26.4
+ },
+ "competitive-cyclist:ZIPZ074": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 24.0
+ },
+ "competitive-cyclist:ZIPZ077": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 64.0
+ },
+ "competitive-cyclist:ZIPZ078": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 64.0
+ },
+ "competitive-cyclist:ZIPZ07C": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "tires",
+   "pct": 0.2,
+   "price": 64.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Goodyear/Zipp XPLR INTER Tubeless Tire",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-goodyear-zipp-xplr-inter-tubeless-tire",
+   "variant": "",
+   "was": 80.0
+  },
+  "last": "2026-12-05",
+  "low": 64.0
+ },
+ "competitive-cyclist:ZIPZ07D": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 64.0
+ },
+ "competitive-cyclist:ZIPZ07S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 64.0
+ },
+ "competitive-cyclist:ZIPZ09G": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1030.99
+ },
+ "competitive-cyclist:ZIPZ09I": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "tires",
+   "pct": 0.371,
+   "price": 1011.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "303 S Carbon TLR Wheelset + Pirelli Tire Bundle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-303-s-carbon-tlr-wheelset-pirelli-tire-bundle",
+   "variant": "",
+   "was": 1607.8
+  },
+  "last": "2026-12-05",
+  "low": 1011.99
+ },
+ "competitive-cyclist:ZIPZ09M": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 2091.99
+ },
+ "competitive-cyclist:ZIPZ09Q": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 3978.99
+ },
+ "competitive-cyclist:ZIPZ09S": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1300.0
+ },
+ "competitive-cyclist:ZIPZ09U": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1278.99
+ },
  "contender:15396115153141": {
   "first": "2026-11-19",
   "last": "2026-12-05",
