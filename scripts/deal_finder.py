@@ -245,7 +245,7 @@ def fetch_catalog(store: dict, cfg: dict) -> list[dict]:
 
 BTD_CARD = re.compile(r"<a class='dpproduct[^']*'[^>]*data-mpc='([^']+)'[^>]*href='([^']+)'>(.*?)<!--end--></a>", re.S)
 # sale links appear as "/search?sale=X" on the home page and "search?sale=X" on sale pages
-BTD_SALE_LINK = re.compile(r"""href=['"](?:https://www\.biketiresdirect\.com)?/?(search\?(?:sale|list)=[A-Za-z0-9]+)['"]""", re.I)
+BTD_SALE_LINK = re.compile(r"""(?<![A-Za-z0-9])/?(search\?(?:sale|list)=[A-Za-z0-9]+)""", re.I)
 # brands whose name is more than one word, for cards that don't mark the brand
 MULTI_WORD_BRANDS = ["Pearl Izumi", "Chris King", "Wolf Tooth", "Cane Creek", "Industry Nine", "Santa Cruz",
                      "Race Face", "Troy Lee Designs", "Lake Cycling", "Abbey Bike Tools", "Park Tool",
