@@ -476,7 +476,9 @@ stores:
       - {path: "/rc/cycling-shoes-on-sale", type: "Shoes"}
       - {path: "/rc/bike-helmets-on-sale", type: "Helmets"}
     max_pages_per_listing: 40
-    enabled: true
+    # Off: Competitive Cyclist answers automated requests with HTTP 202 (a bot
+    # check), so the GitHub runner gets no pages. Needs a product feed instead.
+    enabled: false
     # Impact deep link (approved Dec 2026, 5%). partnerpropertyid = mizubikes.com
     affiliate: "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u={url_encoded}"
 
