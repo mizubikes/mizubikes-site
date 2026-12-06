@@ -12962,6 +12962,19 @@
  },
  "contender:9369918439669": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Scott",
+   "category": "bikes",
+   "pct": 0.35,
+   "price": 5524.99,
+   "sponsored": false,
+   "store": "contender",
+   "store_name": "Contender Bicycles",
+   "title": "Scale RC World Cup",
+   "url": "https://contenderbicycles.com/products/scott-scale-rc-world-cup?variant=47101859430645",
+   "variant": "Hush Purple / L",
+   "was": 8499.99
+  },
   "last": "2026-12-05",
   "low": 5524.99
  },
@@ -13398,8 +13411,8 @@
    "store": "contender",
    "store_name": "Contender Bicycles",
    "title": "Spark RC World Cup HMX Frame and Fork 2026",
-   "url": "https://contenderbicycles.com/products/scott-spark-rc-world-cup-hmx-frame-and-fork-2026?variant=47609800884469",
-   "variant": "Hush Purple / M",
+   "url": "https://contenderbicycles.com/products/scott-spark-rc-world-cup-hmx-frame-and-fork-2026?variant=47609800917237",
+   "variant": "Hush Purple / L",
    "was": 5999.99
   },
   "last": "2026-12-05",
@@ -17540,8 +17553,8 @@
   "info": {
    "brand": "Hunt",
    "category": "wheels",
-   "pct": 0.4,
-   "price": 449.4,
+   "pct": 0.25,
+   "price": 561.75,
    "sponsored": false,
    "store": "hunt",
    "store_name": "Hunt Bike Wheels",
@@ -17874,6 +17887,19 @@
  },
  "incycle:4626710593667": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Kenda",
+   "category": "tires",
+   "pct": 0.7,
+   "price": 23.97,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "Hellkat Pro Folding Tire ATC 27.5x2.4",
+   "url": "https://www.incycle.com/products/kenda-hellkat-pro-folding-tire-atc-27-5x2-4?variant=32557769654403",
+   "variant": "",
+   "was": 79.99
+  },
   "last": "2026-12-05",
   "low": 23.97,
   "seed": true
@@ -20015,8 +20041,8 @@
    "store": "incycle",
    "store_name": "inCycle",
    "title": "Recon ADV Shoe",
-   "url": "https://www.incycle.com/products/specialized-recon-adv-mtb-shoe?variant=45545053782147",
-   "variant": "Taupe / Dark Moss Green / Fiery Red / Purple Orchid / 45 / Regular",
+   "url": "https://www.incycle.com/products/specialized-recon-adv-mtb-shoe?variant=44950805807235",
+   "variant": "Taupe / Dark Moss Green / Fiery Red / Purple Orchid / 41.5 / Regular",
    "was": 224.99
   },
   "last": "2026-12-05",
@@ -20329,8 +20355,8 @@
   "info": {
    "brand": "Specialized",
    "category": "bikes",
-   "pct": 0.2,
-   "price": 6399.99,
+   "pct": 0.34,
+   "price": 5279.97,
    "sponsored": false,
    "store": "incycle",
    "store_name": "inCycle",
@@ -21432,8 +21458,8 @@
    "store": "incycle",
    "store_name": "inCycle",
    "title": "Turbo Levo 4 Expert (2026)",
-   "url": "https://www.incycle.com/products/2026-specialized-levo-4-expert?variant=45273528500355",
-   "variant": "Gloss Cypress Metallic / Silver Dust / S2",
+   "url": "https://www.incycle.com/products/2026-specialized-levo-4-expert?variant=45273528434819",
+   "variant": "Gloss Cypress Metallic / Silver Dust / S4",
    "was": 8499.99
   },
   "last": "2026-12-05",
@@ -25529,8 +25555,8 @@
   "info": {
    "brand": "Cervelo",
    "category": "bikes",
-   "pct": 0.2,
-   "price": 11519.95,
+   "pct": 0.25,
+   "price": 10799.95,
    "sponsored": false,
    "store": "mikes-bikes",
    "store_name": "Mike's Bikes",
@@ -25540,7 +25566,7 @@
    "was": 14399.99
   },
   "last": "2026-12-05",
-  "low": 11519.95
+  "low": 10799.95
  },
  "mikes-bikes:7668569866309": {
   "first": "2026-11-16",
@@ -26471,8 +26497,8 @@
    "store": "mikes-bikes",
    "store_name": "Mike's Bikes",
    "title": "Habit Neo 2",
-   "url": "https://mikesbikes.com/products/cannondale-habit-neo-2-2026?variant=45163834376261",
-   "variant": "Tiger Eye / Large",
+   "url": "https://mikesbikes.com/products/cannondale-habit-neo-2-2026?variant=45163834343493",
+   "variant": "Tiger Eye / Medium",
    "was": 8998.99
   },
   "last": "2026-12-05",
@@ -28815,6 +28841,19 @@
  },
  "planet-cyclery:8042813063340": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "OneUp",
+   "category": "tools",
+   "pct": 0.25,
+   "price": 48.74,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "EDC Pump 100cc",
+   "url": "https://www.planetcyclery.com/products/oneup-edc-pump-100cc?variant=43765650456748",
+   "variant": "Black / Presta",
+   "was": 64.99
+  },
   "last": "2026-12-05",
   "low": 48.74,
   "seed": true
@@ -30269,6 +30308,19 @@
  },
  "planet-cyclery:8043254644908": {
   "first": "2026-11-19",
+  "info": {
+   "brand": "Hope",
+   "category": "cockpit",
+   "pct": 0.313,
+   "price": 21.95,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Grip Doctor Bar End Plugs - Blue",
+   "url": "https://www.planetcyclery.com/products/hope-grip-doctor-bar-end-plugs-blue?variant=43766900162732",
+   "variant": "Blue",
+   "was": 31.95
+  },
   "last": "2026-12-05",
   "low": 21.95
  },
@@ -38979,8 +39031,8 @@
    "store": "planet-cyclery",
    "store_name": "Planet Cyclery",
    "title": "Dropper Post V3 - 210mm",
-   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-210mm?variant=43770418430124",
-   "variant": "Black / 31.6mm - 545mm / 210mm Drop",
+   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-210mm?variant=43770418397356",
+   "variant": "Black / 30.9mm - 545mm / 210mm Drop",
    "was": 269.99
   },
   "last": "2026-12-05",
@@ -43413,6 +43465,19 @@
  },
  "planet-cyclery:8444731424940": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "TRP",
+   "category": "brakes",
+   "pct": 0.2,
+   "price": 179.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Trail EVO Disc Brake and Lever - Black",
+   "url": "https://www.planetcyclery.com/products/trp-trail-evo-disc-brake-and-lever-black?variant=45218470297772",
+   "variant": "Black / Rear",
+   "was": 224.99
+  },
   "last": "2026-12-05",
   "low": 179.99,
   "seed": true
@@ -44990,7 +45055,7 @@
   "first": "2026-11-16",
   "info": {
    "brand": "Specialized",
-   "category": "drivetrain",
+   "category": "bikes",
    "pct": 0.145,
    "price": 5299.99,
    "sponsored": false,
@@ -45948,6 +46013,19 @@
  },
  "sierra-bicycle-supply:9181432283384": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "TRP",
+   "category": "brakes",
+   "pct": 0.1,
+   "price": 26.99,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "Disc Brake Pads",
+   "url": "https://shopbikesupply.com/products/disc-brake-pads-4?variant=50417187225848",
+   "variant": "P-Q12RS Disc Brake Pad - Resin, For TRP 4-Piston Disc Brakes",
+   "was": 29.99
+  },
   "last": "2026-12-05",
   "low": 26.99
  },
@@ -50243,6 +50321,19 @@
  },
  "the-lost-co:3950933573697": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Maxxis",
+   "category": "tires",
+   "pct": 0.2,
+   "price": 76.8,
+   "sponsored": false,
+   "store": "the-lost-co",
+   "store_name": "The Lost Co",
+   "title": "Dissector Tire",
+   "url": "https://www.thelostco.com/products/maxxis-dissector-tire?variant=29546948755521",
+   "variant": "27.5 x 2.4\" WT / 3C MaxxTerra V1 / EXO",
+   "was": 96.0
+  },
   "last": "2026-12-05",
   "low": 76.8,
   "seed": true
