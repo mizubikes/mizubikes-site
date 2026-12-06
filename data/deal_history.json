@@ -1584,15 +1584,75 @@
   "last": "2026-12-02",
   "low": 172.49
  },
+ "btd:fsb60": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 42.0
+ },
  "btd:fseng": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 89.25
  },
  "btd:fsent": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 89.25
+ },
+ "btd:fseny": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 53.25
+ },
+ "btd:fsesr": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 96.75
+ },
+ "btd:fsfsp": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 51.0
+ },
+ "btd:fshs7": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.75
+ },
+ "btd:fskfa": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 301.5
+ },
+ "btd:fskfr": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 136.5
+ },
+ "btd:fskgl": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 232.5
+ },
+ "btd:fspc1": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 45.75
+ },
+ "btd:fsprc": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 26.25
+ },
+ "btd:fssls": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 89.25
+ },
+ "btd:fsslt": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 223.5
  },
  "btd:g5bgt": {
   "first": "2026-11-20",
@@ -1818,15 +1878,15 @@
    "category": "electronics",
    "pct": 0.25,
    "price": 299.99,
-   "sponsored": false,
+   "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
    "title": "Varia RCT715 Radar With Camera",
-   "url": "https://www.biketiresdirect.com/product/garmin-varia-rct715-radar-with-camera",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fgarmin-varia-rct715-radar-with-camera",
    "variant": "",
    "was": 399.99
   },
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 299.99
  },
  "btd:gbrdt": {
@@ -1957,7 +2017,25 @@
    "variant": "",
    "was": 499.99
   },
-  "last": "2026-12-01",
+  "last": "2026-12-05",
+  "low": 399.99
+ },
+ "btd:gbvue": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Garmin",
+   "category": "electronics",
+   "pct": 0.273,
+   "price": 399.99,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Varia Vue Headlight Camera",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fgarmin-varia-vue-headlight-camera",
+   "variant": "",
+   "was": 549.99
+  },
+  "last": "2026-12-05",
   "low": 399.99
  },
  "btd:gbxco": {
@@ -2745,7 +2823,7 @@
  },
  "btd:mb000": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 54.0
  },
  "btd:mb001": {
@@ -2755,27 +2833,40 @@
  },
  "btd:mb27a": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 61.5
  },
  "btd:mbaai": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "info": {
+   "brand": "Maxxis",
+   "category": "tires",
+   "pct": 0.25,
+   "price": 63.75,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Minion DHR II EXO/TR 27.5\" Tire",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fmaxxis-minion-dhr-ii-exo-tr-275-tire",
+   "variant": "",
+   "was": 85.0
+  },
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbaas": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.0
  },
  "btd:mbaqw": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbbae": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 68.25
  },
  "btd:mbbba": {
@@ -2798,7 +2889,7 @@
    "variant": "",
    "was": 110.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 77.0
  },
  "btd:mbbch": {
@@ -2816,17 +2907,17 @@
    "variant": "",
    "was": 96.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 67.2
  },
  "btd:mbbde": {
   "first": "2026-11-20",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 35.0
  },
  "btd:mbdde": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 74.25
  },
  "btd:mbdju": {
@@ -2844,7 +2935,7 @@
    "variant": "",
    "was": 58.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 43.5
  },
  "btd:mbgdy": {
@@ -2862,17 +2953,17 @@
    "variant": "",
    "was": 104.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.0
  },
  "btd:mbhnj": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 69.75
  },
  "btd:mbhrb": {
   "first": "2026-11-20",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 65.1
  },
  "btd:mbhye": {
@@ -2887,20 +2978,38 @@
    "category": "tires",
    "pct": 0.25,
    "price": 84.0,
-   "sponsored": false,
+   "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
    "title": "Minion DHF Wide Trail 3CG/TR/DH 29\" MTB Tire",
-   "url": "https://www.biketiresdirect.com/product/maxxis-minion-dhf-wide-trail-3cg-tr-dh-29-mtb-tire",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fmaxxis-minion-dhf-wide-trail-3cg-tr-dh-29-mtb-tire",
    "variant": "",
    "was": 112.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 84.0
+ },
+ "btd:mbiik": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Maxxis",
+   "category": "tires",
+   "pct": 0.25,
+   "price": 72.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Rekon 3C/EXO/TR 29 Inch MTB Tire",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fmaxxis-rekon-3c-exo-tr-29-inch-mtb-tire",
+   "variant": "",
+   "was": 96.0
+  },
+  "last": "2026-12-05",
+  "low": 72.0
  },
  "btd:mbijh": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 39.75
  },
  "btd:mbikw": {
@@ -2910,7 +3019,7 @@
  },
  "btd:mbjah": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.0
  },
  "btd:mbjdu": {
@@ -2930,7 +3039,7 @@
  },
  "btd:mbjud": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbkkj": {
@@ -2948,47 +3057,47 @@
    "variant": "",
    "was": 85.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbkmj": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 54.0
  },
  "btd:mblki": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbllo": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 54.0
  },
  "btd:mbm32": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbma3": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbmaa": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.0
  },
  "btd:mbmae": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbmap": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbmas": {
@@ -3006,27 +3115,27 @@
    "variant": "",
    "was": 101.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 65.1
  },
  "btd:mbmaw": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbmax": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.0
  },
  "btd:mbmdh": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 87.0
  },
  "btd:mbmdm": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 87.0
  },
  "btd:mbmdo": {
@@ -3054,7 +3163,7 @@
  },
  "btd:mbmdt": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbmfe": {
@@ -3064,7 +3173,7 @@
  },
  "btd:mbmfo": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbmim": {
@@ -3087,12 +3196,12 @@
    "variant": "",
    "was": 105.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 75.0
  },
  "btd:mbmmd": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbmmf": {
@@ -3110,7 +3219,7 @@
    "variant": "",
    "was": 96.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbmmm": {
@@ -3146,7 +3255,7 @@
    "variant": "",
    "was": 109.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 81.75
  },
  "btd:mbmmt": {
@@ -3164,37 +3273,37 @@
    "variant": "",
    "was": 104.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.0
  },
  "btd:mbmng": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.0
  },
  "btd:mbmrm": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.0
  },
  "btd:mbmrr": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbmrt": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 54.0
  },
  "btd:mbmrx": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 81.75
  },
  "btd:mbmst": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbmt1": {
@@ -3217,12 +3326,12 @@
  },
  "btd:mbnha": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbnht": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 35.25
  },
  "btd:mbnjd": {
@@ -3245,27 +3354,27 @@
  },
  "btd:mbnmk": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbnnj": {
   "first": "2026-11-20",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 50.4
  },
  "btd:mbnnm": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbokj": {
   "first": "2026-11-23",
-  "last": "2026-11-29",
+  "last": "2026-12-05",
   "low": 43.2
  },
  "btd:mbrhv": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 54.0
  },
  "btd:mbrtg": {
@@ -3288,27 +3397,27 @@
  },
  "btd:mbses": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbuio": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 72.0
  },
  "btd:mbuja": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 54.0
  },
  "btd:mbute": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 87.0
  },
  "btd:mbuuy": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 63.75
  },
  "btd:mbxvg": {
@@ -3318,22 +3427,22 @@
  },
  "btd:mbypo": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 36.9
  },
  "btd:mbyye": {
   "first": "2026-11-23",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 53.25
  },
  "btd:miaca": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 26.24
  },
  "btd:mibab": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 29.24
  },
  "btd:micd2": {
@@ -3343,17 +3452,17 @@
  },
  "btd:micgr": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 29.24
  },
  "btd:mictr": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 29.24
  },
  "btd:midyc": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 21.74
  },
  "btd:miffr": {
@@ -3363,12 +3472,12 @@
  },
  "btd:mihoi": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 29.24
  },
  "btd:mijhf": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 59.99
  },
  "btd:mijhy": {
@@ -3378,92 +3487,92 @@
  },
  "btd:mim20": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 44.99
  },
  "btd:mim24": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 39.74
  },
  "btd:mim4l": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 35.24
  },
  "btd:mimc5": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 32.99
  },
  "btd:mimcc": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 39.74
  },
  "btd:mimci": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 32.99
  },
  "btd:mimcr": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 62.29
  },
  "btd:mimcz": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 39.74
  },
  "btd:mimfr": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 57.74
  },
  "btd:mimif": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 44.99
  },
  "btd:miml4": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 32.89
  },
  "btd:mimp5": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 62.99
  },
  "btd:mimpa": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 59.24
  },
  "btd:mimpp": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 66.74
  },
  "btd:mimpt": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 53.99
  },
  "btd:mimst": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 32.99
  },
  "btd:mimtt": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 47.24
  },
  "btd:mip26": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 26.24
  },
  "btd:mip7t": {
@@ -3473,12 +3582,12 @@
  },
  "btd:mipc6": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 26.24
  },
  "btd:mipcm": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 34.49
  },
  "btd:miptc": {
@@ -3488,17 +3597,17 @@
  },
  "btd:miptt": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 70.49
  },
  "btd:mitlr": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 78.74
  },
  "btd:miuyh": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 59.24
  },
  "btd:mu55t": {
@@ -6895,7 +7004,7 @@
  },
  "btd:shart": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 90.0
  },
  "btd:shavb": {
@@ -6905,12 +7014,12 @@
  },
  "btd:shaxz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:shazr": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:shbbn": {
@@ -6920,7 +7029,7 @@
  },
  "btd:shbbx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 360.0
  },
  "btd:shbhf": {
@@ -6950,7 +7059,7 @@
  },
  "btd:shbsq": {
   "first": "2026-11-27",
-  "last": "2026-12-03",
+  "last": "2026-12-05",
   "low": 202.5
  },
  "btd:shc91": {
@@ -7082,12 +7191,12 @@
  },
  "btd:shddt": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 85.0
  },
  "btd:shddx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 50.62
  },
  "btd:shdea": {
@@ -7097,17 +7206,17 @@
  },
  "btd:shdfq": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 360.0
  },
  "btd:shdfx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 195.0
  },
  "btd:shdgh": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 97.5
  },
  "btd:shdij": {
@@ -7122,7 +7231,7 @@
  },
  "btd:shdqa": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:shdsq": {
@@ -7140,22 +7249,22 @@
    "variant": "",
    "was": 385.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 288.75
  },
  "btd:shdvc": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 150.0
  },
  "btd:shdws": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 195.0
  },
  "btd:shdxq": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:shdxt": {
@@ -7165,7 +7274,7 @@
  },
  "btd:shdxx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 247.5
  },
  "btd:shdzz": {
@@ -7208,7 +7317,7 @@
  },
  "btd:shfcz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:shfd7": {
@@ -7218,27 +7327,27 @@
  },
  "btd:shfdq": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 360.0
  },
  "btd:shffv": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:shffw": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:shfgh": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 225.0
  },
  "btd:shfgx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:shfhs": {
@@ -7248,27 +7357,27 @@
  },
  "btd:shfqe": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 195.0
  },
  "btd:shfty": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 135.0
  },
  "btd:shfwx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:shfxh": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:shfxx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 393.75
  },
  "btd:shg61": {
@@ -7283,12 +7392,12 @@
  },
  "btd:shggt": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 187.5
  },
  "btd:shghu": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:shgrt": {
@@ -7298,17 +7407,17 @@
  },
  "btd:shgvv": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 97.5
  },
  "btd:shgwe": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:shgww": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 112.5
  },
  "btd:shhbn": {
@@ -7341,7 +7450,7 @@
  },
  "btd:shhhv": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 187.5
  },
  "btd:shhjk": {
@@ -7639,42 +7748,42 @@
  },
  "btd:shqcz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 187.5
  },
  "btd:shqwe": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 135.0
  },
  "btd:shqwr": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 202.5
  },
  "btd:shqws": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 393.75
  },
  "btd:shqwy": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:shqxt": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 97.5
  },
  "btd:shqxx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 97.5
  },
  "btd:shqzq": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 225.0
  },
  "btd:shr62": {
@@ -7717,7 +7826,7 @@
  },
  "btd:shreq": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 243.75
  },
  "btd:shrjb": {
@@ -7755,7 +7864,7 @@
  },
  "btd:shsdq": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 225.0
  },
  "btd:shsdw": {
@@ -7773,12 +7882,12 @@
    "variant": "",
    "was": 525.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 393.75
  },
  "btd:shsdx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 150.0
  },
  "btd:shsgt": {
@@ -7798,12 +7907,12 @@
  },
  "btd:shsqa": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:shsqz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 206.25
  },
  "btd:shsrc": {
@@ -7841,20 +7950,20 @@
    "category": "apparel",
    "pct": 0.4,
    "price": 288.0,
-   "sponsored": false,
+   "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
    "title": "Men's SH-RC903 S-Phyre Road Shoe",
-   "url": "https://www.biketiresdirect.com/product/shimano-mens-sh-rc903-s-phyre-road-shoe",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fshimano-mens-sh-rc903-s-phyre-road-shoe",
    "variant": "",
    "was": 480.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 288.0
  },
  "btd:shst5": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 112.5
  },
  "btd:shste": {
@@ -7869,37 +7978,37 @@
  },
  "btd:shsvv": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 82.5
  },
  "btd:shsw5": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 112.5
  },
  "btd:shswa": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 112.5
  },
  "btd:shswy": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 150.0
  },
  "btd:shswz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 225.0
  },
  "btd:shsyy": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 300.0
  },
  "btd:shsza": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 90.0
  },
  "btd:shszm": {
@@ -7909,12 +8018,12 @@
  },
  "btd:shszz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:shtcx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 112.5
  },
  "btd:shtlb": {
@@ -7977,7 +8086,7 @@
  },
  "btd:shvcx": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 225.0
  },
  "btd:shvgd": {
@@ -8010,17 +8119,17 @@
    "variant": "",
    "was": 480.0
   },
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 288.0
  },
  "btd:shwey": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:shwfc": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 112.5
  },
  "btd:shwhd": {
@@ -8089,22 +8198,22 @@
  },
  "btd:shwse": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 300.0
  },
  "btd:shwss": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 135.0
  },
  "btd:shwsz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 90.0
  },
  "btd:shwtz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 97.5
  },
  "btd:shx92": {
@@ -8114,12 +8223,12 @@
  },
  "btd:shxc2": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 82.5
  },
  "btd:shxce": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 135.0
  },
  "btd:shxcq": {
@@ -8134,12 +8243,12 @@
  },
  "btd:shxiw": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 105.0
  },
  "btd:shxqz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 243.75
  },
  "btd:shxtw": {
@@ -8162,12 +8271,12 @@
  },
  "btd:shxxk": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 142.5
  },
  "btd:shxxm": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 300.0
  },
  "btd:shyhd": {
@@ -8187,7 +8296,7 @@
  },
  "btd:shyui": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 360.0
  },
  "btd:shyuy": {
@@ -8197,12 +8306,12 @@
  },
  "btd:shzza": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 187.5
  },
  "btd:shzzz": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 82.5
  },
  "btd:sng1w": {
@@ -8932,10 +9041,20 @@
   "last": "2026-12-02",
   "low": 30.36
  },
+ "btd:v1fhb": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 57.0
+ },
  "btd:v1fte": {
   "first": "2026-12-05",
   "last": "2026-12-05",
   "low": 638.25
+ },
+ "btd:v1idt": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1120.5
  },
  "btd:v1mei": {
   "first": "2026-11-20",
@@ -8944,62 +9063,117 @@
  },
  "btd:v1mer": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 1491.6
  },
  "btd:v1met": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 267.52
  },
  "btd:v1mft": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 1367.3
  },
  "btd:v1mrt": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 1394.8
  },
  "btd:v1msi": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 1521.6
+ },
+ "btd:v1mta": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 243.0
  },
  "btd:v1rss": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 1896.95
+ },
+ "btd:v1scp": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1206.75
+ },
+ "btd:v1scu": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1120.5
  },
  "btd:v1tag": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 443.1
+ },
+ "btd:v1tbb": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 54.0
  },
  "btd:v1tfl": {
   "first": "2026-11-20",
   "last": "2026-11-29",
   "low": 46.5
  },
+ "btd:v1tfp": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 849.75
+ },
+ "btd:v1tfv": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 57.0
+ },
  "btd:v1tim": {
   "first": "2026-11-20",
   "last": "2026-12-05",
   "low": 254.15
  },
+ "btd:v1tmc": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 150.75
+ },
  "btd:v1tml": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 252.6
+ },
+ "btd:v1tra": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 387.75
  },
  "btd:v1trm": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 193.5
+ },
+ "btd:v1ttf": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 474.75
+ },
+ "btd:v1vfs": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 57.0
+ },
+ "btd:v1vmt": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1770.75
  },
  "btd:v1vrs": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-05",
   "low": 2167.1
  },
  "btd:vial2": {
@@ -9585,7 +9759,7 @@
  },
  "btd:wtaae": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 48.95
  },
  "btd:wtbba": {
@@ -9595,12 +9769,12 @@
  },
  "btd:wtbde": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 55.95
  },
  "btd:wtcgs": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 48.95
  },
  "btd:wtike": {
@@ -9610,7 +9784,7 @@
  },
  "btd:wtmji": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 66.95
  },
  "btd:wtmkj": {
@@ -9630,22 +9804,22 @@
  },
  "btd:wtwbr": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 66.95
  },
  "btd:wtwby": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 48.95
  },
  "btd:wtwcg": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 66.95
  },
  "btd:wtwge": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 40.95
  },
  "btd:wtwgs": {
@@ -9660,17 +9834,17 @@
  },
  "btd:wtwmg": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 66.95
  },
  "btd:wtwmt": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 60.95
  },
  "btd:wtwnn": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 48.95
  },
  "btd:wtwpt": {
@@ -9685,7 +9859,7 @@
  },
  "btd:wtwre": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 55.95
  },
  "btd:wtwri": {
@@ -9700,7 +9874,7 @@
  },
  "btd:wtwrt": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 57.96
  },
  "btd:wtwsl": {
@@ -9720,12 +9894,12 @@
  },
  "btd:wtwst": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 27.95
  },
  "btd:wtwt2": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 55.95
  },
  "btd:wtwtd": {
@@ -9735,7 +9909,7 @@
  },
  "btd:wtwtv": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 66.95
  },
  "btd:wtwvs": {
@@ -9745,8 +9919,49 @@
  },
  "btd:wtwvu": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
+  "last": "2026-12-05",
   "low": 55.95
+ },
+ "btd:z4fft": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Reserve",
+   "category": "wheels",
+   "pct": 0.2,
+   "price": 1439.2,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "40|44 GR DT Swiss 350 Disc Brake Wheelset",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Freserve-4044-gr-dt-swiss-350-disc-brake-wheelset",
+   "variant": "",
+   "was": 1799.0
+  },
+  "last": "2026-12-05",
+  "low": 1439.2
+ },
+ "btd:z4rtf": {
+  "first": "2026-12-05",
+  "info": {
+   "brand": "Reserve",
+   "category": "wheels",
+   "pct": 0.2,
+   "price": 1759.2,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "34|37 TA DT Swiss 240 Carbon Disc Brake Wheelset",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Freserve-3437-ta-dt-swiss-240-carbon-disc-brake-wheelset",
+   "variant": "",
+   "was": 2199.0
+  },
+  "last": "2026-12-05",
+  "low": 1759.2
+ },
+ "btd:z4tft": {
+  "first": "2026-12-05",
+  "last": "2026-12-05",
+  "low": 1439.2
  },
  "btd:zp098": {
   "first": "2026-11-20",
