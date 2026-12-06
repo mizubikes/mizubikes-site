@@ -23071,14 +23071,6 @@
    "scanned": 306
   },
   {
-   "deals": 0,
-   "error": "no products found on the sale pages",
-   "home": "https://www.competitivecyclist.com",
-   "id": "competitive-cyclist",
-   "name": "Competitive Cyclist",
-   "ok": false
-  },
-  {
    "deals": 3,
    "home": "https://www.evil-bikes.com",
    "id": "evil",
@@ -23616,5 +23608,5 @@
   }
  ],
  "total_found": 3710,
- "updated": "2026-12-05T21:18:03-08:00"
+ "updated": "2026-12-05T21:28:35-08:00"
 }
