@@ -425,6 +425,36 @@ def fetch_cc(store: dict, cfg: dict) -> list[dict]:
     return out
 
 
+def fetch_cc_snapshot(store: dict, cfg: dict) -> list[dict]:
+    """Competitive Cyclist answers automated requests with a bot check, so its
+    sale pages are read in a real browser and saved to data/snapshots/<id>.json:
+    {"taken": "YYYY-MM-DD", "rows": [[id, brand, name, url, sale, min_list,
+    max_list, image, stock_status, type], ...]}. Prices change, so a snapshot
+    older than `max_age_days` is not used."""
+    path = ROOT / "data" / "snapshots" / f"{store['id']}.json"
+    snap = load_json(path, {})
+    taken = snap.get("taken")
+    if not taken:
+        raise RuntimeError(f"no snapshot at {path.relative_to(ROOT)}")
+    age = (dt.date.today() - dt.date.fromisoformat(taken[:10])).days
+    if age > int(store.get("max_age_days", 3)):
+        raise RuntimeError(f"snapshot is {age} days old (taken {taken[:10]})")
+    base = store["base"].rstrip("/")
+    out = []
+    for r in snap.get("rows") or []:
+        rid, brand, name, url, sale, lo, hi, img, stock, ptype = (list(r) + [""] * 10)[:10]
+        node = {"id": rid, "brand": {"name": brand}, "name": name, "url": url, "stockStatus": stock,
+                "aggregates": {"minSalePrice": sale, "minListPrice": lo, "maxListPrice": hi},
+                "colors": [{"pliImage": img}] if img else []}
+        p = cc_product(node, base, ptype or "")
+        if p:
+            out.append(p)
+    print(f"      cc snapshot from {taken[:10]}: {len(out)} products on sale")
+    if not out:
+        raise RuntimeError("snapshot has no products on sale")
+    return out
+
+
 # ---------------------------------------------------------------- Specialized
 
 PAGE_HEADERS = {
@@ -930,6 +960,7 @@ def scan_store(store: dict, cfg: dict, brands: "SiteBrands", seen: dict) -> tupl
     products = fetch_specialized(store, cfg) if kind == "specialized" \
         else fetch_btd(store, cfg) if kind == "btd" \
         else fetch_cc(store, cfg) if kind == "cc" \
+        else fetch_cc_snapshot(store, cfg) if kind == "cc_snapshot" \
         else fetch_catalog(store, cfg)
     this_year = dt.date.today().year
     deals = []

@@ -466,8 +466,9 @@ stores:
   # under Sale. `type` tells the categorizer what the collection holds.
   - id: competitive-cyclist
     name: Competitive Cyclist
-    type: cc
+    type: cc_snapshot     # "cc" reads the site directly, but it blocks the GitHub runner
     base: "https://www.competitivecyclist.com"
+    max_age_days: 3       # snapshot (data/snapshots/competitive-cyclist.json) taken in a browser
     listings:
       - {path: "/rc/bikes-on-sale", type: "Bikes"}
       - {path: "/rc/wheels-tires-tubes-on-sale", type: ""}
@@ -476,9 +477,9 @@ stores:
       - {path: "/rc/cycling-shoes-on-sale", type: "Shoes"}
       - {path: "/rc/bike-helmets-on-sale", type: "Helmets"}
     max_pages_per_listing: 40
-    # Off: Competitive Cyclist answers automated requests with HTTP 202 (a bot
-    # check), so the GitHub runner gets no pages. Needs a product feed instead.
-    enabled: false
+    # Competitive Cyclist answers automated requests with HTTP 202 (a bot
+    # check), so the sale pages are read in a browser into a snapshot file.
+    enabled: true
     # Impact deep link (approved Dec 2026, 5%). partnerpropertyid = mizubikes.com
     affiliate: "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u={url_encoded}"
 
