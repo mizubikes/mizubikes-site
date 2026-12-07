@@ -69,8 +69,8 @@ With tubeless you can run a bit lower without worrying about pinch flats, but do
 
 Cotton-casing tires like the Specialized Cotton are a good example of why the chart is only a start. The supple casing rolls fast and feels smooth at lower pressures, and it comes as a [tubeless Cotton TLR](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-cotton-tlr-racing-tire) or a [clincher Cotton](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-cotton-folding-tire) for latex or TPU tubes. Start at the chart and test a couple of psi lower from there.
 
-![Specialized Cotton road tire with tan sidewalls](/images/specialized-cotton-road-tire.webp)
-*Specialized Cotton road tire. Photo: Specialized*
+![Specialized Cotton Folding clincher road tire with tan sidewalls](/images/specialized-cotton-road-tire.webp)
+*Specialized Cotton Folding clincher, $89.99. Photo: Specialized*
 
 One habit that matters more than the chart: tubeless and TPU both lose air faster than butyl, so check pressure before every ride.
 
