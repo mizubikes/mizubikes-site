@@ -610,39 +610,6 @@
      "amazon": "",
      "brand": "Specialized",
      "category": "bikes",
-     "image": "https://cdn.shopify.com/s/files/1/0335/2166/4131/files/93325-75_SJ-15-OHLINS-COILCOP-SILDST_HERO-PDP.jpg?v=1755830003&width=400",
-     "key": "incycle:8375876944003",
-     "lower": false,
-     "main": true,
-     "name": "Stumpjumper 15 Öhlins Coil (2025)",
-     "new": false,
-     "older_gen": false,
-     "pct": 0.5,
-     "popular": true,
-     "price": 3999.99,
-     "rare": false,
-     "rot": 4.6968,
-     "save": 4000.0,
-     "score": 3.6479,
-     "since": "2026-11-16",
-     "sizes": [
-      "S6"
-     ],
-     "sponsored": false,
-     "stale": false,
-     "stock": 1,
-     "store": "incycle",
-     "store_name": "inCycle",
-     "title": "2025 Specialized Stumpjumper 15 Öhlins Coil",
-     "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-ohlins-edition?variant=44549931008131",
-     "variant": "Satin Copper Speckle / Satin Silver Dust / S6",
-     "vendor_key": "specialized",
-     "was": 7999.99
-    },
-    {
-     "amazon": "",
-     "brand": "Specialized",
-     "category": "bikes",
      "image": "https://cdn.shopify.com/s/files/1/0904/4132/files/95227-51_LEVO-COMP-EVO-G4-AGVE-DSRTMET-01.png?v=1776122552&width=400",
      "key": "fanatik:7557213159470",
      "lower": false,
@@ -675,6 +642,40 @@
      "variant": "Satin Agave Grey/Desert Metallic / S2",
      "vendor_key": "specialized",
      "was": 8499.99
+    },
+    {
+     "amazon": "",
+     "brand": "Specialized",
+     "category": "bikes",
+     "image": "https://cdn.shopify.com/s/files/1/0335/2166/4131/files/93325-10_SJ-15-PRO-GRNTNT-GUN-METSLPHR_HERO-PDP.jpg?v=1755830039&width=400",
+     "key": "incycle:8375876911235",
+     "lower": false,
+     "main": true,
+     "name": "Stumpjumper 15 Pro  - SRAM X0 AXS, FOX Factory (2025)",
+     "new": false,
+     "older_gen": false,
+     "pct": 0.34,
+     "popular": true,
+     "price": 5279.97,
+     "rare": false,
+     "rot": 4.345,
+     "save": 2720.02,
+     "score": 3.9254,
+     "since": "2026-11-16",
+     "sizes": [
+      "S1",
+      "S6"
+     ],
+     "sponsored": false,
+     "stale": false,
+     "stock": 2,
+     "store": "incycle",
+     "store_name": "inCycle",
+     "title": "2025 Specialized Stumpjumper 15 Pro  - SRAM X0 AXS, FOX Factory",
+     "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-pro?variant=44549931499651",
+     "variant": "Satin Green Tint / Gunmetal / Satin Metallic Sulphur / S1",
+     "vendor_key": "specialized",
+     "was": 7999.99
     },
     {
      "amazon": "",
@@ -973,35 +974,34 @@
      "amazon": "",
      "brand": "Specialized",
      "category": "bikes",
-     "image": "https://cdn.shopify.com/s/files/1/0335/2166/4131/files/93325-10_SJ-15-PRO-GRNTNT-GUN-METSLPHR_HERO-PDP.jpg?v=1755830039&width=400",
-     "key": "incycle:8375876911235",
+     "image": "https://cdn.shopify.com/s/files/1/0335/2166/4131/files/93325-31_SJ-15-EXPERT-GUN-WHTMTN_HERO-PDP.jpg?v=1755829823&width=400",
+     "key": "incycle:8375877009539",
      "lower": false,
      "main": true,
-     "name": "Stumpjumper 15 Pro  - SRAM X0 AXS, FOX Factory (2025)",
+     "name": "Stumpjumper 15 Expert  - SRAM GX AXS, FOX Performance Elite (2025)",
      "new": false,
      "older_gen": false,
      "pct": 0.34,
      "popular": true,
-     "price": 5279.97,
+     "price": 3959.97,
      "rare": false,
-     "rot": 4.345,
-     "save": 2720.02,
-     "score": 3.9254,
+     "rot": 4.3388,
+     "save": 2040.02,
+     "score": 3.5686,
      "since": "2026-11-16",
      "sizes": [
-      "S1",
-      "S6"
+      "S1"
      ],
      "sponsored": false,
      "stale": false,
-     "stock": 2,
+     "stock": 1,
      "store": "incycle",
      "store_name": "inCycle",
-     "title": "2025 Specialized Stumpjumper 15 Pro  - SRAM X0 AXS, FOX Factory",
-     "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-pro?variant=44549931499651",
-     "variant": "Satin Green Tint / Gunmetal / Satin Metallic Sulphur / S1",
+     "title": "2025 Specialized Stumpjumper 15 Expert  - SRAM GX AXS, FOX Performance Elite",
+     "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-expert?variant=44549932089475",
+     "variant": "Gloss Gunmetal / White Mountains / S1",
      "vendor_key": "specialized",
-     "was": 7999.99
+     "was": 5999.99
     },
     {
      "amazon": "",
@@ -2349,7 +2349,7 @@
      "category": "bikes",
      "image": "https://cdn.shopify.com/s/files/1/0349/7357/files/my26_yeticycles_sb140_c3_gxt_turq-1000x667-26ec7cd9-edc0-41fe-b79b-8177403383d8.jpg?v=1760508253&width=400",
      "key": "worldwide-cyclery:8215023321210",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "SB140 29\" Carbon Series Complete Bike w/ C3 SRAM GX T-Type AXS Build Turquoise",
      "new": false,
@@ -3971,9 +3971,9 @@
     }
    ],
    "key": "bikes",
-   "main_total": 501,
+   "main_total": 500,
    "title": "Complete bikes",
-   "total": 551
+   "total": 550
   },
   {
    "items": [
@@ -14625,7 +14625,7 @@
      "category": "suspension",
      "image": "https://cdn.shopify.com/s/files/1/0349/7357/files/RS0773.jpg?v=1774984947&width=400",
      "key": "worldwide-cyclery:8108171165818",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "DHX Live Valve Neo Factory Rear Shock - Metric, 230 x 60 mm, Hard Chromoly Stanchion, Black",
      "new": false,
@@ -19665,7 +19665,7 @@
      "category": "tires",
      "image": "https://www.competitivecyclist.com/images/items/large/MXX/MXXE01F/WT3.jpg",
      "key": "competitive-cyclist:MXXE01F",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "Minion DHR II DH Wide Trail 3CG/TR Tire - 29in",
      "new": false,
@@ -21551,7 +21551,7 @@
      "category": "tires",
      "image": "https://www.competitivecyclist.com/images/items/large/MXX/MXX007C/S3CMAX.jpg",
      "key": "competitive-cyclist:MXX007C",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "Assegai Wide Trail 3C/TR 29in Tire",
      "new": false,
@@ -25882,7 +25882,7 @@
    "key": "apparel",
    "main_total": 113,
    "title": "Helmets, shoes and clothing",
-   "total": 1826
+   "total": 1827
   },
   {
    "items": [
@@ -28387,7 +28387,7 @@
    "scanned": 19352
   },
   {
-   "deals": 490,
+   "deals": 489,
    "home": "https://www.incycle.com",
    "id": "incycle",
    "name": "inCycle",
@@ -28595,7 +28595,7 @@
    "scanned": 180
   },
   {
-   "deals": 120,
+   "deals": 121,
    "home": "https://www.pearlizumi.com",
    "id": "pearl-izumi",
    "name": "Pearl Izumi",
@@ -29001,5 +29001,5 @@
   }
  ],
  "total_found": 4681,
- "updated": "2026-12-07T13:42:53-08:00"
+ "updated": "2026-12-07T13:53:37-08:00"
 }
