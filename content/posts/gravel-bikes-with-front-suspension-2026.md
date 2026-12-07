@@ -1,6 +1,6 @@
 ---
 title: "Gravel Bikes With Front Suspension (2026) and Why Adding a Fork Is Harder Now"
-date: 2026-12-07T07:00:00-08:00
+date: 2026-12-06T22:00:00-08:00
 description: "Every gravel bike you can buy with a suspension fork in 2026, how Lauf's leaf-spring Grit fork works, and why internal routing makes retrofitting a fork to bikes like the Crux 5 so hard."
 slug: gravel-bikes-with-front-suspension-2026
 categories: ["Gravel"]
