@@ -59,6 +59,9 @@ Different sources land in different places. Competitive Cyclist's rule of thumb 
 
 So treat any chart as a starting point. If you want a second opinion for your exact rim width and system weight, run the [Zipp/SRAM tire pressure guide](https://axs.sram.com/guides/tire/pressure) and the [Silca calculator](https://silca.cc/pages/sppc-form), then start in the overlap.
 
+![Specialized road tire with tan sidewalls](/images/specialized-tanwall-road-tire.webp)
+*Photo: Specialized*
+
 ## Front vs rear
 
 Your weight sits more on the rear wheel, so the rear wants a little more air. Litespeed suggests 1–2 psi less in the front; most calculators split it a bit more, around 3–5 psi. Wet roads are worth another few psi lower for grip.
