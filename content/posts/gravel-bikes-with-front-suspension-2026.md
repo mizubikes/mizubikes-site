@@ -7,7 +7,7 @@ categories: ["Gravel"]
 tags: ["gravel suspension", "suspension fork", "Lauf", "RockShox Rudy", "buying guide"]
 cover:
   image: "/images/lauf-seigla-grit.webp"
-  alt: "Green Lauf Seigla gravel bike with the Lauf Grit leaf-spring suspension fork"
+  alt: "Red Lauf Seigla gravel bike with the Lauf Grit leaf-spring suspension fork"
   caption: "Lauf Seigla with the Grit suspension fork. Photo: Lauf"
   relative: false
 draft: false
