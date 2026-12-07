@@ -57,4 +57,4 @@ So is 1x worth it on a road bike? After building it up and getting a few rides i
 
 The gearing math behind this build is in [1x vs 2x Road Gearing: What You Actually Give Up](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/) and [SRAM Force E1 2x vs 1x vs XPLR](/posts/sram-force-e1-gearing-gear-jumps/). I started down this road in [Why I'm Finally Thinking About Switching to SRAM](/posts/finally-trying-sram-force-e1/). If you're putting XPLR on your own frame, [check the dropout first](/posts/udh-sram-1x13-gravel-frame-compatibility/). For the aluminum alternative in the same family, see [CAAD13 vs SuperSix Evo Hi-Mod](/cannondale-caad-13-is-aluminum-still-a-good-value-vs-the-carbon-2023-supersix-evo-hi-mod/).
 
-Running hookless wheels like these? My [road tire pressure chart](/posts/road-bike-tire-pressure-chart/) has a hookless table that stays under the 72.5 psi limit.
+Running hookless wheels like these? My [road tire pressure chart](/posts/road-bike-tire-pressure-chart/) uses Silca's model and flags which tire widths go over the 72.5 psi hookless limit.
