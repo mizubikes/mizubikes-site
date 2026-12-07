@@ -86,6 +86,4 @@ If you've ridden a BC40, I'd like to hear how it compares, especially on rough, 
 
 ## Sources
 
-- [Allied Cycle Works: BC40](https://alliedcycleworks.com/collections/bc40)
-- [Allied Cycle Works: BC40 XX SL Flight Attendant](https://alliedcycleworks.com/products/bc40-sram-xx-sl-flight-attendant-bike)
 - [Escape Collective: Allied BC40 review](https://escapecollective.com/allied-bc40-review)

@@ -110,6 +110,5 @@ If you're hoping Shimano fixes this with more cogs, I covered the leaks and what
 
 ## Sources
 
-- [SRAM: Red XPLR AXS gearing options](https://support.sram.com/hc/en-us/articles/27120246587931-What-gearing-options-are-available-with-the-SRAM-RED-XPLR-AXS-groupset)
 - [BikeRadar: SRAM Red XPLR AXS 13-speed](https://www.bikeradar.com/news/sram-aims-to-set-the-gravel-standard-with-red-axs-xplr)
 - [BikeRadar: Shimano GRX RX820 12-speed](https://www.bikeradar.com/news/shimano-grx-rx820-gravel-groupset)

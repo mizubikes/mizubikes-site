@@ -99,8 +99,6 @@ If you're shopping for a bike that already has it, here's [every bike with RockS
 
 ## Sources
 
-- [RockShox: Flight Attendant Cross Country](https://www.sram.com/en/rockshox/collections/flight-attendant/flight-attendant-cross-country)
 - [MBR: RockShox Flight Attendant review](https://www.mbr.co.uk/reviews/shocks/rockshox-flight-attendant-2025-suspension-review)
 - [Mountain Bike Action: Flight Attendant long-term review](https://mbaction.com/rockshox-flight-attendant-review-long-term-test-of-game-changing-xc-suspension/)
 - [Flow Mountain Bike: Flight Attendant XC review](https://flowmountainbike.com/tests/rockshox-flight-attendant-xc-review-2024-sid-sidluxe/)
-- [BIKE magazine: Flight Attendant XC](https://www.bike-magazin.de/en/components/forks-or-damper/rockshox-flight-attendant-xc-smart-and-fast-mtb-suspension-of-the-future-learns-with-you/)

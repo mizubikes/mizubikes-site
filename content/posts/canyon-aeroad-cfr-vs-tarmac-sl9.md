@@ -99,8 +99,4 @@ I'm watching both through Black Friday. Canyon runs member pricing and outlet de
 
 ## Sources
 
-- [Canyon: Aeroad CFR update press release](https://media-centre.canyon.com/en-INT/266991-in-time-for-the-tour-updated-canyon-aeroad-cfr-breaks-sub-200-watt-barrier/)
-- [Canyon: Aeroad CFR frame and brake kit (international USD store)](https://www.canyon.com/en-bm/road-bikes/aero-bikes/aeroad/cfr/aeroad-cfr-disc-frame-and-brake-kit/4227.html)
 - [Cycling Weekly: Canyon Aeroad CFR review](https://www.cyclingweekly.com/reviews/road-bikes/canyon-aeroad-cfr-review-all-the-aero-none-of-the-hastle)
-- [Contender Bicycles: S-Works Tarmac SL9 frameset](https://contenderbicycles.com/products/specialized-s-works-tarmac-sl9-frameset)
-- [Pro Bike Supply: S-Works Tarmac SL9 first look](https://www.probikesupply.com/blogs/all-blogs/the-all-new-specialized-s-works-tarmac-sl9-specs-weight-and-a-mechanic-s-first-look)

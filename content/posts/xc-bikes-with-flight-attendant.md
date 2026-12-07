@@ -123,7 +123,5 @@ Want every bike that comes with it, not just XC race bikes? Here's the full [lis
 - [Bikerumor: 2027 Scott Spark RC](https://bikerumor.com/2027-scott-spark-xc-lightweight-carbon-120mm-xc-race-bike/)
 - [Flow Mountain Bike: RockShox Flight Attendant XC review](https://flowmountainbike.com/tests/rockshox-flight-attendant-xc-review-2024-sid-sidluxe/)
 - [BikeRadar: RockShox Flight Attendant for XC](https://www.bikeradar.com/news/rockshox-cross-country-flight-attendant)
-- [BikeRadar: 2026 Pivot Mach 4 SL](https://www.bikeradar.com/news/2026-pivot-mach-4-sl)
-- [Pinkbike: Specialized Epic 9 first ride](https://www.pinkbike.com/news/first-ride-specialized-epic-9-unapologetically-race-focused.html)
 
 *Not racing? Here's [whether Flight Attendant will actually make you faster on everyday trail rides](/posts/flight-attendant-faster-trail-riding/).*

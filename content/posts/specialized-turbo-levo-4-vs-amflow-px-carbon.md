@@ -86,7 +86,5 @@ BikeRadar's take is that the cheaper model is better value for many riders. The 
 ## Sources
 
 - [Pinkbike: First Look, The Amflow PX & PR Launch the 150 Nm Avinox M2S Motor](https://www.pinkbike.com/news/first-look-the-amflow-px-and-pr-launch-the-150-nm-avinox-m2s-motor.html)
-- [Specialized US: Turbo Levo 4 Comp](https://www.specialized.com/us/en/turbo-levo-4-comp/p/4218708)
 - [BikeRadar: Amflow PX Carbon Pro review](https://www.bikeradar.com/reviews/bikes/electric-bikes/amflow-px-carbon-pro-review)
 - [OutdoorGearLab: Amflow PX Carbon Pro Review](https://www.outdoorgearlab.com/reviews/biking/electric-mountain-bike/amflow-px-carbon-pro)
-- [Blister: Specialized Turbo Levo 4](https://blisterreview.com/gear-reviews/mountain-bike-reviews/bikes-frames/specialized-turbo-levo-4)

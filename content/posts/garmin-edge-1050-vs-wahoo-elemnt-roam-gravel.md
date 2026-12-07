@@ -86,5 +86,3 @@ If you're still building the bike around the computer, our [gravel bike buying g
 - [Cyclingnews: Garmin Edge 1050 review](https://www.cyclingnews.com/reviews/garmin-edge-1050-review/)
 - [the5krunner: Wahoo Roam 3 review](https://the5krunner.com/2025/05/28/wahoo-roam-3-review/)
 - [Bikepacking.com: Wahoo ELEMNT Roam 3 review](https://bikepacking.com/gear/wahoo-elemnt-roam-3-review/)
-- [RydeCruz: Best Road Cycling Computers 2026](https://rydecruz.com/blogs/pedal-press/best-road-cycling-computers-2026)
-- [DC Rainmaker: Garmin sales begin](https://www.dcrainmaker.com/2026/11/garmin-sales-begin-huge-deals-on-garmin-fenix-edge-forerunner-series-and-more.html)

@@ -88,8 +88,4 @@ Some sites report a 2027 Scalpel with a new Lefty fork arriving in late 2026 or 
 
 ## Sources
 
-- [Pinkbike: Specialized Epic 9 2026 XC Group Test](https://www.pinkbike.com/news/review-specialized-epic-9-2026-xc-group-test.html)
 - [Pinkbike: Cannondale's 2025 Scalpel 1 review](https://www.pinkbike.com/news/review-cannondale-scalpel-1-fast-is-fun.html)
-- [BikeRadar: Cannondale Scalpel 1 Lefty review](https://www.bikeradar.com/reviews/bikes/mountain-bikes/full-suspension-mountain-bikes/cannondale-scalpel-1-lefty-review)
-- [Bikerumor: S-Works Epic 9 first ride impressions](https://bikerumor.com/specialized-s-works-epic-9-first-ride-impressions-15k-buys-a-very-fast-light-bike/)
-- [Singletracks: Epic 9 Sport and Comp launch](https://www.singletracks.com/mtb-gear/a-26-5lb-specialized-epic-9-mtb-now-costs-less-than-5k-with-launch-of-more-affordable-builds/)

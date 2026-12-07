@@ -83,5 +83,3 @@ If my dirt were rougher, I'd move to the Rambler or Overland and accept the extr
 - [Granfondo: Best gravel tire review](https://granfondo-cycling.com/best-gravel-tire-review/)
 - [BikeRadar: Best gravel tyres](https://www.bikeradar.com/advice/buyers-guides/best-gravel-tyres)
 - [Velo: Seven best gravel tires of 2026](https://velo.outsideonline.com/gravel/gravel-gear/seven-best-gravel-tires-2026/)
-- [BIKE magazine: 10 gravel tires tested](https://www.bike-magazin.de/en/components/tyres-or-tubes/gravel-duel-10-tyres-for-gravel-bikes-on-the-fine-line-between-speed-and-grip/)
-- [Cycling Weekly: Best gravel bike tyres](https://www.cyclingweekly.com/group-tests/best-gravel-bike-tyres-grip-and-volume-for-your-off-road-rides-462338)

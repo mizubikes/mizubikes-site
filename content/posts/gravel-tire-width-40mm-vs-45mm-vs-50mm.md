@@ -90,5 +90,3 @@ Only if your riding calls for it. A frame that clears 50mm lets you run a 40-45m
 - [Cyclingnews: We thought wider gravel tyres were always faster, but it's not as simple as that](https://www.cyclingnews.com/cycling-tech-components/wheels-tyres/we-thought-wider-gravel-tyres-were-always-faster-but-its-not-as-simple-as-that-new-aero-and-rolling-resistance-lab-tests-combined/)
 - [BicycleRollingResistance: Schwalbe G-One RS Pro 50 test](https://www.bicyclerollingresistance.com/cx-gravel-reviews/schwalbe-g-one-rs-pro-50)
 - [BicycleRollingResistance: Specialized Pathfinder TLR 50 test](https://www.bicyclerollingresistance.com/cx-gravel-reviews/specialized-pathfinder-tlr-50)
-- [Granfondo-Cycling: The Best Gravel Tire on Test](https://granfondo-cycling.com/best-gravel-tire-review/)
-- [Off-Piste Magazine: Gravel Bike Tires, How Wide Should You Go?](https://offpistemag.com/gravel-bike-tires-how-wide-should-you-go/)

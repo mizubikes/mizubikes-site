@@ -94,8 +94,6 @@ Waiting on Shimano to go 13-speed? Here's what's actually known about [Shimano G
 
 ## Sources
 
-- [BikeRadar: Gravel bike groupsets explained](https://www.bikeradar.com/advice/buyers-guides/gravel-bike-groupsets)
 - [BikeRadar: SRAM Force and Rival AXS XPLR](https://www.bikeradar.com/news/sram-force-and-rival-axs-xplr)
 - [BikeRadar: Shimano 1x GRX Di2 RX827](https://www.bikeradar.com/news/shimano-1x-grx-di2-rx827-wireless)
 - [Velo: Shimano GRX Di2 wireless first ride](https://velo.outsideonline.com/gravel/gravel-gear/first-ride-shimano-grx-di2-wireless)
-- [Escape Collective: GRX gets shorter cranks and bigger rings](https://escapecollective.com/shimano-grx-finally-gets-shorter-cranks-and-bigger-rings/)

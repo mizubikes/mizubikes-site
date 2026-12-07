@@ -85,5 +85,3 @@ Yes. Bikebug says the new 12-speed derailleurs work with any 12-speed Shimano sh
 - [Flow Mountain Bike: Shimano XT M8200 Mechanical Drivetrain Review](https://flowmountainbike.com/tests/shimano-xt-m8200-mechanical-derailleur-shifter-review/)
 - [Vital MTB: Shimano XT M8200 Mechanical Drivetrain Tech Info](https://www.vitalmtb.com/forums/hub/shimanos-new-xt-m8200-mechanical-drivetrain-tech-info-and-discussion)
 - [BikeRadar: Shimano Deore M7200/M6200 review](https://www.bikeradar.com/reviews/components/groupsets/groupset-mountain/shimano-deore-m7200-m6200)
-- [Bikepacking.com: New Shimano Deore M7200/M6200 Mechanical](https://bikepacking.com/news/new-shimano-deore-drivetrain/)
-- [Singletracks: Shimano XT derailleurs, shifters, and pedals get fresh designs](https://www.singletracks.com/mtb-gear/shimano-xt-derailleurs-shifters-and-pedals-get-fresh-designs/)

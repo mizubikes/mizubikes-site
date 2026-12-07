@@ -88,7 +88,3 @@ Unknown. Every current GRX derailleur uses a standard hanger, unlike SRAM's XPLR
 - [BikeRadar: Shimano 13-speed leaked in app update](https://www.bikeradar.com/news/shimano-13-speed-e-tube-leak) (March 10, 2026, updated with Shimano's response)
 - [Bikerumor: Shimano GRX will go 13-speed on MicroSpline Road freehub](https://bikerumor.com/bike-rumors-hint-shimano-grx-will-go-13-speed-on-new-microspline-road-freehub/)
 - [road.cc: Shimano 13-speed leak on retail website](https://road.cc/content/tech-news/shimano-13-speed-leak-on-retail-website-suggests-a-possible-new-freehub-standard)
-- [BikeRadar: Shimano launches 12-speed 1x GRX Di2](https://www.bikeradar.com/news/shimano-1x-grx-di2-rx827-wireless)
-- [Singletracks: Shimano 1x12 GRX Di2 is completely wireless](https://www.singletracks.com/?p=698227)
-- [Blister: Shimano GRX Di2 1x12 drivetrain](https://blisterreview.com/gear-reviews/shimano-grx-di2-1-x-12-speed-drivetrain)
-- [Shimano: Gravel goes wireless](https://bike.shimano.com/en-NA/stories/article/shimano-gravel-goes-wireless.html)

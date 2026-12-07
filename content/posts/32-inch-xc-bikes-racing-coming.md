@@ -79,5 +79,3 @@ I made the case earlier this year that [32-inch wheels made more sense for grave
 - [Escape Collective: 32" wheels claim first world title at MTB Marathon World Champs](https://escapecollective.com/32-wheels-claim-first-world-title-at-mtb-marathon-world-champs/)
 - [Brújula Bike: First podium for the 32-inch Scott Spark at Lake Placid](https://en.brujulabike.com/first-podium-for-the-32-inch-scott-spark-colombo-takes-it-into-the-top-3-in-lake-placid/)
 - [off.road.cc: Trek and Scott debut prototype 32-inch XC bikes at Soldier Hollow](https://road.cc/offroad/tech-news/trek-and-scott-debut-prototype-32-inch-xc-bikes-at-soldier-hollow-world-cup)
-- [Brújula Bike: Trek's 32-inch hardtail and a new Fox fork](https://en.brujulabike.com/trek-offers-a-glimpse-of-its-new-32-inch-hardtail-and-an-all-new-fox-34-fork/)
-- [Bikerumor: Thömus Lightrider R32 WC](https://bikerumor.com/buy-thomus-lightrider-r32-wc-the-first-32-xc-bike-to-race-podium-uci-mtb-world-cup/)

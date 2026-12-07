@@ -104,7 +104,3 @@ For the full system you also need an AXS pedal sensor or power meter, and ideall
 - [Brújula Bike: most affordable XCO bikes with Flight Attendant](https://en.brujulabike.com/what-are-the-most-affordable-xco-with-flight-attendant/)
 - [Vital MTB: 2026 Trek Supercaliber SLR 9.8 X0 Flight Attendant](https://www.vitalmtb.com/product/guide/bikes/trek/supercaliber-68046)
 - [Vital MTB: 2026 Specialized Epic 8 Pro](https://www.vitalmtb.com/product/guide/bikes/specialized/epic-65621)
-- [Competitive Cyclist: Scott Spark RC World Cup X0 Transmission FA](https://www.competitivecyclist.com/scott-spark-rc-world-cup-x0-transmission-fa-mountain-bike)
-- [Bike Magazin: Canyon Lux World Cup CFR LTD Flight Attendant](https://www.bike-magazin.de/en/bicycles/mountain-bike/cross-country-bikes/06-f-new-canyon-lux-world-cup-cfr-ltd-flight-attendant-pro-kit-at-a-fair-price/)
-- [Pinkbike: the bikes that come with Flight Attendant (2022 launch)](https://www.pinkbike.com/news/6-new-bikes-that-come-with-rockshox-flight-attendant.html)
-- [Bike Perfect: Flight Attendant relaunched for trail and enduro](https://www.bikeperfect.com/news/is-rockshox-relaunched-flight-attendant-the-ultimate-automatic-suspension-for-trail-and-enduro-riders)

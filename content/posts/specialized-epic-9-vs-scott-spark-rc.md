@@ -90,5 +90,3 @@ The other bike most people cross-shop: [Specialized Epic 9 vs Cannondale Scalpel
 - [Pinkbike: Review: Specialized Epic 9 - 2026 XC Group Test](https://www.pinkbike.com/news/review-specialized-epic-9-2026-xc-group-test.html)
 - [Pinkbike: Group Test: The Best XC Bikes of 2026](https://www.pinkbike.com/news/group-test-the-best-xc-bikes-of-2026.html)
 - [Pinkbike: Review: Scott Spark RC - 2026 XC Group Test](https://www.pinkbike.com/news/review-scott-spark-rc-2026-xc-group-test.html)
-- [Pinkbike: First Ride: Specialized Epic 9](https://www.pinkbike.com/news/first-ride-specialized-epic-9-unapologetically-race-focused.html)
-- [99spokes: 2026 Scott Spark RC Comp](https://99spokes.com/bikes/scott/2026/spark-rc-comp)

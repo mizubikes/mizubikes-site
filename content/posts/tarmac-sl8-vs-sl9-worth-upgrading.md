@@ -99,4 +99,3 @@ If the goal is speed, there's more to gain for less money:
 
 - [BikeRadar: Specialized Tarmac SL9 launch](https://bikeradar.com/news/specialized-tarmac-sl9-2026)
 - [road.cc: S-Works Tarmac SL9](https://road.cc/tech-news/the-fastest-road-bike-ever-made-specialized-unveils-the-s-works-tarmac-sl9)
-- [Contender Bicycles: S-Works Tarmac SL9 frameset](https://contenderbicycles.com/products/specialized-s-works-tarmac-sl9-frameset)

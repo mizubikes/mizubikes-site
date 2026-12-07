@@ -84,10 +84,3 @@ For a typical 75 kg rider on 40mm tubeless tires, mixed gravel, expect somewhere
 
 Shopping for new tires to go with your new pressures? The [gravel tire price tracker](/gravel-tire-prices/) shows current prices and 90-day lows by size.
 
-## Sources
-
-- [Rene Herse: The science behind the tire pressure calculator](https://www.renehersecycles.com/the-science-behind-the-tire-pressure-calculator/)
-- [Rene Herse: Finding the perfect tire pressure](https://www.renehersecycles.com/finding-the-perfect-tire-pressure/)
-- [Rene Herse: Unbound tire pressure](https://www.renehersecycles.com/unbound-tire-pressure/)
-- [BikePSI: SRAM AXS-method pressure calculator](https://bikepsi.com/sram-axs-calculator)
-- [BikePSI: Silca tire pressure guide](https://bikepsi.com/silca-tire-pressure-guide)

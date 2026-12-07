@@ -77,5 +77,3 @@ I get why Specialized consolidated. One frame is simpler to build, stock and mar
 - [First Look: Specialized's New Carbon Stumpjumper Ditches the Horst Link — Pinkbike](https://m.pinkbike.com/news/specialized-stumpjumper-first-look-2020.html)
 - [2021 Specialized Stumpjumper loses Horst-link FSR pivot in favour of flexstay — BikeRadar](https://www.bikeradar.com/news/2021-specialized-stumpjumper/)
 - [Specialized 2021 Epic price, weights and specs — Bikerumor](https://bikerumor.com/specialized-2021-epic-price-weights-specs-epic-evo/)
-- [Specialized Stumpjumper 15 review — Blister](https://blisterreview.com/gear-reviews/specialized-stumpjumper-15)
-- [Specialized Kills the Standard Stumpjumper: Enter the Stumpjumper 15 EVO — Bikerumor](https://bikerumor.com/specialized-stumpjumper-15-evo-name-change/)

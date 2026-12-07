@@ -130,5 +130,3 @@ Most of Red's savings are in the crank arms. If you're rethinking crank length w
 - [BikeRadar: SRAM Red AXS (2024) claimed vs actual weights](https://www.bikeradar.com/features/tech/2024-sram-red-axs-weights)
 - [Bikerumor: SRAM Red AXS pricing and details](https://bikerumor.com/new-sram-red-axs-unveiled-tech-details-those-brakes/)
 - [Bikerumor: SRAM Force AXS E1 prices and actual weights](https://bikerumor.com/sram-force-rival-12-axs-13-axs-xplr-prices-actual-weights/)
-- [CCACHE: SRAM Force E1 actual weights](https://www.ccache.cc/blogs/newsroom/sram-force-e1-groupset-actual-weight)
-- [Power Meter City: SRAM Red vs Force vs DZero crank arms](https://powermetercity.com/learn/what-is-the-difference-between-the-sram-red-force-and-quarq-dzero-crank-arms/)

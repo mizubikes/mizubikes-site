@@ -131,5 +131,3 @@ Wondering about putting a real suspension fork on a Crux 5? I covered why that's
 - [BikeRadar: 2026 Specialized Diverge](https://www.bikeradar.com/news/2026-specialized-diverge)
 - [BikeRadar: S-Works Diverge 4](https://www.bikeradar.com/news/2026-specialized-s-works-diverge-4)
 - [Bikerumor: Specialized launches Diverge 4](https://bikerumor.com/specialized-launches-diverge-4-built-for-the-new-age-of-gravel/)
-- [Bike Insights: Crux 5 Comp geometry, size 56](https://bikeinsights.com/bike-geometries/6a18973c375a91001bf161eb-2027-specialized-bicycles-crux-5-comp-56)
-- [Bike Insights: Diverge 4 Pro geometry, size 56](https://bikeinsights.com/bike-geometries/68c0ae68e38ee9001a9cbaff-2026-specialized-bicycles-diverge-4-pro-56)

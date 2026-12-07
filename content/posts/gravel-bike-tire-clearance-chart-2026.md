@@ -97,5 +97,3 @@ Want comfort beyond tire width? See [gravel bikes with front suspension, and add
 - [Cyclingnews: New Specialized Crux](https://www.cyclingnews.com/bikes/gravel/new-specialized-crux-goes-all-in-on-aero-gravel-with-a-15-watt-improvement-new-geometry-and-lighter-builds/)
 - [BikeRadar: Ridley Kanzo Fast 2.0 review](https://www.bikeradar.com/reviews/bikes/gravel-bikes/ridley-kanzo-fast-2)
 - [BikeRadar: Cervélo Áspero-5 review](https://www.bikeradar.com/reviews/bikes/gravel-bikes/cervelo-aspero-5-review)
-- [Velo: New Trek Checkpoint SL review](https://velo.outsideonline.com/gravel/gravel-gear/review-new-trek-checkpoint-sl/)
-- [Bike Perfect: New Cannondale Topstone](https://www.bikeperfect.com/news/cannondales-new-topstone-gets-a-capability-boost-with-better-suspension-and-bigger-tires)

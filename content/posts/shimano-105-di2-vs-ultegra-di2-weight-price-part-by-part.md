@@ -80,8 +80,5 @@ A new Dura-Ace is on the way, but it isn't official yet. [Cyclingnews spotted wh
 
 ## Sources
 
-- [BikeRadar: Shimano 105 vs Shimano Ultegra, which groupset should you choose?](https://www.bikeradar.com/advice/buyers-guides/shimano-105-di2-vs-shimano-ultegra)
-- [BikeRadar: New 105 Di2 12-speed groupset](https://www.bikeradar.com/news/shimano-105-di2-r7150)
 - [Cycling Weekly: Dura-Ace R9200 v Ultegra R8100](https://www.cyclingweekly.com/products/shimano-dura-ace-r9200-v-ultegra-r8100-what-are-the-key-differences)
 - [Road Bike Action: First look at Shimano Ultegra R8100](https://roadbikeaction.com/first-look-shimano-ultegra-r8100-wireless-di2-12-speed/)
-- [Cyclingnews: New Shimano Dura-Ace R9300 spotted at La Vuelta](https://www.cyclingnews.com/cycling-tech-components/groupsets/new-dura-ace-spotted/)

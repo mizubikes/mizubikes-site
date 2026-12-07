@@ -93,6 +93,4 @@ Not at SRAM's US site. The complete groupset is listed at $735, though the launc
 
 - [Flow Mountain Bike: Shimano XT M8200 Mechanical Drivetrain Review](https://flowmountainbike.com/tests/shimano-xt-m8200-mechanical-derailleur-shifter-review/)
 - [Freehub: Shimano XT Mechanical review](https://freehub.com/reviews/shimano-xt-mechanical)
-- [SRAM: Eagle 90 Transmission collection](https://www.sram.com/en/sram/mountain/series/eagle-90-transmission/collection)
 - [BikeRadar: SRAM Eagle 90 Transmission review](https://www.bikeradar.com/reviews/components/groupsets/groupset-mountain/sram-eagle-90-transmission-review)
-- [Blister: First Look at Shimano XT M8200 Mechanical](https://blisterreview.com/gear-reviews/shimano-xt-m8200-mechanical-drivetrain-pedals-2-2-mm-rotors)

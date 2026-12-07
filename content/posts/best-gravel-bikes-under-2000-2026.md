@@ -88,4 +88,3 @@ Whatever you pick, check your tire clearance numbers against what you actually p
 - [BikeRadar: Best gravel bikes under £2,000 / $2,000 in 2026](https://www.bikeradar.com/advice/buyers-guides/best-gravel-bikes-under-2000)
 - [BikeRadar: Trek Checkpoint ALR 5 Gen 3 review](https://www.bikeradar.com/reviews/bikes/gravel-bikes/trek-checkpoint-alr-5-gen-3)
 - [Bikepacking.com: The 2026 Canyon Grizl AL Costs $1,999](https://bikepacking.com/news/2026-canyon-grizl-al-intro/)
-- [Giant: Revolt 2 (2026) specs](https://www.giant-bicycles.com/us/revolt-2)
