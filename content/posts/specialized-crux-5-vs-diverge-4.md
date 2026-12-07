@@ -123,6 +123,9 @@ I ride a Crux, and I built mine with [Shimano XTR Di2 and 105 Di2](/posts/specia
 
 **What's the tire clearance on the Crux 5 and Diverge 4?** The Crux 5 clears 55mm tires. The Diverge 4 clears 50mm tires, or a 2.2in mountain bike tire.
 
+
+Wondering about putting a real suspension fork on a Crux 5? I covered why that's harder than it looks in [gravel bikes with front suspension](/posts/gravel-bikes-with-front-suspension-2026/).
+
 ## Sources
 
 - [BikeRadar: 2026 Specialized Diverge](https://www.bikeradar.com/news/2026-specialized-diverge)

@@ -89,6 +89,9 @@ I'll update this chart as brands publish more official numbers, especially 650b 
 
 *Shopping for a gravel bike? Start with the [Gravel Bike Buying Guide](/posts/gravel-bike-buying-guide/), which links everything on frames, drivetrains, wheels and tires in one place.*
 
+
+Want comfort beyond tire width? See [gravel bikes with front suspension, and adding a fork](/posts/gravel-bikes-with-front-suspension-2026/).
+
 ## Sources
 
 - [Cyclingnews: New Specialized Crux](https://www.cyclingnews.com/bikes/gravel/new-specialized-crux-goes-all-in-on-aero-gravel-with-a-15-watt-improvement-new-geometry-and-lighter-builds/)

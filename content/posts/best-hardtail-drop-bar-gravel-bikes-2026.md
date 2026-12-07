@@ -140,3 +140,5 @@ The one thing that's clear: this isn't a niche experiment anymore. Drop bar moun
 Prefer to build one yourself? Here's my [Cannondale Scalpel HT hardtail gravel conversion with Garbaruk's 10-52](/posts/mtb-to-gravel-garbaruk-10-52/), the [drop bar conversion parts list](/hardtail-gravel-bike-dropbar-conversion/), and what happened when I [put 2.35" MTB tires on it](/posts/2-35-mtb-tires-drop-bar-gravel-bike/). If you're thinking even bigger, here's why [32-inch wheels make more sense for gravel than XC](/posts/32-inch-wheels-gravel-not-xc/).
 
 *Mizubikes may earn a commission from links in this post.*
+
+If you only want travel up front, I rounded up [gravel bikes with front suspension and the forks you can add](/posts/gravel-bikes-with-front-suspension-2026/).
