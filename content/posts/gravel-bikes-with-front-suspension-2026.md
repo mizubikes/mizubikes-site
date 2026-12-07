@@ -13,7 +13,7 @@ cover:
 draft: false
 ---
 
-**Quick answer:** If you want a gravel bike with a suspension fork, buy one that was designed around one: the Canyon Grizl CF 8 Rift, Cannondale Topstone Carbon Lefty, Giant Revolt X, Lauf Seigla or, if you want rear travel too, the Trek CheckOUT. Adding a fork to a bike you already own still works on a lot of frames, but on the newest race bikes with hoses routed through the headset, like the Specialized Crux 5, it's no longer a simple swap.
+**Quick answer:** If you want a gravel bike with a suspension fork, buy one that was designed around one: the Canyon Grizl CF 8 Rift, Obed GVR, Cannondale Topstone Carbon Lefty, Giant Revolt X, Lauf Seigla or, if you want rear travel too, the Trek CheckOUT. Adding a fork to a bike you already own still works on a lot of frames, but on the newest race bikes with hoses routed through the headset, like the Specialized Crux 5, it's no longer a simple swap.
 
 *Mizubikes may earn a commission from links in this post.*
 
@@ -28,6 +28,13 @@ These are complete bikes sold with a suspension fork from the factory, which mea
 ### Canyon Grizl CF 8 Rift: the best value
 
 The [Grizl CF 8 w/ Rift](https://www.canyon.com/en-us/gravel-bikes/adventure/grizl/cf/grizl-cf-8-w%2F-rift/4145.html) uses a DT Swiss F 132 ONE fork with 40mm of travel, 32mm stanchions and a bar-mounted remote lockout. It's built around a SRAM Rival XPLR 1x13 drivetrain, clears 54mm tires and weighs a claimed 10.5kg. List price is $3,449, and it was down to $2,959 at the time of writing. Canyon also sells Grail models with the same Rift fork if you want something faster. The Grizl is the one I'd look at first: it's a proven adventure frame, the fork has real damping and a lockout, and the price is fair for carbon with a wireless group.
+
+### Obed GVR: a race bike that was designed for a fork
+
+The [Obed GVR](https://obedbikes.com/collections/gvr/products/gvr) is the bike I'd point to if you want what the Crux 5 is, a light carbon gravel race frame, but with the option of a fork. Obed designed the GVR with suspension-corrected geometry, so in its custom builder you choose either its rigid Race fork or a DT Swiss F 132 ONE with 40mm of travel and a PushControl remote lockout. Obed (along with sister brand Litespeed) was the first to offer the F 132 on complete bikes in North America. Completes start at $3,738 with groupsets from GRX 820 up to SRAM Red XPLR, and the painted frame is a claimed 931g in a medium. Tire clearance is the trade-off: the rigid fork clears 61mm, while the F 132 is rated for 50mm. The fork also adds weight, roughly 1,340g versus 526g for the rigid fork, so you're carrying about 800g more up front.
+
+![Obed GVR gravel bike with DT Swiss F 132 ONE suspension fork](/images/obed-gvr-dt-swiss-f132.webp)
+*Obed GVR with the DT Swiss F 132 ONE fork. Photo: Obed*
 
 ### Cannondale Topstone Carbon Lefty: front and rear travel without a shock
 
@@ -52,6 +59,7 @@ The **Factor Sarana** ultra-distance bike can be ordered with a 30mm fork or a r
 | Bike | Fork | Travel | Max tire | Price (US list) |
 |---|---|---|---|---|
 | Canyon Grizl CF 8 Rift | DT Swiss F 132 ONE | 40mm | 54mm | $3,449 |
+| Obed GVR | DT Swiss F 132 ONE (option) | 40mm | 50mm (61mm rigid) | from $3,738 |
 | Cannondale Topstone Carbon Lefty | Lefty Oliver + KingPin rear | 30mm (+~30mm rear) | — | ~$4,250 |
 | Giant Revolt X Advanced Pro 1 | Fox 32 Float TC | 40mm | 53mm | check current |
 | Lauf Seigla | Lauf Grit (3rd gen) | 30mm | 57mm | $3,540–$6,990 |
@@ -88,7 +96,7 @@ When gravel bikes had round steerers, external hoses and a standard headset, add
 
 **The hoses go through the headset.** This is the big one. On the Crux 5, the GS1 and most new race bikes, the brake hoses and any wires run from the bars, through the stem or a split spacer, past the steerer inside the upper headset, and into the frame. The front brake hose usually runs down inside the fork steerer too. Rigid forks are built for that, often with a D-shaped or extra-large steerer that leaves room for the hoses. A typical suspension fork has a round aluminum steerer and an aluminum crown, and the front hose has to come out of the fork and move with the travel, which means routing it outside. So you're often looking at a different top cover, a different headset, sometimes a different stem or cockpit, a re-bleed, and in some cases a frame that doesn't have a clean place for the hose to go at all.
 
-The **DT Swiss F 132** is the notable exception: it can route the front hose through the crown and into the steerer, which is why it works with internally routed cockpits. If you're set on adding a fork to a headset-routed frame, that's the first one I'd check.
+The **DT Swiss F 132** is the notable exception: it can route the front hose through the crown and into the steerer, which is why it works with internally routed cockpits, and why Canyon and Obed both picked it. If you're set on adding a fork to a headset-routed frame, that's the first one I'd check.
 
 **Proprietary steerers and cockpits.** Some brands use their own steerer sizes or bearing dimensions. Canyon had to get RockShox to make a custom Rudy with a 1¼-inch steerer just to fit the Grizl. Integrated one-piece cockpits like the Roval Terra bar on the Crux 5 make it worse, because the cockpit itself is designed around the stock fork and routing.
 
@@ -111,6 +119,9 @@ If you want to go further than a fork, I put together a list of [drop-bar mounta
 - [Cyclist: Best gravel bikes with suspension 2026](https://www.cyclist.co.uk/buying-guides/best-gravel-bikes-with-suspension-reviewed)
 - [Canyon: Grizl CF 8 w/ Rift](https://www.canyon.com/en-us/gravel-bikes/adventure/grizl/cf/grizl-cf-8-w%2F-rift/4145.html)
 - [Canyon: Canyon x RockShox Rudy with 1¼-inch steerer](https://canyon.com/en-us/gravel-bikes/rockshox-rudy-fork)
+- [Obed: GVR](https://obedbikes.com/collections/gvr/products/gvr)
+- [Escape Collective: DT Swiss F 132 ONE comes to North America with Obed and Litespeed](https://escapecollective.com/dt-swiss-gravel-suspension-fork-lands-in-north-america-with-obed-and-litespeed-builds/)
+- [Slowtwitch: The new Obed GVR](https://slowtwitch.com/gravel/the-new-obed-gvr-huge-tire-clearance-and-suspension-ready-geometry/)
 - [Cannondale: Gravel bikes](https://www.cannondale.com/en-us/bikes/road/gravel)
 - [Giant: Revolt X (Bike of the Week, BikeRadar)](https://www.bikeradar.com/features/bike-of-the-week/giant-revolt-x/)
 - [BikeRadar: Trek CheckOUT full-suspension gravel bike](https://www.bikeradar.com/news/trek-checkout-full-suspension-gravel-bike)
