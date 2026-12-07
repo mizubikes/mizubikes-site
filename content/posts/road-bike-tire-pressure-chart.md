@@ -75,6 +75,9 @@ Start from the chart, ride a loop you know, and change 2–3 psi at a time. Too 
 
 A pump gauge can easily be off by several psi, so a [digital pressure gauge](https://www.amazon.com/s?k=digital+bike+tire+pressure+gauge&tag=mizubikes-web-20) is worth it if you want repeatable numbers. If you're on a [Continental GP5000 S TR](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcontinental-grand-prix-5000-s-tr-road-tire) in 28 or 30mm, these numbers are a good place to start.
 
+![Continental Grand Prix 5000 S TR tubeless road tire](/images/continental-gp5000-s-tr.webp)
+*Continental Grand Prix 5000 S TR. Photo: Continental*
+
 Riding gravel too? My [gravel tire pressure chart](/posts/gravel-tubeless-tire-pressure-rider-weight-tire-width/) covers 35 to 50mm tires.
 
 ## Sources

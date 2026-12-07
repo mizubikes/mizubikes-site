@@ -39,6 +39,10 @@ That's why TPU tubes have gotten so popular on road bikes. They're light, they r
 
 The best data I know of comes from Bicycle Rolling Resistance, which tested the same Continental Grand Prix 5000 S TR in 25mm as tubeless and with a range of tubes. These are watts per tire at 28.8 km/h:
 
+![Continental Grand Prix 5000 S TR tubeless road tire](/images/continental-gp5000-s-tr.webp)
+*Continental Grand Prix 5000 S TR. Photo: Continental*
+
+
 | Setup | Weight (g) | 100 psi | 80 psi | 60 psi |
 |---|---|---|---|---|
 | Tubeless (20ml sealant) | ~20 | 9.2 W | 10.3 W | 12.1 W |
