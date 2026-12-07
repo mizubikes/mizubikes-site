@@ -59,9 +59,6 @@ Different sources land in different places. Competitive Cyclist's rule of thumb 
 
 So treat any chart as a starting point. If you want a second opinion for your exact rim width and system weight, run the [Zipp/SRAM tire pressure guide](https://axs.sram.com/guides/tire/pressure) and the [Silca calculator](https://silca.cc/pages/sppc-form), then start in the overlap.
 
-![Specialized road tire with tan sidewalls](/images/specialized-tanwall-road-tire.webp)
-*Photo: Specialized*
-
 ## Front vs rear
 
 Your weight sits more on the rear wheel, so the rear wants a little more air. Litespeed suggests 1–2 psi less in the front; most calculators split it a bit more, around 3–5 psi. Wet roads are worth another few psi lower for grip.
@@ -69,6 +66,11 @@ Your weight sits more on the rear wheel, so the rear wants a little more air. Li
 ## Tubeless vs tubes
 
 With tubeless you can run a bit lower without worrying about pinch flats, but don't go crazy on a road bike: the numbers above already assume a modern setup. With a butyl tube, stay toward the upper end of the range to avoid pinch flats. TPU tubes behave closer to tubeless. I went through the rolling resistance numbers in [is tubeless worth it](/posts/is-tubeless-worth-it-road-gravel-mtb-vs-tpu/).
+
+Cotton-casing tires like the Specialized Cotton are a good example of why the chart is only a start. The supple casing rolls fast and feels smooth at lower pressures, and it comes as a [tubeless Cotton TLR](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-cotton-tlr-racing-tire) or a [clincher Cotton](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-cotton-folding-tire) for latex or TPU tubes. Expect to land a few psi under the chart with either.
+
+![Specialized Cotton road tire with tan sidewalls](/images/specialized-cotton-road-tire.webp)
+*Specialized Cotton road tire. Photo: Specialized*
 
 One habit that matters more than the chart: tubeless and TPU both lose air faster than butyl, so check pressure before every ride.
 
