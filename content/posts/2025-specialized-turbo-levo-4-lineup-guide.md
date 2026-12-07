@@ -111,3 +111,5 @@ With limited ride windows, having an e-MTB like the Levo 4 means I could **cover
 A year on, the biggest change in this category isn't a new Levo. It's DJI's Avinox motor. The Avinox M2S puts out up to 150Nm and 1,500W, compared to the S-Works Levo 4's 111Nm and 720W, and it's now in bikes from Amflow, Forbidden, Pivot, YT, Commencal and dozens of others. Specialized hasn't adopted it, and the Levo's strengths are still the chassis, the dealer network, and a motor tune built around natural-feeling assist rather than peak numbers.
 
 If raw power is on your list, read [Best Avinox eMTBs in 2026](/posts/best-avinox-emtb-2026/) and [Avinox M2S vs M1](/posts/avinox-m2s-vs-m1/) before you buy. If you care more about support and ride feel, the Levo is still easy to recommend, and 2025 models are often discounted now. I ended up thinking through the family side of e-bikes in [Finding an E-Bike for My Wife](/posts/finding-an-ebike-for-my-wife/).
+
+For a direct comparison with the most popular Avinox bike, see [Turbo Levo 4 vs Amflow PX Carbon](/posts/specialized-turbo-levo-4-vs-amflow-px-carbon/).

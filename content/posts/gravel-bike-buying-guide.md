@@ -73,3 +73,5 @@ Tires change how a gravel bike rides more than any other upgrade, and pressure m
 New gravel race bikes keep getting more aero and more road-like, and I'm not sure that's what most riders need. I wrote about that in [Gravel Bikes Keep Getting Faster. Did Anyone Ask?](/posts/gravel-bikes-do-we-need-more-speed/), and about why [32-inch wheels may make more sense for gravel than XC](/posts/32-inch-wheels-gravel-not-xc/).
 
 I update this page whenever I publish something new on gravel, so it's a good one to bookmark.
+
+Upgrading the bike you already have? Start with [the best gravel wheels at every price](/posts/best-gravel-wheels-every-budget-2026/). For navigation, I compared the [Garmin Edge 1050 vs Wahoo Elemnt Roam for gravel](/posts/garmin-edge-1050-vs-wahoo-elemnt-roam-gravel/).

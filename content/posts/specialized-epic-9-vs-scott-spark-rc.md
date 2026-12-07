@@ -82,6 +82,9 @@ Yes. 99spokes lists clearance for 2.6-inch tires, up from 2.4 inches on the prev
 **What's the cheapest Epic 9 or Spark RC?**
 The cheapest Spark RC I found is the Comp at $3,999. The Epic 9 Comp at $5,699.99 is the cheapest Epic 9 I found listed at US retailers.
 
+
+The other bike most people cross-shop: [Specialized Epic 9 vs Cannondale Scalpel](/posts/specialized-epic-9-vs-cannondale-scalpel/).
+
 ## Sources
 
 - [Pinkbike: Review: Specialized Epic 9 - 2026 XC Group Test](https://www.pinkbike.com/news/review-specialized-epic-9-2026-xc-group-test.html)

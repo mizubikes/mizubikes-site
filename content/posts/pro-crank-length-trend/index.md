@@ -1,8 +1,8 @@
 ---
-title: 'Pro Peloton Crank Lengths: Who’s Really Going Shorter'
+title: 'Pro Peloton Crank Lengths: Van der Poel, Pogačar, Ganna and 32 More'
 date: 2026-04-19
 lastmod: 2026-11-06
-description: 'What crank length do pros run? Pogačar is on 165mm and Vingegaard has tried 150mm, but Van der Poel and most sprinters still run 172.5mm. Here’s why.'
+description: 'Crank lengths for 35 pros: Van der Poel runs 172.5mm, Pogačar 165mm, Ganna 167.5mm and Vingegaard 160mm. Who is really going shorter, and why sprinters aren’t.'
 slug: pro-crank-length-trend
 categories:
 - Road

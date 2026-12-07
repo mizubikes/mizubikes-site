@@ -105,6 +105,9 @@ If you're going with SRAM 1x13, the [Force XPLR 10-46 cassette](https://amzn.to/
 
 **Can I use a second wheelset with a road cassette on a 1x gravel bike?** On SRAM 1x13, no, because the only cassette is the 10-46. On 12-speed, yes, but a different cassette can need a different chain length and B-tension, and it won't change your top gear.
 
+
+If you're hoping Shimano fixes this with more cogs, I covered the leaks and what's confirmed in [Shimano GRX 13-Speed: Is It Out Yet?](/posts/shimano-grx-13-speed/) And for the road-bike side of the 1x question, see [SRAM 1x on a Road Bike: Is It Finally Worth It?](/posts/sram-1x-road-bike-vs-2x/)
+
 ## Sources
 
 - [SRAM: Red XPLR AXS gearing options](https://support.sram.com/hc/en-us/articles/27120246587931-What-gearing-options-are-available-with-the-SRAM-RED-XPLR-AXS-groupset)

@@ -94,6 +94,9 @@ My Epic 8 Evo runs Fox suspension and a Shimano wireless drivetrain, so going to
 
 **Is Flight Attendant worth it for trail riding?** For most trail riders it's a convenience upgrade, not a speed upgrade. It's worth it if you ride rolling, technical terrain, hate managing a lockout, and the extra cost doesn't matter to you.
 
+
+If you're shopping for a bike that already has it, here's [every bike with RockShox Flight Attendant](/posts/bikes-with-rockshox-flight-attendant/), with prices.
+
 ## Sources
 
 - [RockShox: Flight Attendant Cross Country](https://www.sram.com/en/rockshox/collections/flight-attendant/flight-attendant-cross-country)

@@ -72,6 +72,9 @@ At 17 lbs 13 oz with a mountain bike cassette, 45c tires and an alloy bar, this 
 
 If you want to run something like this, check two things first. Your frame needs to fit the tires you want. This Crux is the generation I tested for [real-world tire clearance](/posts/gravel-bike-tire-clearance/). And if you'd rather go SRAM, your frame needs a UDH dropout for 13-speed XPLR, which I explain in [Will SRAM 1x13 XPLR Fit Your Gravel Bike?](/posts/udh-sram-1x13-gravel-frame-compatibility/). For a different take on mountain bike gearing on drop bars, here's my [Scalpel HT gravel conversion with Garbaruk's 10-52](/posts/mtb-to-gravel-garbaruk-10-52/).
 
+
+Shimano's 13-speed gravel group is the obvious next step for a build like this. Here's [what's known about GRX 13-speed](/posts/shimano-grx-13-speed/).
+
 ## Sources
 
 - [Gravel Cyclist: Shimano XTR M9200 Di2 wireless components](https://www.gravelcyclist.com/bicycle-tech/shimano-unveils-new-xtr-m9200-di2-wireless-components-with-fast-precise-shifting-grx-wireless-coming-later/)

@@ -122,6 +122,9 @@ If you're still deciding between groups, I went through [why I finally switched 
 
 **Are SRAM Red and Force E1 parts compatible?** Yes. They're the same 12-speed AXS system, so you can mix Red and Force parts freely.
 
+
+Most of Red's savings are in the crank arms. If you're rethinking crank length while you're at it, see [what crank lengths the pros actually run](/posts/pro-crank-length-trend/). On Shimano? Here's [105 Di2 vs Ultegra Di2 by weight and price](/posts/shimano-105-di2-vs-ultegra-di2-weight-price-part-by-part/).
+
 ## Sources
 
 - [BikeRadar: SRAM Red AXS (2024) claimed vs actual weights](https://www.bikeradar.com/features/tech/2024-sram-red-axs-weights)

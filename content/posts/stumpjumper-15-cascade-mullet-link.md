@@ -56,3 +56,5 @@ I'm writing this section before I've had real trail time on the finished setup, 
 With the link sorted, the next job was routing the rear brake hose through the frame before the fork went in — internal routing on this frame is not a five-minute job, and it's worth its own post. That's part three, coming next in the series.
 
 The bike this went on: [Why I Chose the Stumpjumper 15 Alloy for My Trail Build](/posts/stumpjumper-15-alloy-build/). If you're coming from an older Stumpjumper, here's [how to plan the frame swap](/how-to-plan-a-mountain-bike-frame-swap/).
+
+And the Stumpjumper I miss most: [the 2021 non-EVO](/posts/specialized-stumpjumper-2021-lightweight-non-evo/).

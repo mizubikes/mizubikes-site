@@ -89,6 +89,9 @@ If you're still weighing single versus double chainrings, [1x vs 2x Road Gearing
 
 *Shopping for a gravel bike? Start with the [Gravel Bike Buying Guide](/posts/gravel-bike-buying-guide/), which links everything on frames, drivetrains, wheels and tires in one place.*
 
+
+Waiting on Shimano to go 13-speed? Here's what's actually known about [Shimano GRX 13-speed](/posts/shimano-grx-13-speed/), and whether it's worth holding off.
+
 ## Sources
 
 - [BikeRadar: Gravel bike groupsets explained](https://www.bikeradar.com/advice/buyers-guides/gravel-bike-groupsets)

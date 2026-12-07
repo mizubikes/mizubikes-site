@@ -115,6 +115,9 @@ And if Flight Attendant isn't a must, every bike here also comes in a cheaper no
 
 **How much weight does Flight Attendant add?** About 166g over a cable-operated setup, or about 81g if you count the power meter most riders would add anyway.
 
+
+Want every bike that comes with it, not just XC race bikes? Here's the full [list of bikes with RockShox Flight Attendant](/posts/bikes-with-rockshox-flight-attendant/).
+
 ## Sources
 
 - [Bikerumor: 2027 Scott Spark RC](https://bikerumor.com/2027-scott-spark-xc-lightweight-carbon-120mm-xc-race-bike/)

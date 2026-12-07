@@ -64,3 +64,5 @@ If you want to run the setup yourself, the two parts that make the gearing work 
 **1x13 vs 2x12: which has more range?** A 46T ring with the 10-46 cassette gives 460%. A 48/35 crank with a 10-33 gives 452%, and the widest common 2x, 48/35 with a 10-36, gives 494%.
 
 **Can you run XPLR on a road bike?** Yes, if the frame has UDH, because the XPLR derailleur bolts straight to the frame. That's what I did on my [SuperSix Evo](/posts/cannondale-supersix-evo-2026-xplr-1x-build/). Short road chainstays make the chain angle sharper in the extreme gears, which costs a little shift crispness.
+
+For the bigger picture on whether 1x belongs on a road bike at all, read [SRAM 1x on a Road Bike: Is It Finally Worth It?](/posts/sram-1x-road-bike-vs-2x/)

@@ -103,3 +103,5 @@ I've already tipped my hand on which direction I'm leaning in the [previous post
 I ended up going 1x. The SuperSix Evo build runs a 46-tooth chainring with the 13-speed Force XPLR 10-46 cassette. That's about 460% total range, slightly more than the common 48/35 with 10-33 2x setup, and the finished bike came in at 15 lb 15 oz with pedals. The build, the gearing surprise and how it rides are in [Cannondale SuperSix Evo 2026 Build: 13-Speed SRAM Force XPLR 1x](/posts/cannondale-supersix-evo-2026-xplr-1x-build/). The cog-by-cog comparison against a 2x road cassette is in [1x vs 2x Road Gearing: What You Actually Give Up with 13-Speed SRAM XPLR](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/).
 
 Before you order a Full Mount XPLR derailleur, make sure your frame is UDH. Here's [how to check the dropout](/posts/udh-sram-1x13-gravel-frame-compatibility/), and here's [SRAM's list of UDH gravel frames](/posts/udh-compatible-gravel-bikes-2026/).
+
+Still on the fence about 1x for the road? I laid out who it suits in [SRAM 1x on a Road Bike: Is It Finally Worth It?](/posts/sram-1x-road-bike-vs-2x/)

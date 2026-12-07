@@ -132,3 +132,5 @@ I'm on an Epic 8 Evo myself, and I wrote up why I'm keeping it in [Is There an E
 **How much does a complete Epic 9 weigh?** The Epic 9 Expert is 22 lb 14.5 oz in medium. The S-Works is 21 lb 4.7 oz, and the S-Works Ultralight LTD is 19 lb 1.5 oz.
 
 **Is there an Epic 9 Evo?** Not as of November 2026. You can fit a 130 mm fork to the Epic 9, but it's still built around racing.
+
+Cross-shopping brands? I compared the [Specialized Epic 9 vs Cannondale Scalpel](/posts/specialized-epic-9-vs-cannondale-scalpel/) too.

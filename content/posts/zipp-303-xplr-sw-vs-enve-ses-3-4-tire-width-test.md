@@ -57,3 +57,5 @@ Tire clearance specs are written around a tire's labeled size on a "normal" rim,
 So when you're shopping for wide rims, size your tires to the measured width, not the label. If you're near the limit, go down one tire size when you move to a wider rim. Check the rear triangle and the chainstay yoke first, because that's where frames run out of room. The [2026 gravel bike tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/) lists the official numbers for current frames, and [Gravel Bike Tire Clearance: Real-World vs Spec](/posts/gravel-bike-tire-clearance/) shows how far past spec this Crux actually goes.
 
 For the wheels themselves, I compared them on aero, weight and price in [ENVE G SES vs Zipp 303 XPLR](/posts/enve-g-ses-vs-zipp-303-xplr-gravel-wheels/). And since wider rims change how a tire supports you, it's worth re-checking your pressures with the [gravel tire pressure chart](/posts/gravel-tubeless-tire-pressure-rider-weight-tire-width/) after you switch.
+
+Shopping for wide rims on a tighter budget? See [Best Gravel Wheels at Every Price in 2026](/posts/best-gravel-wheels-every-budget-2026/).

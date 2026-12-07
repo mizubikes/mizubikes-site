@@ -97,3 +97,5 @@ The ENVE 4.5 Pro at $3,100 asks you to pay a premium for ceramic hubs, asymmetri
 Wider rims make every tire measure wider, so check your frame first. The [2026 gravel bike tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/) lists the max tire size for the current frames, and [Gravel Bike Tire Clearance: What the Specs Don't Tell You](/posts/gravel-bike-tire-clearance/) explains why the number on the sidewall isn't the number you'll measure. For the full ENVE lineup on its own, see [ENVE G SES Gravel Wheels: The 4.5 Pro and 6.7 Pro Go Wider Than Ever](/posts/enve-g-ses-gravel-wheels-2026/). If you're not locked into Goodyear, my picks for [gravel tires for mixed pavement and dirt](/posts/best-gravel-tires-mixed-pavement-dirt-2026/) are a good place to start.
 
 *Prices are US launch pricing. Both brands' wheels are often discounted at retailers, so check current prices before you buy.*
+
+Not sure you need wheels at this price? I picked the best gravel wheels at every budget, from $480 alloy to $3,100 carbon, in [Best Gravel Wheels at Every Price](/posts/best-gravel-wheels-every-budget-2026/).

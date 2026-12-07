@@ -156,3 +156,5 @@ Pick the motor based on how you ride. Pick the bike based on everything else.
 Still deciding whether you need the M2S at all? I dug into that in [Avinox M2S vs M1: Is 1,500W Actually Better?](/posts/avinox-m2s-vs-m1/). If you're looking at the mainstream brands instead, here's my [2025 Specialized Turbo Levo 4 lineup guide](/2025-specialized-turbo-levo-4-lineup-guide/). And if you're shopping for someone who doesn't want to think about watts at all, [finding an e-bike for my wife](/posts/finding-an-ebike-for-my-wife/) is the opposite end of the spectrum.
 
 *Prices are US launch pricing where available, and European-brand prices are estimates. Amflow's PR Carbon is listed at $4,999 and the PX Carbon Pro at $10,199. Sources: [BikeRadar's Avinox bike list](https://www.bikeradar.com/advertising-feature/news/bikes-with-avinox-m2-m2s-motors), manufacturer sites.*
+
+Choosing between a Specialized and an Avinox bike? I put them head to head in [Specialized Turbo Levo 4 vs Amflow PX Carbon](/posts/specialized-turbo-levo-4-vs-amflow-px-carbon/).

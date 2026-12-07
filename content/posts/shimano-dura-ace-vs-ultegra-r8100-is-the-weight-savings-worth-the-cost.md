@@ -85,3 +85,5 @@ The same cost-per-gram math applies to frames and complete bikes. See [CAAD13 vs
 *Prices are US MSRP from early 2025. Shimano road groups are often discounted, so check current prices.*
 
 *On SRAM? Here's the same breakdown for [SRAM Red vs Force E1](/posts/sram-red-vs-force-e1-weight/).*
+
+One tier down, the same part-by-part breakdown: [Shimano 105 Di2 vs Ultegra Di2](/posts/shimano-105-di2-vs-ultegra-di2-weight-price-part-by-part/).
