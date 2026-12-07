@@ -85,6 +85,9 @@ Not always. Cyclingnews's later gravel testing, from 38mm to 55mm, found rolling
 
 Only if your riding calls for it. A frame that clears 50mm lets you run a 40-45mm tire with plenty of mud space, so you don't have to fill the gap.
 
+
+Not sure tubeless is worth the hassle? I compared [tubeless vs TPU and butyl tubes](/posts/is-tubeless-worth-it-road-gravel-mtb-vs-tpu/) with rolling resistance numbers.
+
 ## Sources
 
 - [Cyclingnews: We thought wider gravel tyres were always faster, but it's not as simple as that](https://www.cyclingnews.com/cycling-tech-components/wheels-tyres/we-thought-wider-gravel-tyres-were-always-faster-but-its-not-as-simple-as-that-new-aero-and-rolling-resistance-lab-tests-combined/)

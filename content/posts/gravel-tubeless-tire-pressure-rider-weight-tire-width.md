@@ -84,3 +84,4 @@ For a typical 75 kg rider on 40mm tubeless tires, mixed gravel, expect somewhere
 
 Shopping for new tires to go with your new pressures? The [gravel tire price tracker](/gravel-tire-prices/) shows current prices and 90-day lows by size.
 
+Not sure tubeless is worth the hassle? I compared [tubeless vs TPU and butyl tubes](/posts/is-tubeless-worth-it-road-gravel-mtb-vs-tpu/) with rolling resistance numbers.

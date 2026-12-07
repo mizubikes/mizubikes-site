@@ -78,6 +78,9 @@ If my dirt were rougher, I'd move to the Rambler or Overland and accept the extr
 
 *Shopping for a gravel bike? Start with the [Gravel Bike Buying Guide](/posts/gravel-bike-buying-guide/), which links everything on frames, drivetrains, wheels and tires in one place.*
 
+
+Not sure tubeless is worth the hassle? I compared [tubeless vs TPU and butyl tubes](/posts/is-tubeless-worth-it-road-gravel-mtb-vs-tpu/) with rolling resistance numbers.
+
 ## Sources
 
 - [Granfondo: Best gravel tire review](https://granfondo-cycling.com/best-gravel-tire-review/)

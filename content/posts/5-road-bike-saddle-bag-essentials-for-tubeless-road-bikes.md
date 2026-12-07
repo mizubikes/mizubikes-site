@@ -71,3 +71,5 @@ These are the items I keep in my saddle bag on my tubeless road bike. You can sa
 Years later, this is still basically what I carry, and the logic holds even better now that most road and gravel bikes run tubeless and wider tires. The one change I'd suggest: if you ride gravel or wider road tires, carry a second Dynaplug plug or a bacon strip kit. Bigger holes are more common off pavement.
 
 If you're new to tubeless, tire choice matters as much as the kit, and my picks for [gravel tires for mixed pavement and dirt](/posts/best-gravel-tires-mixed-pavement-dirt-2026/) are a good place to start. For the tools to keep at home, see [beginner bike repair tools](/beginner-bike-repair-tools/).
+
+Not sure tubeless is worth the hassle? I compared [tubeless vs TPU and butyl tubes](/posts/is-tubeless-worth-it-road-gravel-mtb-vs-tpu/) with rolling resistance numbers.
