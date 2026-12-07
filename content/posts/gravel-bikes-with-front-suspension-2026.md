@@ -116,23 +116,10 @@ If you want to go further than a fork, I put together a list of [drop-bar mounta
 
 ## Sources
 
-- [Cyclist: Best gravel bikes with suspension 2026](https://www.cyclist.co.uk/buying-guides/best-gravel-bikes-with-suspension-reviewed)
 - [Canyon: Grizl CF 8 w/ Rift](https://www.canyon.com/en-us/gravel-bikes/adventure/grizl/cf/grizl-cf-8-w%2F-rift/4145.html)
-- [Canyon: Canyon x RockShox Rudy with 1¼-inch steerer](https://canyon.com/en-us/gravel-bikes/rockshox-rudy-fork)
 - [Obed: GVR](https://obedbikes.com/collections/gvr/products/gvr)
-- [Escape Collective: DT Swiss F 132 ONE comes to North America with Obed and Litespeed](https://escapecollective.com/dt-swiss-gravel-suspension-fork-lands-in-north-america-with-obed-and-litespeed-builds/)
-- [Slowtwitch: The new Obed GVR](https://slowtwitch.com/gravel/the-new-obed-gvr-huge-tire-clearance-and-suspension-ready-geometry/)
-- [Cannondale: Gravel bikes](https://www.cannondale.com/en-us/bikes/road/gravel)
-- [Giant: Revolt X (Bike of the Week, BikeRadar)](https://www.bikeradar.com/features/bike-of-the-week/giant-revolt-x/)
-- [BikeRadar: Trek CheckOUT full-suspension gravel bike](https://www.bikeradar.com/news/trek-checkout-full-suspension-gravel-bike)
 - [Lauf Cycles: Seigla](https://www.laufcycles.com/product/lauf-seigla)
-- [99 Spokes: Lauf Seigla 2026 builds](https://99spokes.com/bikes/lauf/2026/seigla-core-transmission)
 - [BikeRadar: Lauf Grit (3rd Gen) review](https://www.bikeradar.com/reviews/components/forks/suspension-forks/lauf-grit-3rd-gen-gravel-fork)
-- [road.cc: Lauf Grit 3rd Gen review](https://road.cc/offroad/review_v2/lauf-grit-3rd-gen-suspension-fork-a-thoughtful-and-maintanence-free-suspension-fork-alternative)
 - [BikeRadar: RockShox Rudy XPLR Ultimate review](https://bikeradar.com/reviews/components/forks/suspension-forks/rockshox-rudy-xplr-ultimate-gravel-fork-review)
-- [BikeRadar: RockShox Rudy XL](https://www.bikeradar.com/news/rockshoxs-rudy-xl-gravel-fork)
-- [BikeRadar: DT Swiss F 132 aftermarket forks](https://www.bikeradar.com/news/dt-swiss-f-132-gravel-forks)
-- [Velo: Öhlins GXF30 gravel fork](https://velo.outsideonline.com/gravel/gravel-gear/ohlins-enters-gravel-suspension-gxf-m-1-l-fork/)
 - [Trek: Checkpoint SL Gen 3 FAQ](https://www.trekbikes.com/us/en_US/FAQ/checkpoint-sl-gen3/)
 - [Bike Insights: Crux 5 geometry](https://bikeinsights.com/bike-geometries/6a18977a044400001b907129-2027-specialized-bicycles-crux-5-expert-61)
-- [Bike Insights: Ventum GS1 geometry](https://bikeinsights.com/bike-geometries/69d32ab78061e0001b13d1dd-2025-ventum-racing-gs1-frameset-s)
