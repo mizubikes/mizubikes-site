@@ -116,10 +116,6 @@ If you want to go further than a fork, I put together a list of [drop-bar mounta
 
 ## Sources
 
-- [Canyon: Grizl CF 8 w/ Rift](https://www.canyon.com/en-us/gravel-bikes/adventure/grizl/cf/grizl-cf-8-w%2F-rift/4145.html)
-- [Obed: GVR](https://obedbikes.com/collections/gvr/products/gvr)
-- [Lauf Cycles: Seigla](https://www.laufcycles.com/product/lauf-seigla)
-- [BikeRadar: Lauf Grit (3rd Gen) review](https://www.bikeradar.com/reviews/components/forks/suspension-forks/lauf-grit-3rd-gen-gravel-fork)
 - [BikeRadar: RockShox Rudy XPLR Ultimate review](https://bikeradar.com/reviews/components/forks/suspension-forks/rockshox-rudy-xplr-ultimate-gravel-fork-review)
 - [Trek: Checkpoint SL Gen 3 FAQ](https://www.trekbikes.com/us/en_US/FAQ/checkpoint-sl-gen3/)
 - [Bike Insights: Crux 5 geometry](https://bikeinsights.com/bike-geometries/6a18977a044400001b907129-2027-specialized-bicycles-crux-5-expert-61)
