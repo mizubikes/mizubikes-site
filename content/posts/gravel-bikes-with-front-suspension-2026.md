@@ -6,9 +6,9 @@ slug: gravel-bikes-with-front-suspension-2026
 categories: ["Gravel"]
 tags: ["gravel suspension", "suspension fork", "Lauf", "RockShox Rudy", "buying guide"]
 cover:
-  image: "/images/canyon-grizl-6-al-2026.webp"
-  alt: "Canyon Grizl gravel bike, which Canyon also sells with a DT Swiss suspension fork"
-  caption: "Canyon Grizl. Photo: Canyon"
+  image: "/images/lauf-seigla-grit.webp"
+  alt: "Green Lauf Seigla gravel bike with the Lauf Grit leaf-spring suspension fork"
+  caption: "Lauf Seigla with the Grit suspension fork. Photo: Lauf"
   relative: false
 draft: false
 ---
