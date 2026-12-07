@@ -8,7 +8,7 @@ tags: ["gravel suspension", "suspension fork", "Lauf", "RockShox Rudy", "buying 
 cover:
   image: "/images/lauf-seigla-grit.webp"
   alt: "Red Lauf Seigla gravel bike with the Lauf Grit leaf-spring suspension fork"
-  caption: "Lauf Seigla with the Grit suspension fork. Photo: Lauf"
+  caption: "Lauf Seigla with the Grit suspension fork. Photo: [Lauf Cycles](https://www.laufcycles.com/product/lauf-seigla)"
   relative: false
 draft: false
 ---
@@ -46,7 +46,7 @@ The [Revolt X](https://www.giant-bicycles.com/us) uses a Fox 32 Float TC with 40
 
 ### Lauf Seigla: the lightest way to get travel
 
-The [Lauf Seigla](https://laufcycles.com/) comes with Lauf's 30mm Grit leaf-spring fork (more on that below) and clears 57mm tires. The Core Transmission build with SRAM's T-Type derailleur starts at $3,540, and the Ultimate R with Red XPLR and a power meter is $6,990 at a claimed 8.5kg. Lauf also sells the Seigla with a rigid fork if you decide you don't want the Grit. It's a fast race frame first, so it's the pick if you want suspension without giving up the race-bike feel.
+The [Lauf Seigla](https://www.laufcycles.com/product/lauf-seigla) comes with Lauf's 30mm Grit leaf-spring fork (more on that below) and clears 57mm tires. The Core Transmission build with SRAM's T-Type derailleur starts at $3,540, and the Ultimate R with Red XPLR and a power meter is $6,990 at a claimed 8.5kg. Lauf also sells the Seigla with a rigid fork if you decide you don't want the Grit. It's a fast race frame first, so it's the pick if you want suspension without giving up the race-bike feel.
 
 ### Trek CheckOUT: full suspension
 
@@ -125,6 +125,7 @@ If you want to go further than a fork, I put together a list of [drop-bar mounta
 - [Cannondale: Gravel bikes](https://www.cannondale.com/en-us/bikes/road/gravel)
 - [Giant: Revolt X (Bike of the Week, BikeRadar)](https://www.bikeradar.com/features/bike-of-the-week/giant-revolt-x/)
 - [BikeRadar: Trek CheckOUT full-suspension gravel bike](https://www.bikeradar.com/news/trek-checkout-full-suspension-gravel-bike)
+- [Lauf Cycles: Seigla](https://www.laufcycles.com/product/lauf-seigla)
 - [99 Spokes: Lauf Seigla 2026 builds](https://99spokes.com/bikes/lauf/2026/seigla-core-transmission)
 - [BikeRadar: Lauf Grit (3rd Gen) review](https://www.bikeradar.com/reviews/components/forks/suspension-forks/lauf-grit-3rd-gen-gravel-fork)
 - [road.cc: Lauf Grit 3rd Gen review](https://road.cc/offroad/review_v2/lauf-grit-3rd-gen-suspension-fork-a-thoughtful-and-maintanence-free-suspension-fork-alternative)
