@@ -84,9 +84,9 @@ Gravel is all about tires, and your options really open up when you build on an 
 
 | Tire | Size | Weight | Notes |
 |---|---|---|---|
-| [Continental Race King ProTection](https://www.amazon.com/s?k=Continental+Race+King+ProTection+29x2.2&tag=mizubikes-web-20) | 29x2.2" | ~605g | Dylan Johnson's go-to for gravel racing |
-| [Schwalbe Thunder Burt](https://www.amazon.com/s?k=Schwalbe+Thunder+Burt+29+2.25&tag=mizubikes-web-20) | 29x2.1–2.25" | ~525–600g | Almost slick; insanely fast on dry hardpack. This is what I ended up running |
-| [Maxxis Receptor](https://www.amazon.com/s?k=Maxxis+Receptor+29&tag=mizubikes-web-20) | 29x2.0" | ~625g | Gravel/XC hybrid tire with great rolling speed |
+| [Continental Race King ProTection](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcontinental-race-king-shieldwall-29-inch-mtb-tire) | 29x2.2" | ~605g | Dylan Johnson's go-to for gravel racing |
+| [Schwalbe Thunder Burt](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fschwalbe-thunder-burt-super-race-29-inch-mtb-tire) | 29x2.1–2.25" | ~525–600g | Almost slick; insanely fast on dry hardpack. This is what I ended up running |
+| [Maxxis Receptor](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fmaxxis-receptor-exo-tr-700c-gravel-tire) | 29x2.0" | ~625g | Gravel/XC hybrid tire with great rolling speed |
 
 *Mizubikes may earn a commission from links in this post.*
 

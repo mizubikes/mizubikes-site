@@ -49,7 +49,7 @@ Shimano also fixed two long-standing gaps in April 2026. The RX820-level cranks 
 
 SRAM Rival XPLR is the realistic entry point. [Performance Bicycle lists the Rival XPLR AXS groupset at $1,430](https://www.performancebike.com/sram-rival-axs-xplr-gravel-groupset-black-1-x-13-speed-10-46t-sramrival-e1grp2-bdl/p1644912). That bundle covers shifters with calipers, derailleur, cassette, chain, rotors, battery and charger, but not a crank. Launch pricing with the power meter crank was $1,743 for the complete Rival XPLR AXS groupset. Force XPLR was quoted at $2,358 with a power meter and $2,153 with standard cranks.
 
-Parts prices matter if you're building up or replacing wear items. At US retail the [Force XPLR cassette is $305](https://www.rei.com/product/C04533/sram-force-xplr-xg-1371-cassette-13-speed) and the Rival cassette is $215. The Rival XPLR rear derailleur is $360 and the Force is $475. Those are the numbers to remember, because 13-speed cassettes cost real money. If you wear one out in a season of gritty riding, price a replacement before you commit. You can look up the [Force XPLR cassette](https://www.amazon.com/s?k=SRAM+Force+XPLR+XG-1371+cassette&tag=mizubikes-web-20) or the [Rival XPLR rear derailleur](https://www.amazon.com/s?k=SRAM+Rival+XPLR+AXS+rear+derailleur&tag=mizubikes-web-20) to compare current prices.
+Parts prices matter if you're building up or replacing wear items. At US retail the [Force XPLR cassette is $305](https://www.rei.com/product/C04533/sram-force-xplr-xg-1371-cassette-13-speed) and the Rival cassette is $215. The Rival XPLR rear derailleur is $360 and the Force is $475. Those are the numbers to remember, because 13-speed cassettes cost real money. If you wear one out in a season of gritty riding, price a replacement before you commit. You can look up the [Force XPLR cassette](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsram-force-xplr-xg-1371-e1-13-speed-cassette) or the [Rival XPLR rear derailleur](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-rival-e1-xplr-axs-13-speed-rear-derailleur) to compare current prices.
 
 Shimano covers a much wider spread:
 
@@ -83,7 +83,7 @@ There's chatter about it. One Italian site is speculating about a 13-speed GRX, 
 
 **Pick GRX Di2 2x12** if you ride a lot of pavement or group rides with your gravel bike, want tight steps and a low gear together, and don't mind a front derailleur.
 
-**Pick GRX RX827 or RX717** if you want wireless 1x with a big climbing gear on a non-UDH frame. A [Shimano RX717 rear derailleur](https://www.amazon.com/s?k=Shimano+GRX+RD-RX717+Di2+rear+derailleur&tag=mizubikes-web-20) with a 10-51T cassette is the cheapest way in. Remember that the 1x cassette needs a Micro Spline freehub.
+**Pick GRX RX827 or RX717** if you want wireless 1x with a big climbing gear on a non-UDH frame. A [Shimano RX717 rear derailleur](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fshimano-grx-rd-rx717-di2-wireless-rear-derailleur) with a 10-51T cassette is the cheapest way in. Remember that the 1x cassette needs a Micro Spline freehub.
 
 If you're still weighing single versus double chainrings, [1x vs 2x Road Gearing: What You Actually Give Up with 13-Speed SRAM XPLR](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/) covers that in detail.
 

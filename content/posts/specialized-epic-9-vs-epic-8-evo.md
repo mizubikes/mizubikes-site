@@ -46,7 +46,7 @@ Until then, my Epic 8 Evo is exactly where I want it. And honestly? If you've be
 
 ## Six Months Later (November 2026)
 
-Still no Epic 9 Evo that I can find, and my Epic 8 Evo is still the bike I grab for anything with real descending in it. If you're shopping used, the checklist is short. Check the main pivot and rocker bearings, confirm the SWAT door latches cleanly, and ask whether the shock has been serviced. If you're buying one to set up like mine, the parts that made the biggest difference were a [OneUp V3 dropper](https://www.amazon.com/s?k=OneUp+V3+dropper+post&tag=mizubikes-web-20) and tires with real sidewalls.
+Still no Epic 9 Evo that I can find, and my Epic 8 Evo is still the bike I grab for anything with real descending in it. If you're shopping used, the checklist is short. Check the main pivot and rocker bearings, confirm the SWAT door latches cleanly, and ask whether the shock has been serviced. If you're buying one to set up like mine, the parts that made the biggest difference were a [OneUp V3 dropper](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Foneup-components-v3-dropper-post) and tires with real sidewalls.
 
 For the full spec-by-spec breakdown, see [Epic 8 vs Epic 9: What Actually Changed and Should You Upgrade?](/posts/specialized-epic-8-vs-epic-9-should-you-upgrade/). If buying used makes you nervous, [this guide to transferable warranties](/transferable-warranties/) covers which brands carry coverage over to a second owner.
 

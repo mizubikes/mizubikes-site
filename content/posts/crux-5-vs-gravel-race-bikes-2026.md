@@ -49,7 +49,7 @@ Claimed numbers, not my scale. Frame weights in particular are measured differen
 
 **The lineup.** Seven price points from a $3,999 GRX Sport to the $13,999 S-Works, all on the new frame shape, plus framesets at $3,499 and $5,799. And you can test ride one at a shop this weekend. That counts for something on a bike you'll put real miles on.
 
-**Where it's weak:** reviewers keep saying the front end is firm for a gravel bike, even with the new Terra cockpit, and the stock Tracer tires lose grip on steep, dusty descents. The tires are an easy fix. On my old Crux I ran a 2.1" [Schwalbe Thunder Burt](https://www.amazon.com/s?k=Schwalbe+Thunder+Burt+29&tag=mizubikes-web-20) up front ([clearance test here](/posts/gravel-bike-tire-clearance/)), and with 55mm of room the Crux 5 makes that kind of swap easy. And the S-Works price is hard to defend when you look at what Canyon charges.
+**Where it's weak:** reviewers keep saying the front end is firm for a gravel bike, even with the new Terra cockpit, and the stock Tracer tires lose grip on steep, dusty descents. The tires are an easy fix. On my old Crux I ran a 2.1" [Schwalbe Thunder Burt](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fschwalbe-thunder-burt-super-race-29-inch-mtb-tire) up front ([clearance test here](/posts/gravel-bike-tire-clearance/)), and with 55mm of room the Crux 5 makes that kind of swap easy. And the S-Works price is hard to defend when you look at what Canyon charges.
 
 ## Ridley Kanzo Fast 2.0: The One That Might Actually Be Better
 

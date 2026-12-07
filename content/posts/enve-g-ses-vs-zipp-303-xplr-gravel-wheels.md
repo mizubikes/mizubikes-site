@@ -25,7 +25,7 @@ When Zipp launched the 303 XPLR SW in 2024 with a 32mm internal width, it felt l
 
 This is a straight comparison of where both brands stand right now: specs, pricing, philosophy, and who each wheel is actually for.
 
-**Quick answer:** For the best value, get the [Zipp 303 XPLR S](https://www.amazon.com/s?k=Zipp+303+XPLR+S+wheelset&tag=mizubikes-web-20) at $1,400. It uses the same 32mm-wide rim as the SW. The ENVE G SES 4.5 Pro is the best all-around race wheel if you want freedom in tire choice and can spend $3,100. The 6.7 Pro only makes sense if your frame clears 47mm+ tires and you race fast, open courses.
+**Quick answer:** For the best value, get the [Zipp 303 XPLR S](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fzipp-303-xplr-s-disc-brake-carbon-wheels) at $1,400. It uses the same 32mm-wide rim as the SW. The ENVE G SES 4.5 Pro is the best all-around race wheel if you want freedom in tire choice and can spend $3,100. The 6.7 Pro only makes sense if your frame clears 47mm+ tires and you race fast, open courses.
 
 *Mizubikes may earn a commission from links in this post.*
 
@@ -66,7 +66,7 @@ The 6.7 Pro's 60/67mm depths are also deep enough to be technically illegal for 
 
 ## Tire compatibility
 
-This is where the two brands diverge most sharply. Both Zipp XPLR models require approved tires. The list is built around the [Goodyear XPLR Slick and XPLR Inter](https://www.amazon.com/s?k=Goodyear+XPLR+Inter+gravel+tire&tag=mizubikes-web-20), with a small number of additional approved options. If your preferred tire isn't on the list, you're outside warranty — and outside Zipp's recommendations. The Goodyear XPLR tires are genuinely good, but being locked into a short approved list is a real constraint, especially as more brands release wide gravel tires.
+This is where the two brands diverge most sharply. Both Zipp XPLR models require approved tires. The list is built around the [Goodyear XPLR Slick and XPLR Inter](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fgoodyear-xplr-inter-700c-gravel-tire), with a small number of additional approved options. If your preferred tire isn't on the list, you're outside warranty — and outside Zipp's recommendations. The Goodyear XPLR tires are genuinely good, but being locked into a short approved list is a real constraint, especially as more brands release wide gravel tires.
 
 ENVE publishes recommendations rather than a strict approved list. They've done their own blow-off testing across a range of tires including competitors', and they're transparent about the methodology. More flexibility, more responsibility on the rider to choose sensibly.
 

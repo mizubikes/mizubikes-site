@@ -65,7 +65,7 @@ Buy XT M8200 if you ride aggressively, want the alloy-cage derailleur and mid-ca
 
 Buy Deore M7200 if you want the SLX-style value pick. It has the same Shadow ES derailleur tech and the same Hyperglide+ shifting, at a lower price. BikeRadar's verdict is that most riders don't need to spend more.
 
-Mix and match if you can. The sweet spot on paper is the [XT M8200 cassette](https://www.amazon.com/s?k=Shimano+Deore+XT+M8200+cassette+10-51t&tag=mizubikes-web-20) and shifter with a [Deore M7200 rear derailleur](https://www.amazon.com/s?k=Shimano+Deore+M7200+rear+derailleur&tag=mizubikes-web-20) and M6200 crank. That spends the extra money where you feel it most for the least cost. A [Shimano XT M8200 rear derailleur](https://www.amazon.com/s?k=Shimano+Deore+XT+M8200+rear+derailleur&tag=mizubikes-web-20) is the one to splurge on if your trails chew up derailleurs.
+Mix and match if you can. The sweet spot on paper is the [XT M8200 cassette](https://www.amazon.com/s?k=Shimano+Deore+XT+M8200+cassette+10-51t&tag=mizubikes-web-20) and shifter with a [Deore M7200 rear derailleur](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fshimano-deore-rd-m7200-mechanical-rear-derailler) and M6200 crank. That spends the extra money where you feel it most for the least cost. A [Shimano XT M8200 rear derailleur](https://www.amazon.com/s?k=Shimano+Deore+XT+M8200+rear+derailleur&tag=mizubikes-web-20) is the one to splurge on if your trails chew up derailleurs.
 
 If you're deciding between Shimano and SRAM's newer lineup, our [SRAM Eagle S-Series overview](/posts/sram-s-series-eagle-groupsets/) covers the other side.
 

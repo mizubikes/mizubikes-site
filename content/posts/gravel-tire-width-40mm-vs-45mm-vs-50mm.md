@@ -51,13 +51,13 @@ I'd expect the downside to show up on chunky roads. Narrower tires need more pre
 
 Granfondo-Cycling's 32-tire group test focused on 45mm because it considers that size the new sweet spot between efficiency, grip and comfort, and because it fits almost every modern gravel bike. That lines up with how bikes are built now. Many new frames clear 50mm or more, so a 45mm tire leaves useful space for mud and debris.
 
-A 45mm tire is also the width where tire choice has the most room to shine. In that same test, the Schwalbe G-One RS Pro measured 10.6 W, the lowest in the field. Some other 45mm tires tested well above that. If you're shopping, my roundup of the [best gravel tires for mixed pavement and dirt](/posts/best-gravel-tires-mixed-pavement-dirt-2026/) covers specific models. For a race-oriented pick in this width, look at the [Schwalbe G-One RS Pro 45mm](https://www.amazon.com/s?k=Schwalbe+G-One+RS+Pro+700x45&tag=mizubikes-web-20), which one US retailer lists around $91.
+A 45mm tire is also the width where tire choice has the most room to shine. In that same test, the Schwalbe G-One RS Pro measured 10.6 W, the lowest in the field. Some other 45mm tires tested well above that. If you're shopping, my roundup of the [best gravel tires for mixed pavement and dirt](/posts/best-gravel-tires-mixed-pavement-dirt-2026/) covers specific models. For a race-oriented pick in this width, look at the [Schwalbe G-One RS Pro 45mm](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fschwalbe-g-one-rs-pro-700c-gravel-tire), which one US retailer lists around $91.
 
 ## When 50mm earns its weight
 
 Go to 50mm when the surface decides your day. One writer notes that 45-50mm tires handle roots, rocks and loose dirt more confidently on routes with singletrack, thanks to the extra air volume. Bikepacking loads add another argument, because a heavier bike benefits from more volume at a given pressure.
 
-Be choosy about the tread, though. BicycleRollingResistance.com called the Schwalbe G-One RX Pro 50 a true off-road tire and the least suitable for asphalt among the 50mm tires it has tested. If your route is half pavement, a semi-slick 50mm like the [Schwalbe G-One RS Pro 50mm](https://www.amazon.com/s?k=Schwalbe+G-One+RS+Pro+700x50&tag=mizubikes-web-20) fits better than a knobby one.
+Be choosy about the tread, though. BicycleRollingResistance.com called the Schwalbe G-One RX Pro 50 a true off-road tire and the least suitable for asphalt among the 50mm tires it has tested. If your route is half pavement, a semi-slick 50mm like the [Schwalbe G-One RS Pro 50mm](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fschwalbe-g-one-rs-pro-700c-gravel-tire) fits better than a knobby one.
 
 Don't fill your frame's clearance just because you can. One guide points out that a bike rated for 50mm tires can run 40-45mm with a healthy gap for mud. Check my posts on [real-world vs spec tire clearance](/posts/gravel-bike-tire-clearance/) before buying, since mounted width depends on the rim.
 

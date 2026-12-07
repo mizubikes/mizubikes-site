@@ -74,7 +74,7 @@ If you're not sure what your frame has, check before you shop. SRAM's lineup shu
 
 Buy Shimano XT M8200 if your bike has a standard hanger, you want the lightest option, or you care most about shifter feel. It's also the better value, especially if you already own a compatible cassette, crank and chain. It's the natural upgrade from the SLX path I covered in [Shimano XT vs SLX](/posts/shimano-xt-vs-slx-mountain-bike-groupset/).
 
-Buy SRAM Eagle 90 if your frame is UDH and you ride hard, ride an e-bike, or want a derailleur you can rebuild instead of replace. If that's you, [an Eagle 90 Transmission groupset](https://www.amazon.com/s?k=SRAM+Eagle+90+Transmission+groupset&tag=mizubikes-web-20) is the more durable mechanical option. You pay extra and carry extra grams for that.
+Buy SRAM Eagle 90 if your frame is UDH and you ride hard, ride an e-bike, or want a derailleur you can rebuild instead of replace. If that's you, [an Eagle 90 Transmission groupset](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-eagle-90-t-type-dub-groupset) is the more durable mechanical option. You pay extra and carry extra grams for that.
 
 If you're a weight-focused rider who doesn't beat up derailleurs, XT is the easier call. Eagle 90's strengths show up mainly when the trail is hurting your drivetrain.
 

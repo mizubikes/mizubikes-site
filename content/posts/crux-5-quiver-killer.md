@@ -67,7 +67,7 @@ If you're going to use a Crux 5 as a road bike, the setup is simple, and almost 
 
 **Get a second wheelset.** This is the whole trick. Keep your gravel wheels set up tubeless with gravel tires, and put road tires on a second set so you can switch in a few minutes. Match the rotor sizes and cassette spacing between the two sets so the brakes and shifting don't need adjusting every time you swap.
 
-**Run 28 to 32mm road tires.** The 55mm clearance doesn't force you into big tires. A 28 or 30mm road tire fits like it would on any road frame, and on rough roads a 32mm is faster and more comfortable than it sounds. The [Continental Grand Prix 5000 S TR](https://www.amazon.com/s?k=Continental+Grand+Prix+5000+S+TR+700x30&tag=mizubikes-web-20) is the default pick here: it comes in 28, 30 and 32mm, sets up tubeless, and is one of the fastest-rolling road tires you can buy.
+**Run 28 to 32mm road tires.** The 55mm clearance doesn't force you into big tires. A 28 or 30mm road tire fits like it would on any road frame, and on rough roads a 32mm is faster and more comfortable than it sounds. The [Continental Grand Prix 5000 S TR](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcontinental-grand-prix-5000-s-tr-road-tire) is the default pick here: it comes in 28, 30 and 32mm, sets up tubeless, and is one of the fastest-rolling road tires you can buy.
 
 **Gear it for the road.** The Crux 5 is 1x only, but it takes up to a 52T chainring. A bigger ring for road days gives you a top gear that keeps up in fast group rides, at the cost of a harder bottom gear. If your road rides include long climbs, keep the smaller ring and accept spinning out on descents.
 

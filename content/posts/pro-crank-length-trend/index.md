@@ -154,7 +154,7 @@ Get a bike fit. Try before you commit. And don't let any headline tell you what'
 
 Changing cranks changes your saddle height. Going from 172.5mm to 165mm raises the bottom of your pedal stroke by 7.5mm, so you'll usually raise the saddle about that much and may need to move it forward slightly to keep the same knee position. Make that change before your first ride, not after a sore one.
 
-You don't need a top-tier crankset to test the idea. A [165mm Shimano 105 or Ultegra crankset](https://www.amazon.com/s?k=Shimano+Ultegra+R8100+crankset+165mm&tag=mizubikes-web-20) or a [165mm SRAM Rival/Force crank](https://www.amazon.com/s?k=SRAM+Force+crankset+165mm&tag=mizubikes-web-20) is an affordable way to find out whether the hip angle change helps you before you commit to a power meter crank in that length.
+You don't need a top-tier crankset to test the idea. A [165mm Shimano 105 or Ultegra crankset](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-ultegra-fc-r8100-crankset) or a [165mm SRAM Rival/Force crank](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-force-e1-dub-2x-crankset) is an affordable way to find out whether the hip angle change helps you before you commit to a power meter crank in that length.
 
 Crank length also affects how your gearing feels, since a shorter lever spins faster for the same gear. If you're rethinking gearing at the same time, [1x vs 2x road gearing with 13-speed SRAM XPLR](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/) and [SRAM Force E1 2x vs 1x vs XPLR gear jumps](/posts/sram-force-e1-gearing-gear-jumps/) walk through the ratios.
 

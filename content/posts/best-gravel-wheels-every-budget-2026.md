@@ -39,7 +39,7 @@ The [GRX RX570](https://competitivecyclist.g39l.net/KB79bz) is the budget pick i
 
 ### DT Swiss G 1800 Spline ($609): wide rims on a budget
 
-DT Swiss updated the [G 1800](https://www.amazon.com/s?k=DT+Swiss+G+1800+Spline+gravel+wheelset&tag=mizubikes-web-20) for 2026 with a wider 26mm hooked alloy rim. It now recommends tires from 43 to 60mm, which makes this the cheapest wheelset here that's really designed around big tires. The set weighs 1.6kg on DT's 370 hubs and is rated for a 130kg system weight. For $609 you get DT Swiss build quality and the 370 hub, which is easy to service.
+DT Swiss updated the [G 1800](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fdt-swiss-g-1800-spline-25-alloy-disc-brake-wheelset) for 2026 with a wider 26mm hooked alloy rim. It now recommends tires from 43 to 60mm, which makes this the cheapest wheelset here that's really designed around big tires. The set weighs 1.6kg on DT's 370 hubs and is rated for a 130kg system weight. For $609 you get DT Swiss build quality and the 370 hub, which is easy to service.
 
 ### Hunt 4 Season Gravel X-Wide ($699, often on sale): the all-weather workhorse
 
@@ -59,7 +59,7 @@ Roval refreshed its Terra line for 2026, and the [Terra C III](https://www.speci
 
 ### Zipp 303 XPLR S ($1,500): aero carbon for $1,500
 
-The [Zipp 303 XPLR S](https://www.amazon.com/s?k=Zipp+303+XPLR+S+wheelset&tag=mizubikes-web-20) uses the same 54mm-deep, 32mm-wide rim as the $2,100 SW, so you get Zipp's aero shape for $1,500 ($700 front, $800 rear). The cost savings show up in a plainer carbon layup, cheaper spokes and Zipp's basic 76/176 hubs. The set weighs about 1,650g, roughly 150g more than the SW. The catch is tire choice. The rim is hookless, it's approved only for a short list of tires built around the Goodyear XPLR Slick and Inter, and the maximum pressure is 50 psi. If you're fine running those tires, nothing else at this price is as wide or as aero. My [ENVE vs. Zipp comparison](/posts/enve-g-ses-vs-zipp-303-xplr-gravel-wheels/) goes deeper on this.
+The [Zipp 303 XPLR S](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fzipp-303-xplr-s-disc-brake-carbon-wheels) uses the same 54mm-deep, 32mm-wide rim as the $2,100 SW, so you get Zipp's aero shape for $1,500 ($700 front, $800 rear). The cost savings show up in a plainer carbon layup, cheaper spokes and Zipp's basic 76/176 hubs. The set weighs about 1,650g, roughly 150g more than the SW. The catch is tire choice. The rim is hookless, it's approved only for a short list of tires built around the Goodyear XPLR Slick and Inter, and the maximum pressure is 50 psi. If you're fine running those tires, nothing else at this price is as wide or as aero. My [ENVE vs. Zipp comparison](/posts/enve-g-ses-vs-zipp-303-xplr-gravel-wheels/) goes deeper on this.
 
 ## $1,700–$2,100: where most riders should stop
 
@@ -79,7 +79,7 @@ The [Terra Aero CL](https://www.specialized.com/us/en/search?q=terra%20aero%20cl
 
 ### Zipp 303 XPLR SW ($2,100): the original wide aero gravel wheel
 
-This is the wheel I've actually ridden and measured. The [303 XPLR SW](https://www.amazon.com/s?k=Zipp+303+XPLR+SW+wheelset&tag=mizubikes-web-20) has the same 54mm-deep, 32mm-wide rim as the S. It adds Zipp's dimpled finish, Sapim CX-Ray spokes and the ZR1 hub with 66 points of engagement, and the claimed weight is 1,496g. The restrictions are the same as on the S: hookless, approved tires only, 50 psi maximum. Since the Reserve 48|53 GR came out, the SW is harder to recommend at full price. It's often discounted, though, and at $1,600 or so it's a great wheel.
+This is the wheel I've actually ridden and measured. The [303 XPLR SW](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fzipp-303-xplr-sw-disc-brake-carbon-wheels) has the same 54mm-deep, 32mm-wide rim as the S. It adds Zipp's dimpled finish, Sapim CX-Ray spokes and the ZR1 hub with 66 points of engagement, and the claimed weight is 1,496g. The restrictions are the same as on the S: hookless, approved tires only, 50 psi maximum. Since the Reserve 48|53 GR came out, the SW is harder to recommend at full price. It's often discounted, though, and at $1,600 or so it's a great wheel.
 
 ## $2,400–$3,100: race-day wheels
 

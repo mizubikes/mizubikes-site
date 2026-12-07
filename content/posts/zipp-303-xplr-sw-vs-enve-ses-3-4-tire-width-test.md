@@ -31,10 +31,10 @@ So I measured it. Same tire, same bike, two rims with very different internal wi
 ## The setup
 
 - **Bike:** 2023 Specialized Crux
-- **Tire:** [Specialized Tracer TLR 50c](https://www.amazon.com/s?k=Specialized+Tracer+TLR+700x50&tag=mizubikes-web-20) in the rear on both wheels
+- **Tire:** [Specialized Tracer TLR 50c](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-tracer-tlr-tire) in the rear on both wheels
 - **Front:** 2.1" Schwalbe Thunder Burt
 - **Rim 1:** ENVE SES 3.4, 25mm internal
-- **Rim 2:** [Zipp 303 XPLR SW](https://www.amazon.com/s?k=Zipp+303+XPLR+SW&tag=mizubikes-web-20), listed at 32mm internal. I measured it at **32.5mm**.
+- **Rim 2:** [Zipp 303 XPLR SW](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fzipp-303-xplr-sw-disc-brake-carbon-wheels), listed at 32mm internal. I measured it at **32.5mm**.
 
 Both are hookless rims, so tire choice and pressure limits matter. Check each rim maker's approved tire list before you copy this setup.
 

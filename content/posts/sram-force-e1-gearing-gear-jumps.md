@@ -22,6 +22,8 @@ draft: false
 
 In my [last post about switching to SRAM Force E1](/posts/finally-trying-sram-force-e1/), I compared the setups I'm considering using range percentages — 494% for the 2x, 460% for XPLR, and so on. Range is the number every manufacturer prints on the box, and it's also the least useful number for deciding what to actually ride. Two drivetrains with identical range can feel completely different, because range tells you nothing about where the gears sit between the extremes.
 
+*Mizubikes may earn a commission from links in this post.*
+
 The number that matters day to day is the jump: how much your cadence changes every time you click the shifter. Say you're cruising at 90 rpm and you shift into a harder gear. A 10% jump drops you to about 82 rpm — barely noticeable. A 21% jump drops you to 74 rpm, which is the difference between pedaling and lugging. Every cassette design is a decision about where to hide the big jumps, and once you see where SRAM hid them in the E1 lineup, the whole 2x vs 1x question gets a lot clearer.
 
 ## Three cassettes, one shared spine
@@ -95,7 +97,7 @@ The 46T 1x with the road 10-36 cassette is the setup I have the hardest time rec
 
 If your riding is mostly pavement and rolling terrain, the 10-33 with a 2x crank is the connoisseur's choice — the tightest cruising spacing SRAM makes at this level, with the 2x low end backstopping that abrupt 28→33 shift. If you split time between road and dirt, the 48/35 with the 10-36 is the honest all-rounder, and the front derailleur quietly patches the cassette's one weak spot. And if the bike is a dedicated gravel rig, the XPLR 44T setup gives you essentially the same low gear as the 2x with one less derailleur to think about, as long as you make peace with those two big jumps at the bottom and a 4.4 top gear that spins out in the mid-30s.
 
-I've already tipped my hand on which direction I'm leaning in the [previous post](/posts/finally-trying-sram-force-e1/), and the full build is coming together now. Once it's rideable I'll report back on whether the jump math matches how the drivetrain actually feels on the road — including whether E1 finally fixed the front derailleur. If you're pricing out cassettes in the meantime, the [Force XG-1270 is on Amazon](https://www.amazon.com/s?k=sram+force+xg-1270+e1+cassette&tag=mizubikes-web-20) in all four sizes, and Worldwide Cyclery stocks the [13-speed XPLR 10-46](https://worldwidecyclery.com/) if you're going the gravel route.
+I've already tipped my hand on which direction I'm leaning in the [previous post](/posts/finally-trying-sram-force-e1/), and the full build is coming together now. Once it's rideable I'll report back on whether the jump math matches how the drivetrain actually feels on the road — including whether E1 finally fixed the front derailleur. If you're pricing out cassettes in the meantime, the [Force XG-1270 is on Amazon](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-xg-1270-12-speed-cassette) in all four sizes, and Worldwide Cyclery stocks the [13-speed XPLR 10-46](https://worldwidecyclery.com/) if you're going the gravel route.
 
 
 ## Update: what I actually built (November 2026)

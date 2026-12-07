@@ -41,15 +41,15 @@ The reason the mix works is that Shimano's 12-speed Di2 road shifters are wirele
 |---|---|
 | Frame | Specialized Crux frameset (bought used) |
 | Rear derailleur | [Shimano XTR Di2 wireless, 12-speed, SGS long cage](https://www.amazon.com/s?k=Shimano+XTR+RD-M9250+SGS+Di2&tag=mizubikes-web-20) |
-| Shifters / levers | [Shimano 105 Di2 12-speed, left and right](https://www.amazon.com/s?k=Shimano+105+Di2+R7170+shifter&tag=mizubikes-web-20) |
+| Shifters / levers | [Shimano 105 Di2 12-speed, left and right](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-105-st-r7170-di2-shift-brake-system) |
 | Cassette | [Shimano XT CS-M8200, 12-speed, 10-51T](https://www.amazon.com/s?k=Shimano+XT+CS-M8200+10-51&tag=mizubikes-web-20) |
-| Crankset | [Shimano GRX RX820 1x, 42T](https://www.amazon.com/s?k=Shimano+GRX+FC-RX820-1+42T&tag=mizubikes-web-20) |
-| Chain | [Shimano 12-speed](https://www.amazon.com/s?k=Shimano+12+speed+chain+CN-M8100&tag=mizubikes-web-20) |
-| Rotors | [Shimano CenterLock](https://www.amazon.com/s?k=Shimano+CenterLock+rotor+160mm&tag=mizubikes-web-20) |
+| Crankset | [Shimano GRX RX820 1x, 42T](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-grx-rx820-crankset) |
+| Chain | [Shimano 12-speed](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-xt-cn-m8100-chain) |
+| Rotors | [Shimano CenterLock](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-rt-cl800-rotor-centerlock) |
 | Wheels | ENVE SES 3.4 (hookless), with a Micro Spline freehub body |
-| Tires | [Maxxis Reaver 45c](https://www.amazon.com/s?k=Maxxis+Reaver+700x45&tag=mizubikes-web-20) |
+| Tires | [Maxxis Reaver 45c](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fmaxxis-reaver-700c-gravel-tire) |
 | Stem | ENVE carbon road, 120mm |
-| Handlebar | [Zipp Service Course SL-70 XPLR, 40cm](https://www.amazon.com/s?k=Zipp+SL-70+XPLR+handlebar&tag=mizubikes-web-20) |
+| Handlebar | [Zipp Service Course SL-70 XPLR, 40cm](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-service-course-sl-70-xplr-handlebar) |
 | **Weight** | **17 lbs 13 oz (about 8.1 kg)** |
 
 A few of these choices are forced by the drivetrain. The XT cassette is a Micro Spline cassette, so the rear wheel needs a Micro Spline freehub body rather than the HG road body most gravel wheels ship with. And the 10-51 cassette needs the long-cage (SGS) version of the XTR derailleur. The medium-cage version is for Shimano's 9-45 cassette.
@@ -60,7 +60,7 @@ Most of this build is a normal gravel bike build: tubeless tires, rotors and cas
 
 **Tires and hookless rims.** The ENVE SES 3.4 is a hookless rim, so check that your tire is on the rim maker's approved list and stay under its pressure limit. In the video, the tubeless tires go on first, before the rest of the build.
 
-**Brakes.** The 105 Di2 levers are hydraulic, so you're cutting hoses to length, installing barbs and inserts, and bleeding both brakes. A proper [Shimano bleed kit](https://www.amazon.com/s?k=Shimano+bleed+kit+mineral+oil&tag=mizubikes-web-20) makes this far less messy. The front brake also needed a rotor adapter fix before the caliper lined up correctly, which I show in the video.
+**Brakes.** The 105 Di2 levers are hydraulic, so you're cutting hoses to length, installing barbs and inserts, and bleeding both brakes. A proper [Shimano bleed kit](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-tl-bt03-s-disc-brake-bleed-tool) makes this far less messy. The front brake also needed a rotor adapter fix before the caliper lined up correctly, which I show in the video.
 
 **Pairing the XTR derailleur to the 105 shifters.** This is the step people ask about. Pairing is done through E-Tube, the same as pairing any Shimano wireless component, and once it's done the 105 levers shift the XTR derailleur exactly as they'd shift a road derailleur. The video walks through it at 13:19.
 

@@ -15,6 +15,8 @@ draft: false
 
 There was a short window where Specialized sold two completely different Stumpjumpers, and if you wanted a fast trail bike that didn't feel like hauling a mini-enduro rig up every climb, it was a great time to be shopping. The bike in these photos is a 2021 S-Works Stumpjumper. It's the regular one, not the EVO. And the more I look at where trail bikes have gone since, the more I think this was one of the most underrated bikes Specialized ever made.
 
+*Mizubikes may earn a commission from links in this post.*
+
 ## Two frames, two jobs
 
 In fall 2020, Specialized split the Stumpjumper family into two genuinely different bikes. The Stumpjumper EVO got the long, slack, adjustable treatment with 150mm of rear travel and a 160mm fork. That was the bike for people who wanted to point it down anything.
@@ -46,7 +48,7 @@ Geometry was modern for 2021 and still holds up. In the low flip-chip setting yo
 
 This bike climbs like it has somewhere to be. A light frame helps, but the bigger thing is how quiet the rear end stays under pedaling. You don't feel like you're fighting the suspension to get up a fire road. Then you turn around and it's still a 130/140 bike with a slack enough front end to handle chunky descents without scaring you.
 
-The one in these photos runs Maxxis Minion tires front and rear. That's heavier than a race setup, but it fits how this bike likes to be ridden. Because the frame starts so light, you can run real trail tires and still end up with a bike that weighs about what plenty of XC-plus builds weigh today. If you're looking to beef up a light trail bike the same way, the [Maxxis Minion DHR II 29"](https://www.amazon.com/s?k=Maxxis+Minion+DHR+II+29&tag=mizubikes-web-20) is the obvious place to start. A lighter casing keeps most of the climbing feel.
+The one in these photos runs Maxxis Minion tires front and rear. That's heavier than a race setup, but it fits how this bike likes to be ridden. Because the frame starts so light, you can run real trail tires and still end up with a bike that weighs about what plenty of XC-plus builds weigh today. If you're looking to beef up a light trail bike the same way, the [Maxxis Minion DHR II 29"](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fmaxxis-minion-dhr-ii-wt-exo-tr-29-inch-mtb-tire) is the obvious place to start. A lighter casing keeps most of the climbing feel.
 
 ## Then Specialized merged them
 
