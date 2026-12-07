@@ -87,3 +87,5 @@ Shopping for new tires to go with your new pressures? The [gravel tire price tra
 Not sure tubeless is worth the hassle? I compared [tubeless vs TPU and butyl tubes](/posts/is-tubeless-worth-it-road-gravel-mtb-vs-tpu/) with rolling resistance numbers.
 
 Road bike too? Here's my [road bike tire pressure chart for hooked and hookless rims](/posts/road-bike-tire-pressure-chart/).
+
+How do Silca, Zipp, Rene Herse and Litespeed compare for the same rider? See [tire pressure calculators compared](/posts/tire-pressure-calculators-compared/).

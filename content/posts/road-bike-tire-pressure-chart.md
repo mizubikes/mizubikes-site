@@ -59,9 +59,9 @@ Road surface is the biggest lever after width: smooth new asphalt to chipseal is
 
 Hookless rims are capped at 72.5 psi (5 bar), and that's not a suggestion. Silca shows a hookless warning above 70 psi. Look at the chart: under Silca's model, every rider is over the limit on a 25mm tire and on 28mm tires on average pavement. That's the real reason most hookless road wheels are designed around 30mm tires. If you're on hookless rims with 28s, measure your tire (it may be closer to 30mm), and if it's truly 28mm, go wider rather than running a pressure the rim isn't rated for. Also check your rim maker's approved tire list; some brands only validate certain tires on their hookless rims.
 
-## Other charts run lower
+## Other calculators run lower
 
-Silca's numbers sit on the high side. Litespeed's published chart has a 170 lb rider at 74 psi on 28mm with hooked rims and 64 psi on hookless rims, and Zipp's own testing tends to land in the low to mid 60s for 28mm tires. If you want a second opinion for your exact setup, run the [Zipp/SRAM tire pressure guide](https://axs.sram.com/guides/tire/pressure) too. Starting from Silca and working down a few psi is a reasonable way to find your number.
+Silca's numbers sit on the high side. For the same 170 lb rider on 28mm tires, Zipp's calculator says about 58–62 psi on hookless rims and Litespeed's chart says 74 psi on hooked rims. I ran one rider through eight different calculators and charts in [tire pressure calculators compared](/posts/tire-pressure-calculators-compared/), along with why they disagree.
 
 ## Front vs rear
 
