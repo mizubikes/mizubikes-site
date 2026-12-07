@@ -1,6 +1,6 @@
 ---
 title: "Road Bike Tire Pressure Chart: 25, 28, 30 and 32mm, Hooked vs Hookless"
-date: 2026-12-07T01:10:00-08:00
+date: 2026-12-07T00:10:00-08:00
 description: "Road bike tire pressure by rider weight for 25, 28, 30 and 32mm tires, with separate hooked and hookless charts, the 72.5 psi hookless limit, and how to dial it in."
 slug: road-bike-tire-pressure-chart
 categories: ["Road"]

@@ -1,6 +1,6 @@
 ---
 title: "Is Tubeless Worth It? Road vs Gravel vs MTB, and Tubeless vs TPU Tubes"
-date: 2026-12-07T00:40:00-08:00
+date: 2026-12-07T00:05:00-08:00
 description: "Whether tubeless is worth it on road, gravel and mountain bikes, how it compares with TPU and butyl tubes in rolling resistance tests, how much sealant to use, and how long it lasts."
 slug: is-tubeless-worth-it-road-gravel-mtb-vs-tpu
 categories: ["Bike Repair"]
@@ -61,6 +61,9 @@ General guidance is about 30–60ml per tire for road, 60–90ml for gravel and 
 
 ![Orange Seal Endurance tubeless sealant refill bottle](/images/orange-seal-endurance-sealant.webp)
 *Orange Seal Endurance tubeless sealant. Photo: Orange Seal* An injector that goes through the valve stem makes top-ups a two-minute job.
+
+![Stan's NoTubes Original tubeless sealant, 1000ml bottle](/images/stans-original-tubeless-sealant.webp)
+*Stan's Original tubeless sealant. Photo: Stan's NoTubes*
 
 ## Does sealant expire?
 
