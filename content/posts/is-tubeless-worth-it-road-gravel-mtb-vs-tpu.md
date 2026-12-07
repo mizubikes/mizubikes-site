@@ -57,7 +57,10 @@ So "is tubeless faster than TPU?" Yes, but only slightly. Moving from butyl to a
 
 General guidance is about 30–60ml per tire for road, 60–90ml for gravel and 60–120ml for mountain bike tires, scaled to tire volume. Start at the low end for narrow tires and the high end for wide ones. More isn't automatically better: it adds weight and pools at the bottom of the tire without sealing any better.
 
-[Stan's Original sealant](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fstan-s-notubes-original-tubeless-sealant) is the default for good reason: it's easy to find and works in road, gravel and MTB tires. I used Orange Seal Endurance on my [SuperSix 1x build](/posts/cannondale-supersix-evo-2026-xplr-1x-build/). An injector that goes through the valve stem makes top-ups a two-minute job.
+[Stan's Original sealant](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fstan-s-notubes-original-tubeless-sealant) is the default for good reason: it's easy to find and works in road, gravel and MTB tires. I used [Orange Seal Endurance](https://www.amazon.com/s?k=Orange+Seal+Endurance+tubeless+sealant&tag=mizubikes-web-20) on my [SuperSix 1x build](/posts/cannondale-supersix-evo-2026-xplr-1x-build/). It's designed to last longer in the tire than Orange Seal's regular formula, which makes it a good fit for road bikes you don't want to top up as often.
+
+![Orange Seal Endurance tubeless sealant refill bottle](/images/orange-seal-endurance-sealant.webp)
+*Orange Seal Endurance tubeless sealant. Photo: Orange Seal* An injector that goes through the valve stem makes top-ups a two-minute job.
 
 ## Does sealant expire?
 
@@ -69,7 +72,12 @@ In the bottle, Stan's says it doesn't expire and lasts years if you keep it seal
 
 If you don't want tubeless on your road bike, TPU tubes are the upgrade I'd make. The [Pirelli P Zero SmarTUBE](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fpirelli-p-zero-smartube-700c-road-tube) weighs 35g for 23–32mm tires against roughly 100g for a regular butyl tube, and the [Cinturato SmarTUBE](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fpirelli-cinturato-smartube-700c-gravel-tube) covers 33–45mm gravel tires at under 50g. They also pack tiny, which makes TPU the best spare for a tubeless bike. A Tubolito TPU tube is what lives in my [saddle bag](/posts/5-road-bike-saddle-bag-essentials-for-tubeless-road-bikes/).
 
-Two caveats. Pirelli's SmarTUBEs can't be patched; Schwalbe Aerothan and Tubolito can. And TPU tubes don't like heat, so be careful with them under rim brakes on long descents. With disc brakes it's a non-issue.
+Silca's [Ultimate TPU tube](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-ultimate-tpu-tubes) is another good one. It comes with a threaded valve and its own patch kit, which matters because not every TPU tube can be repaired.
+
+![Silca Ultimate TPU tube with box, alcohol prep pad and patch](/images/silca-ultimate-tpu-tube.webp)
+*Silca Ultimate TPU tube with its patch kit. Photo: Silca*
+
+Two caveats. Pirelli's SmarTUBEs can't be patched; Schwalbe Aerothan, Tubolito and Silca can. And TPU tubes don't like heat, so be careful with them under rim brakes on long descents. With disc brakes it's a non-issue.
 
 If you go with tubes on a road bike, use a regular clincher tire, not a tubeless one. Bicycle Rolling Resistance found the standard GP5000 is cheaper, lighter and rolls faster with a tube than the [GP5000 S TR](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcontinental-grand-prix-5000-s-tr-road-tire) does.
 
@@ -78,6 +86,9 @@ If you go with tubes on a road bike, use a regular clincher tire, not a tubeless
 Mountain bike: tubeless, with a [tire plug kit](https://www.amazon.com/s?k=Dynaplug+Racer+Pro&tag=mizubikes-web-20) in the pack. Gravel: tubeless, plugs and a TPU spare. Road: tubeless if you're on hooked rims, want the last watt and don't mind topping up sealant; TPU tubes in clincher tires if you'd rather pump up and go. Either way, I'd retire butyl tubes everywhere except the spare drawer.
 
 If you're picking tires at the same time, I compared [gravel tires for mixed pavement and dirt](/posts/best-gravel-tires-mixed-pavement-dirt-2026/) and looked at [40 vs 45 vs 50mm gravel tire width](/posts/gravel-tire-width-40mm-vs-45mm-vs-50mm/).
+
+
+For starting pressures, see my [road tire pressure chart](/posts/road-bike-tire-pressure-chart/) and [gravel tire pressure chart](/posts/gravel-tubeless-tire-pressure-rider-weight-tire-width/).
 
 ## Sources
 
