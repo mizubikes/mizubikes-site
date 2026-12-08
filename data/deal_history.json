@@ -25294,7 +25294,7 @@
  "fanatik:7612537798702": {
   "first": "2026-11-16",
   "last": "2026-12-07",
-  "low": 300.0
+  "low": 275.0
  },
  "fanatik:7641261146158": {
   "first": "2026-11-16",
@@ -25362,8 +25362,8 @@
   "info": {
    "brand": "SRAM",
    "category": "drivetrain",
-   "pct": 0.273,
-   "price": 40.0,
+   "pct": 0.364,
+   "price": 35.0,
    "sponsored": false,
    "store": "fanatik",
    "store_name": "Fanatik Bike Co",
@@ -25373,7 +25373,7 @@
    "was": 55.0
   },
   "last": "2026-12-07",
-  "low": 40.0,
+  "low": 35.0,
   "seed": true
  },
  "fanatik:7651754475566": {
@@ -25403,13 +25403,13 @@
    "was": 179.99
   },
   "last": "2026-12-07",
-  "low": 135.0,
+  "low": 95.0,
   "seed": true
  },
  "fanatik:7656578842670": {
   "first": "2026-11-16",
   "last": "2026-12-07",
-  "low": 265.0,
+  "low": 195.0,
   "seed": true
  },
  "fanatik:7658440065070": {
@@ -25455,8 +25455,21 @@
  },
  "fanatik:7685080055854": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "OneUp Components",
+   "category": "cockpit",
+   "pct": 0.406,
+   "price": 95.0,
+   "sponsored": false,
+   "store": "fanatik",
+   "store_name": "Fanatik Bike Co",
+   "title": "V2 Carbon Handlebar - 35mm rise - 800mm wide - Fanatik Outlet",
+   "url": "https://www.fanatikbike.com/products/oneup-v2-carbon-handlebar-35mm-rise-800mm-wide-fanatik-outlet?variant=42894027948078",
+   "variant": "",
+   "was": 159.99
+  },
   "last": "2026-12-07",
-  "low": 125.0,
+  "low": 95.0,
   "seed": true
  },
  "fanatik:7685505351726": {
@@ -25485,7 +25498,7 @@
  "fanatik:7692180946990": {
   "first": "2026-11-19",
   "last": "2026-12-07",
-  "low": 560.0
+  "low": 300.0
  },
  "fanatik:7692184485934": {
   "first": "2026-11-19",
@@ -25510,8 +25523,8 @@
   "info": {
    "brand": "Crank Brothers",
    "category": "wheels",
-   "pct": 0.25,
-   "price": 525.0,
+   "pct": 0.293,
+   "price": 495.0,
    "sponsored": false,
    "store": "fanatik",
    "store_name": "Fanatik Bike Co",
@@ -25521,7 +25534,7 @@
    "was": 700.0
   },
   "last": "2026-12-07",
-  "low": 525.0
+  "low": 495.0
  },
  "fanatik:7701559574574": {
   "first": "2026-12-01",
@@ -27566,6 +27579,24 @@
   "last": "2026-11-16",
   "low": 41.97,
   "seed": true
+ },
+ "incycle:7901722476675": {
+  "first": "2026-12-07",
+  "info": {
+   "brand": "Specialized",
+   "category": "tires",
+   "pct": 0.5,
+   "price": 34.97,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "Butcher Grid Trail 2Bliss Ready",
+   "url": "https://www.incycle.com/products/specialized-butcher-grid-trail-tubeless-ready-tire?variant=43244598493315",
+   "variant": "Black / 29X2.6 T7",
+   "was": 69.99
+  },
+  "last": "2026-12-07",
+  "low": 34.97
  },
  "incycle:7906992488579": {
   "first": "2026-11-16",
@@ -32871,8 +32902,8 @@
    "store": "mikes-bikes",
    "store_name": "Mike's Bikes",
    "title": "34|37 TA Road Wheelset",
-   "url": "https://mikesbikes.com/products/reserve-road-34-37-ta?variant=41747470680133",
-   "variant": "DT 350 SP / HG11 / 700c",
+   "url": "https://mikesbikes.com/products/reserve-road-34-37-ta?variant=41747470811205",
+   "variant": "DT 350 SP / XDR / 700c",
    "was": 1799.99
   },
   "last": "2026-12-07",
