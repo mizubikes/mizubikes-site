@@ -85,7 +85,7 @@ If I find them at similar prices, the SL9. Weight matters on the long climbs aro
 
 But at current prices, the Aeroad CFR frame kit is hard to argue with. You get an independently tested, very fast aero frame plus the cockpit, seatpost and Dura-Ace Di2 levers and brakes for far less than the SL9 frameset on its own. If you mostly ride fast, flat or rolling roads, it's the better value by a wide margin.
 
-I'm watching both through Black Friday. Canyon runs member pricing and outlet deals, and Specialized framesets show up on sale at dealers. I'm tracking those on my [Specialized deals page](/bike-deals/specialized/) and in the [Black Friday bike deals](/posts/black-friday-bike-deals-2026/) post. If you're deciding which SL9 build to get instead of a frameset, see [Tarmac SL9 Comp vs Expert vs S-Level vs S-Works](/posts/tarmac-sl9-which-model-to-buy/), and for what changed from the last generation, [Tarmac SL9 vs SL8](/posts/specialized-tarmac-sl9-launch/).
+I'm watching both for deals. Canyon runs member pricing and outlet deals, and Specialized framesets show up on sale at dealers. I'm tracking those on my [Specialized deals page](/bike-deals/specialized/) and the main [bike deals page](/bike-deals/). If you're deciding which SL9 build to get instead of a frameset, see [Tarmac SL9 Comp vs Expert vs S-Level vs S-Works](/posts/tarmac-sl9-which-model-to-buy/), and for what changed from the last generation, [Tarmac SL9 vs SL8](/posts/specialized-tarmac-sl9-launch/).
 
 ## FAQ
 

@@ -23,7 +23,7 @@ This Garmin Edge 1050 vs Wahoo Elemnt Roam for gravel question has a wrinkle. "R
 
 The [Garmin Edge 1050](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fgarmin-edge-1050-gps-computer) lists at $699.99. Amazon has it at $599.98 right now, and DC Rainmaker's deal roundup shows the same $100 discount, with the 1050 still getting most of the new software features from the 1060. That last point matters. Buying the outgoing model isn't buying a dead end.
 
-The [Wahoo Elemnt Roam 3](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fwahoo-fitness-elemnt-roam-3-gps-cycling-computer) lists at $464.99 on Wahoo's US store. One recent roundup found it on Amazon for $309.31. Sale prices move daily, so check before you buy. If you're shopping this weekend, our [Black Friday bike deals post](/posts/black-friday-bike-deals-2026/) tracks what's live.
+The [Wahoo Elemnt Roam 3](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fwahoo-fitness-elemnt-roam-3-gps-cycling-computer) lists at $464.99 on Wahoo's US store. One recent roundup found it on Amazon for $309.31. Sale prices move daily, so check before you buy. If you're shopping now, my [bike deals page](/bike-deals/) tracks what's on sale, updated every morning.
 
 ## Head-to-head specs
 

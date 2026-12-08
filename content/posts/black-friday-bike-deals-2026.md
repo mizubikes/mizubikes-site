@@ -16,7 +16,7 @@ cover:
   alt: Black Friday bike deals 2026, Black Friday November 27 and Cyber Monday November 30
   caption: 'Graphic: Mizubikes'
   relative: false
-draft: false
+draft: true
 saleEnds: 2026-12-01T23:59:00-08:00
 saleEndedText: 'Black Friday and Cyber Monday 2026 are over, so most prices and codes below have expired.'
 saleEndedLink: /bike-deals/
