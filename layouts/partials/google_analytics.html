@@ -1,0 +1,39 @@
+{{- /*
+  Bot-filtered Google Analytics loader (overrides Hugo's embedded google_analytics.html).
+  gtag() is defined right away so event calls queue up, but gtag.js only loads once the
+  visit looks human: a scroll, click, key press or touch, or 3 seconds with the tab visible.
+  Headless browsers (navigator.webdriver, HeadlessChrome) never load it. This keeps the
+  2-second datacenter bot hits (mostly Singapore/China) out of GA4.
+*/ -}}
+{{- with site.Config.Services.GoogleAnalytics.ID }}
+<script>
+(function () {
+  var id = {{ . }};
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', id);
+  var ua = navigator.userAgent || '';
+  if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|bot|crawl|spider|slurp/i.test(ua)) return;
+  var loaded = false, timer = null;
+  var evts = ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'];
+  function load() {
+    if (loaded) return; loaded = true;
+    evts.forEach(function (e) { window.removeEventListener(e, load, true); });
+    document.removeEventListener('visibilitychange', arm);
+    clearTimeout(timer);
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(s);
+  }
+  function arm() {
+    clearTimeout(timer);
+    if (document.visibilityState === 'visible') timer = setTimeout(load, 3000);
+  }
+  evts.forEach(function (e) { window.addEventListener(e, load, { capture: true, passive: true, once: true }); });
+  document.addEventListener('visibilitychange', arm);
+  arm();
+})();
+</script>
+{{- end }}
