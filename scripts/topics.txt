@@ -4,7 +4,6 @@
 # Avoid broad "best X 2026" roundups (handlebars, saddles, shoes, bags): big sites own those searches.
 # When this list is empty, Claude picks a topic from recent launches the same way.
 # Search Console, Dec 2026: "eagle 70/90 vs xt" is the top query (750+ impressions in 90 days); "1x road bike" and "enve melee frameset" rank 12-20 with no dedicated post.
-SRAM Eagle 70 vs Eagle 90 Transmission: is the upgrade worth it
 1x road bike: pros, cons and which groupsets to use
 ENVE Melee frameset: weight, geometry and price
 SRAM Rival XPLR vs Force XPLR 13-speed: weight and price
