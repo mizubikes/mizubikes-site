@@ -48,6 +48,20 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python scripts/auto_post.py
 
+      # A draft that turns out to duplicate an existing post opens no PR, so its topic
+      # would never leave topics.txt and every later run would hit the same wall.
+      # Drop it from the list on main so the next run moves on.
+      - name: Drop a duplicate topic from the list
+        if: steps.gen.outputs.skip == 'true'
+        run: |
+          if ! git diff --quiet -- scripts/topics.txt; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+            git add scripts/topics.txt
+            git commit -m "Drafter: drop topic already covered"
+            git push
+          fi
+
       - name: Open pull request for review
         if: (steps.wait.outputs.open == '0' || github.event_name == 'workflow_dispatch') && steps.gen.outputs.skip != 'true'
         uses: peter-evans/create-pull-request@v7
