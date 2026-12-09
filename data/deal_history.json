@@ -53,22 +53,93 @@
   "last": "2026-12-08",
   "low": 72.99
  },
+ "bikes-online:10028660785444": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 279.99
+ },
+ "bikes-online:10035489177892": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Fizik",
+   "category": "cockpit",
+   "pct": 0.4,
+   "price": 23.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "Vento Solocush 2.7mm Tacky Bar Tape",
+   "url": "https://www.bikesonline.com/products/fizik-vento-solocush-2-7mm-tacky-bar-tape?variant=50497067909412",
+   "variant": "Red",
+   "was": 39.99
+  },
+  "last": "2026-12-08",
+  "low": 23.99
+ },
+ "bikes-online:10042423476516": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 22.99
+ },
  "bikes-online:10042423509284": {
   "first": "2026-11-16",
   "last": "2026-11-21",
   "low": 89.99,
   "seed": true
  },
+ "bikes-online:10045489185060": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 112.49
+ },
+ "bikes-online:10045489348900": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 99.99
+ },
  "bikes-online:10045489578276": {
   "first": "2026-11-25",
   "last": "2026-12-06",
   "low": 99.99
+ },
+ "bikes-online:10046319788324": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 2999.99
  },
  "bikes-online:10057378922788": {
   "first": "2026-11-16",
   "last": "2026-11-16",
   "low": 129.99,
   "seed": true
+ },
+ "bikes-online:10059768267044": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 99.99
+ },
+ "bikes-online:10059768561956": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Fox",
+   "category": "accessories",
+   "pct": 0.258,
+   "price": 229.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "Transfer Performance Series Elite",
+   "url": "https://www.bikesonline.com/products/fox-transfer-performance-series-elite?variant=50584894505252",
+   "variant": "120mm / 34.9mm",
+   "was": 309.99
+  },
+  "last": "2026-12-08",
+  "low": 229.99
+ },
+ "bikes-online:10059768594724": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 299.99
  },
  "bikes-online:10062560100644": {
   "first": "2026-11-16",
@@ -101,6 +172,16 @@
   "low": 79.99,
   "seed": true
  },
+ "bikes-online:10068887666980": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 59.99
+ },
+ "bikes-online:10068887765284": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 199.99
+ },
  "bikes-online:10069741273380": {
   "first": "2026-11-16",
   "last": "2026-11-16",
@@ -113,11 +194,132 @@
   "low": 799.99,
   "seed": true
  },
+ "bikes-online:10072549097764": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Shimano",
+   "category": "wheels",
+   "pct": 0.238,
+   "price": 1599.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "Dura-Ace WH-R9270 C50 Carbon Road Wheelset - Tubeless",
+   "url": "https://www.bikesonline.com/products/shimano-dura-ace-wh-r9270-c50-carbon-road-wheelset-tubeless?variant=50635518607652",
+   "variant": "",
+   "was": 2099.0
+  },
+  "last": "2026-12-08",
+  "low": 1599.99
+ },
  "bikes-online:10073263014180": {
   "first": "2026-11-16",
   "last": "2026-11-16",
   "low": 799.99,
   "seed": true
+ },
+ "bikes-online:10097816469796": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Shimano",
+   "category": "brakes",
+   "pct": 0.179,
+   "price": 549.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "XTR BL-M9220 Brake Levers W/ BR-M9220 Upgrade Kit",
+   "url": "https://www.bikesonline.com/products/shimano-xtr-bl-m9220-brake-levers-w-br-m9220-upgrade-kit?variant=50750755504420",
+   "variant": "",
+   "was": 670.0
+  },
+  "last": "2026-12-08",
+  "low": 549.99
+ },
+ "bikes-online:10110171578660": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 153.99
+ },
+ "bikes-online:10110171611428": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 249.99
+ },
+ "bikes-online:10110171709732": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 29.99
+ },
+ "bikes-online:10110171808036": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 160.69
+ },
+ "bikes-online:10110171939108": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 159.99
+ },
+ "bikes-online:10110172004644": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 38.98
+ },
+ "bikes-online:10110172037412": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 29.99
+ },
+ "bikes-online:10110172135716": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 99.99
+ },
+ "bikes-online:10110172201252": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 49.99
+ },
+ "bikes-online:10110172234020": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 21.99
+ },
+ "bikes-online:10110172365092": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 41.95
+ },
+ "bikes-online:10110172397860": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 189.99
+ },
+ "bikes-online:10110172528932": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 22.98
+ },
+ "bikes-online:10110172594468": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 69.99
+ },
+ "bikes-online:10110172725540": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 149.99
+ },
+ "bikes-online:10110172889380": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 189.99
+ },
+ "bikes-online:10110172954916": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 21.98
  },
  "bikes-online:10127209693476": {
   "first": "2026-11-16",
@@ -137,11 +339,108 @@
   "low": 249.99,
   "seed": true
  },
+ "bikes-online:10162524389668": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 149.99
+ },
+ "bikes-online:10162524487972": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 179.99
+ },
+ "bikes-online:10162524815652": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Sram",
+   "category": "brakes",
+   "pct": 0.343,
+   "price": 229.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "Force AXS eTap HRD Brake Levers Set",
+   "url": "https://www.bikesonline.com/products/sram-force-axs-etap-hrd-brake-levers-set?variant=51016668315940",
+   "variant": "Rear",
+   "was": 349.99
+  },
+  "last": "2026-12-08",
+  "low": 229.99
+ },
+ "bikes-online:10162524848420": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Sram",
+   "category": "drivetrain",
+   "pct": 0.512,
+   "price": 299.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "RED AXS Crankset",
+   "url": "https://www.bikesonline.com/products/sram-red-axs-crankset?variant=51016668414244",
+   "variant": "",
+   "was": 614.99
+  },
+  "last": "2026-12-08",
+  "low": 299.99
+ },
+ "bikes-online:10162529992996": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 99.99
+ },
+ "bikes-online:10162530025764": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Shimano",
+   "category": "drivetrain",
+   "pct": 0.454,
+   "price": 199.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "Ultegra FC-R8100 12spd Crankset",
+   "url": "https://www.bikesonline.com/products/shimano-ultegra-fc-r8100-12spd-crankset?variant=51016697184548",
+   "variant": "175 / 50/34T",
+   "was": 365.99
+  },
+  "last": "2026-12-08",
+  "low": 199.99
+ },
+ "bikes-online:10162549981476": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 399.99
+ },
+ "bikes-online:10162550014244": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 299.99
+ },
  "bikes-online:10179762684196": {
   "first": "2026-11-16",
   "last": "2026-11-16",
   "low": 1499.99,
   "seed": true
+ },
+ "bikes-online:10181824119076": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Lezyne",
+   "category": "accessories",
+   "pct": 0.14,
+   "price": 42.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "Strip Drive 300+ Rear",
+   "url": "https://www.bikesonline.com/products/lezyne-strip-drive-300-rear?variant=51082621780260",
+   "variant": "",
+   "was": 49.99
+  },
+  "last": "2026-12-08",
+  "low": 42.99
  },
  "bikes-online:10195831423268": {
   "first": "2026-11-16",
@@ -160,6 +459,11 @@
   "last": "2026-11-16",
   "low": 399.99,
   "seed": true
+ },
+ "bikes-online:10238812127524": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 479.99
  },
  "bikes-online:10241847918884": {
   "first": "2026-11-16",
@@ -204,6 +508,62 @@
   "last": "2026-12-08",
   "low": 110.0,
   "seed": true
+ },
+ "bikes-online:10357536981284": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Fox",
+   "category": "apparel",
+   "pct": 0.2,
+   "price": 319.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "Proframe RS Diffuse",
+   "url": "https://www.bikesonline.com/products/fox-proframe-rs-diffuse?variant=52046262042916",
+   "variant": "PURPLE DOVE / M",
+   "was": 399.95
+  },
+  "last": "2026-12-08",
+  "low": 319.99
+ },
+ "bikes-online:10357537079588": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Fox",
+   "category": "apparel",
+   "pct": 0.375,
+   "price": 199.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "Speedframe RS Helmet",
+   "url": "https://www.bikesonline.com/products/fox-speedframe-rs-helmet?variant=52046262665508",
+   "variant": "MATTE BLACK / L",
+   "was": 319.95
+  },
+  "last": "2026-12-08",
+  "low": 199.99
+ },
+ "bikes-online:10357537145124": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 89.99
+ },
+ "bikes-online:10389819523364": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 229.99
+ },
+ "bikes-online:10389819588900": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 1199.99
+ },
+ "bikes-online:10389819621668": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 62.99
  },
  "bikes-online:10397050470692": {
   "first": "2026-11-16",
@@ -717,6 +1077,21 @@
   "low": 719.99,
   "seed": true
  },
+ "bikes-online:9020293906724": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 44.99
+ },
+ "bikes-online:9020295479588": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 29.99
+ },
+ "bikes-online:9020354822436": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 39.99
+ },
  "bikes-online:9020629287204": {
   "first": "2026-11-16",
   "info": {
@@ -755,6 +1130,11 @@
   "low": 49.99,
   "seed": true
  },
+ "bikes-online:9021100294436": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 499.99
+ },
  "bikes-online:9021146726692": {
   "first": "2026-11-16",
   "last": "2026-12-08",
@@ -772,6 +1152,34 @@
   "last": "2026-11-16",
   "low": 28.99,
   "seed": true
+ },
+ "bikes-online:9021205086500": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Shimano",
+   "category": "brakes",
+   "pct": 0.273,
+   "price": 159.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "SLX M1720 - Disc Brake",
+   "url": "https://www.bikesonline.com/products/shimano-slx-m1720-disc-brake?variant=47825606607140",
+   "variant": "Front",
+   "was": 220.0
+  },
+  "last": "2026-12-08",
+  "low": 159.99
+ },
+ "bikes-online:9021212590372": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 49.99
+ },
+ "bikes-online:9021216915748": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 69.99
  },
  "bikes-online:9021568155940": {
   "first": "2026-11-16",
@@ -801,6 +1209,11 @@
   "last": "2026-11-16",
   "low": 24.99,
   "seed": true
+ },
+ "bikes-online:9621122515236": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 139.99
  },
  "bikes-online:9648973840676": {
   "first": "2026-11-16",
@@ -838,6 +1251,39 @@
   "low": 299.99,
   "seed": true
  },
+ "bikes-online:9976588828964": {
+  "first": "2026-12-08",
+  "info": {
+   "brand": "Shimano",
+   "category": "brakes",
+   "pct": 0.167,
+   "price": 229.99,
+   "sponsored": false,
+   "store": "bikes-online",
+   "store_name": "Bikes Online",
+   "title": "Saint M820 Disc Brakes",
+   "url": "https://www.bikesonline.com/products/shimano-saint-m820-disc-brakes-level-rear?variant=50438879871268",
+   "variant": "Front",
+   "was": 275.99
+  },
+  "last": "2026-12-08",
+  "low": 229.99
+ },
+ "bikes-online:9976590598436": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 99.99
+ },
+ "bikes-online:9976593350948": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 79.99
+ },
+ "bikes-online:9976593908004": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 230.0
+ },
  "bikes-online:9976594137380": {
   "first": "2026-11-16",
   "last": "2026-12-08",
@@ -848,6 +1294,11 @@
   "first": "2026-11-25",
   "last": "2026-12-08",
   "low": 39.99
+ },
+ "bikes-online:9976594596132": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 199.99
  },
  "bikes-online:9986515304740": {
   "first": "2026-11-16",
@@ -20628,6 +21079,11 @@
   "low": 209.99,
   "seed": true
  },
+ "contender:9714997723381": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 10799.99
+ },
  "contender:9730281275637": {
   "first": "2026-11-27",
   "last": "2026-11-29",
@@ -31102,7 +31558,7 @@
    "variant": "Gloss Black / XX-Large",
    "was": 6899.99
   },
-  "last": "2026-12-06",
+  "last": "2026-12-08",
   "low": 2999.77
  },
  "mikes-bikes:6903352524869": {
@@ -39140,6 +39596,11 @@
   "last": "2026-12-04",
   "low": 79.99
  },
+ "planet-cyclery:8043758583980": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 69.99
+ },
  "planet-cyclery:8043761795244": {
   "first": "2026-11-16",
   "last": "2026-12-08",
@@ -42239,6 +42700,19 @@
  },
  "planet-cyclery:8044250366124": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "OneUp",
+   "category": "tools",
+   "pct": 0.25,
+   "price": 21.74,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "EDC Tool System Top Cap - Silver",
+   "url": "https://www.planetcyclery.com/products/oneup-edc-tool-system-top-cap-silver?variant=43769212666028",
+   "variant": "Silver",
+   "was": 28.99
+  },
   "last": "2026-12-08",
   "low": 21.74,
   "seed": true
@@ -42270,7 +42744,7 @@
  },
  "planet-cyclery:8044250661036": {
   "first": "2026-11-16",
-  "last": "2026-11-20",
+  "last": "2026-12-08",
   "low": 21.74,
   "seed": true
  },
@@ -46119,7 +46593,7 @@
  },
  "planet-cyclery:8044654624940": {
   "first": "2026-11-16",
-  "last": "2026-12-05",
+  "last": "2026-12-08",
   "low": 70.2,
   "seed": true
  },
@@ -47598,6 +48072,19 @@
  },
  "planet-cyclery:8115860832428": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "OneUp",
+   "category": "tools",
+   "pct": 0.25,
+   "price": 21.74,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "EDC Tool System Top Cap - Dark Green",
+   "url": "https://www.planetcyclery.com/products/oneup-edc-tool-system-top-cap-dark-green?variant=44001967014060",
+   "variant": "Dark Green",
+   "was": 28.99
+  },
   "last": "2026-12-08",
   "low": 21.74,
   "seed": true
@@ -48419,7 +48906,7 @@
  },
  "planet-cyclery:8221781852332": {
   "first": "2026-11-16",
-  "last": "2026-11-26",
+  "last": "2026-12-08",
   "low": 129.99,
   "seed": true
  },
@@ -51100,7 +51587,20 @@
  },
  "planet-cyclery:8760649416876": {
   "first": "2026-11-16",
-  "last": "2026-11-24",
+  "info": {
+   "brand": "RockShox",
+   "category": "suspension",
+   "pct": 0.411,
+   "price": 499.95,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Pike RC 120 29\" 15x110 - Diffusion Black - OE",
+   "url": "https://www.planetcyclery.com/products/rockshox-pike-rc-120-29-15x110-diffusion-black-oe?variant=47205626020012",
+   "variant": "Diffusion Black / 51mm Rake",
+   "was": 849.0
+  },
+  "last": "2026-12-08",
   "low": 499.95,
   "seed": true
  },
@@ -55666,8 +56166,13 @@
  },
  "specialized:1000097845": {
   "first": "2026-11-18",
-  "last": "2026-11-18",
+  "last": "2026-12-08",
   "low": 95.99
+ },
+ "specialized:1000097850": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 146.99
  },
  "specialized:1000127563": {
   "first": "2026-11-17",
@@ -55688,6 +56193,16 @@
   "first": "2026-11-17",
   "last": "2026-12-08",
   "low": 489.99
+ },
+ "specialized:1000194945": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 39.99
+ },
+ "specialized:1000195034": {
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "low": 48.99
  },
  "specialized:1000195087": {
   "first": "2026-11-18",
