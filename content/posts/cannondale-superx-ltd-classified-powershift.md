@@ -20,7 +20,7 @@ cover:
 draft: false
 ---
 
-Cannondale just released a new top build of its SuperX gravel race bike, and the interesting part isn't the frame. The SuperX LTD Classified runs a single chainring up front with a Classified Powershift two-speed hub in the back wheel, so you get the range of a 2x drivetrain with no front derailleur.
+Cannondale just released a new top build of its [SuperX](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Fsuperx) gravel race bike, and the interesting part isn't the frame. The SuperX LTD Classified runs a single chainring up front with a Classified Powershift two-speed hub in the back wheel, so you get the range of a 2x drivetrain with no front derailleur.
 
 That speaks directly to the problem I wrote about in [the 1x gearing problem](/posts/gravel-bike-for-road-1x-gearing-problem/): a single chainring makes you choose between a low climbing gear and a fast top end. Classified's answer is to put the second chainring inside the hub.
 
@@ -116,3 +116,5 @@ For the full breakdown of why 1x struggles on the road, see [the 1x gearing prob
 - [Cycling Weekly: Cannondale SuperX gets Classified Powershift](https://www.cyclingweekly.com/products/cannondale-superx-gets-classified-with-a-usa-and-europe-only-powershift-build-for-its-flagship-gravel-race-bike)
 - [Canadian Cycling Magazine: SuperX with Classified's 2-speed hub](https://cyclingmagazine.ca/sections/gear-reviews/cannondale-pairs-its-superx-gravel-racer-with-classifieds-2-speed-hub/)
 - [Escape Collective: Classified Powershift long-term review](https://escapecollective.com/classified-powershift-two-speed-hub-system-long-term-review/)
+
+*Mizubikes may earn a commission from links in this post.*

@@ -59,7 +59,7 @@ Put road wheels with 28mm tires on it and it gets slightly worse. A 28mm tire ha
 Go up to a 46T, and the top end is basically a road bike: 34 mph at 90 rpm. But now your easiest gear is 46x46, which is 1:1. On the road, that's a normal climbing gear. On a steep, loose gravel climb, or with bags on the bike, it's not low enough.
 
 ![SRAM Force XPLR 13-speed cassette, chain and rear derailleur on my SuperSix Evo](/images/xplr-drivetrain-detail.webp)
-*My SuperSix Evo XPLR build, set up for road. Photo: Mizubikes*
+*My [SuperSix Evo](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Frace%2Fsupersix-evo) XPLR build, set up for road. Photo: Mizubikes*
 
 That's how I set up my [SuperSix Evo with Force XPLR](/posts/cannondale-supersix-evo-2026-xplr-1x-build/). It's a road bike, so I sized the ring for the road. On a gravel bike that you also want to ride on gravel, that's the wrong trade.
 

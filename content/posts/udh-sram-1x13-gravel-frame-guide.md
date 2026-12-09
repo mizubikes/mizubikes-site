@@ -69,7 +69,7 @@ BMC's Kaius, the Giant Revolt in its current generation, and ENVE's MOG also hav
 
 The list is longer than you might expect — over 70 gravel frames from more than 30 brands are currently confirmed UDH-compatible. Rather than bury a long table in this post, we've put together a dedicated reference: [UDH-Compatible Gravel Bikes: Every Frame on SRAM's List (May 2026)](/posts/udh-compatible-gravel-bikes-2026/).
 
-The short version of the most commonly shopped bikes: Trek Checkpoint (Gen 3), Specialized Crux (2025+), Canyon Grail CF (current gen), Cannondale SuperX and Topstone Carbon, BMC Kaius, Cervelo Aspero, Scott Addict Gravel, Orbea Terra, and ENVE MOG all have UDH. The Giant Revolt notably does not, as of mid-2026.
+The short version of the most commonly shopped bikes: Trek Checkpoint (Gen 3), Specialized Crux (2025+), Canyon Grail CF (current gen), [Cannondale SuperX](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Fsuperx) and [Topstone Carbon](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Ftopstone-carbon), BMC Kaius, Cervelo Aspero, Scott Addict Gravel, Orbea Terra, and ENVE MOG all have UDH. The Giant Revolt notably does not, as of mid-2026.
 
 Worth noting: that list is sourced from SRAM's Bike Finder and reflects only frames SRAM has listed there. There are other UDH-compatible frames not on that list, particularly from smaller builders. When in doubt, ask the manufacturer directly.
 
@@ -122,3 +122,5 @@ If you're building up a gravel bike around SRAM's 13-speed XPLR ecosystem, the r
 [View on Amazon →](https://amzn.to/4uXlGyD)
 
 Builds that put this into practice: my [SuperSix Evo 13-speed XPLR road build](/posts/cannondale-supersix-evo-2026-xplr-1x-build/) and [Garbaruk 10-52 hardtail gravel conversion](/posts/mtb-to-gravel-garbaruk-10-52/). The gear math is in [SRAM Force E1 2x vs 1x vs XPLR](/posts/sram-force-e1-gearing-gear-jumps/).
+
+*Mizubikes may earn a commission from links in this post.*

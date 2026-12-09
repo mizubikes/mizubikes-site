@@ -37,7 +37,7 @@ All weights below are mine, measured on my own scale, unless a row says otherwis
 | ENVE Melee fork | Uncut steerer | 423 g | Will drop once cut |
 | Cannondale CAAD13 frame | 54cm | 1,304 g | [CAAD13 vs SuperSix Evo](/cannondale-caad-13-is-aluminum-still-a-good-value-vs-the-carbon-2023-supersix-evo-hi-mod/) |
 | Cannondale CAAD13 fork | | 429 g | |
-| Cannondale SuperSix Evo Hi-Mod frame (2023) | 54cm | 818 g | 486 g lighter than the CAAD13 |
+| [Cannondale SuperSix Evo Hi-Mod](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Frace%2Fsupersix-evo) frame (2023) | 54cm | 818 g | 486 g lighter than the CAAD13 |
 | Cannondale SuperSix Evo Hi-Mod fork (2023) | | 404 g | |
 | S-Works Tarmac SL9 frame (RTP) | 54cm, out of the box with hangers, bottle bolts, steering stop chip | 739 g | [Full breakdown](/posts/tarmac-sl9-actual-frame-weight/) |
 | S-Works Tarmac SL9 frame (RTP) | 54cm, all hardware removed | 694 g | Specialized claims 687 g (56cm) |
@@ -50,7 +50,7 @@ All weights below are mine, measured on my own scale, unless a row says otherwis
 | Cannondale SuperSix Evo (2026, non-Hi-Mod) | SRAM Force XPLR 1x, with pedals | 15 lb 15 oz. [Build](/posts/cannondale-supersix-evo-2026-xplr-1x-build/) |
 | Factor Ostro VAM V2 | Mixed Ultegra/Dura-Ace Di2, size 54 | 16 lb 3 oz. [Build](/posts/factor-ostro-vam-v2-build/) |
 | Specialized Crux | XTR Di2 + 105 Di2 1x, 45c tires | 17 lb 13 oz. [Build](/posts/specialized-crux-shimano-xtr-di2-105-gravel-build/) |
-| Cannondale Scalpel HT gravel conversion | SRAM Rival XPLR, Garbaruk 10-52, 2.25" tires, with pedals | 18 lb 7 oz. [Build](/posts/mtb-to-gravel-garbaruk-10-52/) |
+| [Cannondale Scalpel HT](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Fmountain%2Fcross-country%2Fscalpel-ht) gravel conversion | SRAM Rival XPLR, Garbaruk 10-52, 2.25" tires, with pedals | 18 lb 7 oz. [Build](/posts/mtb-to-gravel-garbaruk-10-52/) |
 | Specialized Epic 8 Evo | Trail setup: Fox Float SL, OneUp V3 dropper | About 26 lb. [Why I'm keeping it](/posts/specialized-epic-9-vs-epic-8-evo/) |
 
 ## 2023 Cannondale Habit LT frameset
@@ -85,3 +85,5 @@ This fork went on the Habit LT build. I'd been borrowing the 160mm Fox 36 from m
 ## More weigh-ins
 
 The Stumpjumper EVO that lent me the 160mm fork is [written up here](/how-i-set-up-my-specialized-stumpjumper-evo-alloy-mullet-custom-trail-bike-build/). If you're shopping by weight, the [Dura-Ace vs Ultegra R8100 breakdown](/shimano-dura-ace-vs-ultegra-r8100-is-the-weight-savings-worth-the-cost/) works out the cost per gram saved for every part.
+
+*Mizubikes may earn a commission from links in this post.*

@@ -61,9 +61,9 @@ Frames marked **XPLR** are confirmed compatible with SRAM's Full Mount 13-speed 
 | Canyon | Grail CF SL 7 AERO | ✅ |
 | Canyon | Grail CF SLX 8 AXS | ✅ |
 | Canyon | Grail CFR XPLR | ✅ |
-| Cannondale | LAB71 SuperX | ✅ |
+| Cannondale | LAB71 [SuperX](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Fsuperx) | ✅ |
 | Cannondale | SuperX 1 | ✅ |
-| Cannondale | Topstone Carbon 1 AXS | ✅ |
+| Cannondale | [Topstone Carbon](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Ftopstone-carbon) 1 AXS | ✅ |
 | Cannondale | Topstone Carbon LTD Lefty AXS | — |
 | Cervelo | Aspero Apex | ✅ |
 | Cervelo | Aspero Rival | ✅ |

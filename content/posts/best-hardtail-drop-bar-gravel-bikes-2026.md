@@ -42,7 +42,7 @@ The same logic applies to bikepacking, mixed-terrain endurance events, and anyon
 
 ### Cannondale Scalpel HT
 
-The platform we built around here at Mizu. The Scalpel HT is a lightweight XC race hardtail with modern geometry — long reach, low stack, slack head angle — that translates well to drop bar use. It runs 29x2.2" tires with room to spare, has UDH compatibility for SRAM Transmission, and the rigid fork swap opens up the weight and handling further.
+The platform we built around here at Mizu. The [Scalpel HT](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Fmountain%2Fcross-country%2Fscalpel-ht) is a lightweight XC race hardtail with modern geometry — long reach, low stack, slack head angle — that translates well to drop bar use. It runs 29x2.2" tires with room to spare, has UDH compatibility for SRAM Transmission, and the rigid fork swap opens up the weight and handling further.
 
 The key advantages: you're starting with a frame engineered for efficiency and low weight, and you're adding versatility through component choices. Run 2.2" [Continental Race Kings](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcontinental-race-king-shieldwall-29-inch-mtb-tire) for Leadville-style events, or 700x47mm gravel tires for mixed-surface touring. The Scalpel HT does both.
 

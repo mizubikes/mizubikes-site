@@ -23,7 +23,7 @@ cover:
 draft: false
 ---
 
-Can a hardtail make a good gravel bike? I had a Cannondale Scalpel HT Hi-Mod frame collecting dust, so I stopped wondering and built one. It now has a rigid carbon fork, drop bars, SRAM Rival XPLR AXS, and Garbaruk's new 13-speed cassette with a 10-52 spread. On 2.25-inch tires, with pedals, it weighs 18 lb 7 oz (8.36 kg).
+Can a hardtail make a good gravel bike? I had a [Cannondale Scalpel HT](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Fmountain%2Fcross-country%2Fscalpel-ht) Hi-Mod frame collecting dust, so I stopped wondering and built one. It now has a rigid carbon fork, drop bars, SRAM Rival XPLR AXS, and Garbaruk's new 13-speed cassette with a 10-52 spread. On 2.25-inch tires, with pedals, it weighs 18 lb 7 oz (8.36 kg).
 
 That number surprised me. This isn't a Red build or a weight-weenie parts list. It's a mid-tier group on a mountain bike frame I bought cheap, and it lands right where most stock carbon gravel bikes do.
 

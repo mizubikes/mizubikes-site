@@ -18,7 +18,7 @@ Cannondale has always continued to make quality aluminum bikes for as long as I 
 
 ## Just comparing the framesets
 
-The CAAD 13 framesets can be found for around $1000-$1400 and I've seen some go for even cheaper used. That usually includes a frame, fork, headset, and a seatpost. Comparing this to the new Cannondale 2023 SuperSix Evo Hi-Mod which goes for $4500 new.
+The CAAD 13 framesets can be found for around $1000-$1400 and I've seen some go for even cheaper used. That usually includes a frame, fork, headset, and a seatpost. Comparing this to the new Cannondale 2023 [SuperSix Evo Hi-Mod](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Frace%2Fsupersix-evo) which goes for $4500 new.
 
 ## Cost per gram saved
 
@@ -57,3 +57,5 @@ I eventually built a 2026 SuperSix Evo, and the non-Hi-MOD frame is the interest
 The $/gram logic in this post works the same way for components. I did the same math for groupsets in [Shimano Dura-Ace vs Ultegra R8100](/shimano-dura-ace-vs-ultegra-r8100-is-the-weight-savings-worth-the-cost/), and for a complete bike in [buying the SL8 complete vs building it up](/posts/specialized-sl8-complete-vs-custom-build-cost/).
 
 *More frames, forks and complete builds on my scale: [Real Bike Weights](/posts/real-bike-weights/).*
+
+*Mizubikes may earn a commission from links in this post.*

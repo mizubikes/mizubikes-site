@@ -21,7 +21,7 @@ cover:
 draft: false
 ---
 
-When I built up my Cannondale Scalpel HT as a drop bar gravel bike, I left it on a pair of 2.25" Thunder Burts. That made sense for a first pass. They roll fast, they're light, and they kept the bike feeling like a gravel bike that happened to have a mountain bike frame under it. But the whole point of starting with an XC hardtail was the tire clearance, and I wasn't using it. So I swapped to a Schwalbe Racing Ray up front and a Racing Ralph in the back, both 29 x 2.35, and took it out on the trails I normally ride.
+When I built up my [Cannondale Scalpel HT](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Fmountain%2Fcross-country%2Fscalpel-ht) as a drop bar gravel bike, I left it on a pair of 2.25" Thunder Burts. That made sense for a first pass. They roll fast, they're light, and they kept the bike feeling like a gravel bike that happened to have a mountain bike frame under it. But the whole point of starting with an XC hardtail was the tire clearance, and I wasn't using it. So I swapped to a Schwalbe Racing Ray up front and a Racing Ralph in the back, both 29 x 2.35, and took it out on the trails I normally ride.
 
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
   <iframe src="https://www.youtube.com/embed/ZZpGQ-BbDLI" title="I Put 2.35&quot; MTB Tires on My Drop Bar Gravel Bike" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>

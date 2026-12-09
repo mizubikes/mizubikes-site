@@ -32,9 +32,9 @@ A warning before the table: these numbers are not measured the same way. Some br
 | --- | --- | --- | --- |
 | Canyon Grail (3rd gen, 2027) | 57mm front and rear | Not stated | Single-chainring only |
 | Specialized Crux 5 | 55mm (up from 47mm) | Not stated | 1x only, 52t chainring clearance |
-| Cannondale Topstone Carbon (rigid fork) | 52mm rear, 56mm front | Not stated | Rated with 4mm of space, not 6mm |
+| [Cannondale Topstone Carbon](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Ftopstone-carbon) (rigid fork) | 52mm rear, 56mm front | Not stated | Rated with 4mm of space, not 6mm |
 | Cannondale Topstone Carbon (Lefty Oliver) | 47mm, height-limited by the fork | Not stated | Quoted with 6mm of space |
-| Cannondale Topstone Alloy | 45mm, or 40mm with mudguards | No figure given | 700c wheels on all sizes |
+| [Cannondale Topstone Alloy](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Ftopstone-alloy) | 45mm, or 40mm with mudguards | No figure given | 700c wheels on all sizes |
 | Trek Checkpoint SL (3rd gen) | 50mm | Not stated for this generation | UDH hanger on all SL bikes |
 | Giant Revolt Advanced | 53mm with the flip chip in the long position | Not stated | 45mm in the short position |
 | Cervélo Áspero-5 | 45mm | Not stated | 52T chainring support |

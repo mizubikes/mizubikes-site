@@ -13,7 +13,7 @@ cover:
 draft: false
 ---
 
-**Quick answer:** Pick the Specialized Epic 9 if you're racing and weight, wireless shifting and Flight Attendant matter to you. Pick the Cannondale Scalpel if you want a similar 120mm XC bike that costs less at the bottom of the range and has a slightly steeper, more playful front end. Geometry is closer than the marketing suggests, so budget and spec should decide it.
+**Quick answer:** Pick the Specialized Epic 9 if you're racing and weight, wireless shifting and Flight Attendant matter to you. Pick the [Cannondale Scalpel](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Fmountain%2Fcross-country%2Fscalpel) if you want a similar 120mm XC bike that costs less at the bottom of the range and has a slightly steeper, more playful front end. Geometry is closer than the marketing suggests, so budget and spec should decide it.
 
 I haven't ridden either one for this post. This comparison comes from the published specs, US pricing and what the reviewers who rode them reported.
 
@@ -89,3 +89,5 @@ Some sites report a 2027 Scalpel with a new Lefty fork arriving in late 2026 or 
 ## Sources
 
 - [Pinkbike: Cannondale's 2025 Scalpel 1 review](https://www.pinkbike.com/news/review-cannondale-scalpel-1-fast-is-fun.html)
+
+*Mizubikes may earn a commission from links in this post.*

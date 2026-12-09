@@ -49,7 +49,7 @@ The compromise is the brakes. The Revolt 2 uses Shimano mechanical disc brakes r
 
 ## Cannondale Topstone 3: the spend-less option
 
-Cannondale's alloy Topstone line has several rungs. The Cannondale Topstone 3 CUES 2x is listed at $1,699, with 32/46T chainrings and an 11-39T cassette, on 37mm tires. That 37mm is on the narrow side for gravel, but the frame itself is rated larger. The Topstone 1 page lists 45mm of tire clearance.
+Cannondale's alloy [Topstone](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Ftopstone-carbon) line has several rungs. The Cannondale Topstone 3 CUES 2x is listed at $1,699, with 32/46T chainrings and an 11-39T cassette, on 37mm tires. That 37mm is on the narrow side for gravel, but the frame itself is rated larger. The Topstone 1 page lists 45mm of tire clearance.
 
 Cheaper Topstone trims also show up around $1,400 on price trackers. One caution: the Topstone 2 sits right at $2,000 (and $2,199 with GRX 400 2x), so you're paying for a modest drivetrain bump. I'd rather take a cheaper trim and spend the difference on tires and a proper fit.
 
@@ -88,3 +88,5 @@ Whatever you pick, check your tire clearance numbers against what you actually p
 - [BikeRadar: Best gravel bikes under £2,000 / $2,000 in 2026](https://www.bikeradar.com/advice/buyers-guides/best-gravel-bikes-under-2000)
 - [BikeRadar: Trek Checkpoint ALR 5 Gen 3 review](https://www.bikeradar.com/reviews/bikes/gravel-bikes/trek-checkpoint-alr-5-gen-3)
 - [Bikepacking.com: The 2026 Canyon Grizl AL Costs $1,999](https://bikepacking.com/news/2026-canyon-grizl-al-intro/)
+
+*Mizubikes may earn a commission from links in this post.*

@@ -21,7 +21,7 @@ cover:
 draft: false
 ---
 
-I put a gravel drivetrain on a road race bike: one chainring, 13 gears, no front shifting. The whole reason I wanted to build a 2026 Cannondale SuperSix Evo Gen 5 this way was to answer a single question — what do you actually give up going 1x on the road? Going in I assumed the answer was "a lot." It turned out to be a lot less than I expected.
+I put a gravel drivetrain on a road race bike: one chainring, 13 gears, no front shifting. The whole reason I wanted to build a 2026 [Cannondale SuperSix Evo](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Frace%2Fsupersix-evo) Gen 5 this way was to answer a single question — what do you actually give up going 1x on the road? Going in I assumed the answer was "a lot." It turned out to be a lot less than I expected.
 
 Here's the full build, from the frame up:
 
@@ -58,3 +58,5 @@ So is 1x worth it on a road bike? After building it up and getting a few rides i
 The gearing math behind this build is in [1x vs 2x Road Gearing: What You Actually Give Up](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/) and [SRAM Force E1 2x vs 1x vs XPLR](/posts/sram-force-e1-gearing-gear-jumps/). I started down this road in [Why I'm Finally Thinking About Switching to SRAM](/posts/finally-trying-sram-force-e1/). If you're putting XPLR on your own frame, [check the dropout first](/posts/udh-sram-1x13-gravel-frame-compatibility/). For the aluminum alternative in the same family, see [CAAD13 vs SuperSix Evo Hi-Mod](/cannondale-caad-13-is-aluminum-still-a-good-value-vs-the-carbon-2023-supersix-evo-hi-mod/).
 
 Running hookless wheels like these? My [road tire pressure chart](/posts/road-bike-tire-pressure-chart/) uses Silca's model and flags which tire widths go over the 72.5 psi hookless limit.
+
+*Mizubikes may earn a commission from links in this post.*

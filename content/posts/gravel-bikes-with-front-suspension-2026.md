@@ -38,7 +38,7 @@ The [Obed GVR](https://obedbikes.com/collections/gvr/products/gvr) is the bike I
 
 ### Cannondale Topstone Carbon Lefty: front and rear travel without a shock
 
-The [Topstone Carbon Lefty](https://www.cannondale.com/en-us/bikes/road/gravel) pairs a 30mm Lefty Oliver single-sided fork with Cannondale's KingPin rear, which gets about 30mm of movement from a pivot in the seat tube instead of a shock. It's the original suspension gravel bike and still one of the most balanced, and it comes with a dropper post. List price is around $4,250 for the current GRX build, and it's often discounted. The catch is the Lefty itself: it's a proprietary fork, so you're tied to Cannondale's hubs and service.
+The [Topstone Carbon Lefty](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Ftopstone-carbon) pairs a 30mm Lefty Oliver single-sided fork with Cannondale's KingPin rear, which gets about 30mm of movement from a pivot in the seat tube instead of a shock. It's the original suspension gravel bike and still one of the most balanced, and it comes with a dropper post. List price is around $4,250 for the current GRX build, and it's often discounted. The catch is the Lefty itself: it's a proprietary fork, so you're tied to Cannondale's hubs and service.
 
 ### Giant Revolt X: the trail-leaning option
 
