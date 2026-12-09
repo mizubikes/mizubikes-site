@@ -1,0 +1,54 @@
+# Store-wide sales shown at the top of /bike-deals/.
+# Each promo shows from start to end (Pacific dates) and drops off on the
+# first deals rebuild after it ends. Links are Impact promo-tracking links.
+promos:
+  - store: Competitive Cyclist
+    title: "12 Days of Deals: up to 50% off, with a new deal every 48 hours"
+    start: 2026-12-01
+    end: 2026-12-12
+    url: https://competitivecyclist.g39l.net/c/7560185/4189375/5416?partnerpropertyid=9255796
+  - store: Competitive Cyclist
+    title: "Extra $500 off select mountain bikes and e-bikes"
+    start: 2026-12-10
+    end: 2026-12-11
+    url: https://competitivecyclist.g39l.net/c/7560185/4189415/5416?partnerpropertyid=9255796
+  - store: Competitive Cyclist
+    title: "Bags and travel gear up to 60% off"
+    start: 2026-12-09
+    end: 2026-12-10
+    url: https://competitivecyclist.g39l.net/c/7560185/4189397/5416?partnerpropertyid=9255796
+  - store: Competitive Cyclist
+    title: "MTB essentials from $49"
+    start: 2026-12-11
+    end: 2026-12-12
+    url: https://competitivecyclist.g39l.net/c/7560185/4189398/5416?partnerpropertyid=9255796
+  - store: Competitive Cyclist
+    title: "Gift guide: cycling gifts under $75"
+    start: 2026-11-10
+    end: 2026-12-24
+    url: https://competitivecyclist.g39l.net/c/7560185/4141550/5416?partnerpropertyid=9255796
+  - store: Competitive Cyclist
+    title: "Gift guide: cycling gifts under $150"
+    start: 2026-11-10
+    end: 2026-12-24
+    url: https://competitivecyclist.g39l.net/c/7560185/4141551/5416?partnerpropertyid=9255796
+  - store: Competitive Cyclist
+    title: "Gift guide: stocking stuffers for cyclists"
+    start: 2026-11-10
+    end: 2026-12-24
+    url: https://competitivecyclist.g39l.net/c/7560185/4141553/5416?partnerpropertyid=9255796
+  - store: Competitive Cyclist
+    title: "Gift guide: road cyclists"
+    start: 2026-11-10
+    end: 2026-12-24
+    url: https://competitivecyclist.g39l.net/c/7560185/4141549/5416?partnerpropertyid=9255796
+  - store: Competitive Cyclist
+    title: "Gift guide: gravel riders"
+    start: 2026-11-10
+    end: 2026-12-24
+    url: https://competitivecyclist.g39l.net/c/7560185/4141548/5416?partnerpropertyid=9255796
+  - store: Competitive Cyclist
+    title: "Gift guide: mountain bikers"
+    start: 2026-11-10
+    end: 2026-12-24
+    url: https://competitivecyclist.g39l.net/c/7560185/4141545/5416?partnerpropertyid=9255796

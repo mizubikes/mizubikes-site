@@ -46,6 +46,7 @@
     </div>
     <div id="dp-results" class="dp-grid" hidden></div>
     {{ partial "deals/brand-chips.html" (dict "cat" $catKey) }}
+    {{- if not $catKey }}{{ partial "deals/store-promos.html" . }}{{ end }}
 
     <div id="dp-main">
     {{- if not $cats }}

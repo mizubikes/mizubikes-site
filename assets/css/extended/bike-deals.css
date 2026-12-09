@@ -510,3 +510,12 @@ a.dp-amz-card:hover { border-color: #1B8FAB; }
   .dp-amz-grid { grid-template-columns: 1fr; gap: 6px; }
   .post-content a.dp-amz-card, a.dp-amz-card { border: 0; padding: 10px 12px; }
 }
+
+/* Store-wide sales strip */
+.dp-promos { margin: 0 0 18px; padding: 12px 14px; border: 1px solid var(--border); border-left: 3px solid #1B8FAB; border-radius: 6px; }
+.dp-promo-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.dp-promo-list li { margin: 0; font-size: 15px; line-height: 1.4; }
+.dp-promo-list a { text-decoration: none; box-shadow: none; }
+.dp-promo-list a:hover { text-decoration: underline; }
+.dp-promo-list strong { color: #1B8FAB; margin-right: 4px; }
+.dp-promo-end { color: var(--secondary); font-size: 13px; white-space: nowrap; }

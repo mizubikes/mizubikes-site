@@ -1,0 +1,17 @@
+{{- /* Store-wide sales from data/store_promos.yaml, filtered to what is live at build time (Pacific dates). */ -}}
+{{- $live := slice -}}
+{{- range (site.Data.store_promos | default dict).promos -}}
+  {{- $s := time.AsTime (printf "%sT00:00:00-08:00" (string .start)) -}}
+  {{- $e := time.AsTime (printf "%sT23:59:59-08:00" (string .end)) -}}
+  {{- if and (le $s.Unix now.Unix) (ge $e.Unix now.Unix) }}{{ $live = $live | append (dict "p" . "e" $e) }}{{ end -}}
+{{- end -}}
+{{- with $live }}
+<section class="dp-promos" aria-label="Store-wide sales">
+  <span class="dp-brands-label">Store sales</span>
+  <ul class="dp-promo-list">
+    {{- range . }}
+    <li><a href="{{ .p.url }}" rel="sponsored nofollow noopener" target="_blank"><strong>{{ .p.store }}</strong> {{ .p.title }}</a> <span class="dp-promo-end">ends {{ .e.Format "Jan 2" }}</span></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
