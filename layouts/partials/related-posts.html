@@ -1,15 +1,37 @@
 {{- /* End of a post: up to 4 related posts, matched on tags, then category, then date
        (see `related:` in hugo.yaml). Helps readers find the next comparison and helps
-       Google discover newer posts through internal links. */ -}}
+       Google discover newer posts through internal links.
+
+       Slot 1 is reserved for the newest post in the same category from the last 45 days,
+       so posts that already rank (Epic 8 vs 9, Crux 5, Eagle vs XT) pass links to fresh
+       posts instead of only to older posts that share their tags. */ -}}
+{{- $page := . -}}
 {{- $posts := where site.RegularPages "Type" "posts" -}}
-{{- $related := $posts.Related . | first 4 -}}
-{{- with $related }}
+{{- $others := where $posts "Permalink" "ne" $page.Permalink -}}
+{{- $fresh := slice -}}
+{{- with $page.Params.categories -}}
+  {{- $cat := index . 0 -}}
+  {{- $cutoff := now.AddDate 0 0 -45 -}}
+  {{- range $others.ByDate.Reverse -}}
+    {{- if and (lt (len $fresh) 1) (in .Params.categories $cat) (gt .Date $cutoff) (gt .Date $page.Date) -}}
+      {{- $fresh = $fresh | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $list := $fresh -}}
+{{- range $posts.Related $page -}}
+  {{- if and (lt (len $list) 4) (not (in $list .)) -}}
+    {{- $list = $list | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- with $list }}
 <nav class="mb-related" aria-label="Related posts">
   <h2 class="mb-related-title">Keep reading</h2>
   <ul class="mb-related-list">
     {{- range . }}
     <li>
       <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{- if in $fresh . }} <em class="mb-new">New</em>{{ end }}
       {{- with .Description }}<span>{{ . | plainify | truncate 120 }}</span>{{ end }}
     </li>
     {{- end }}
