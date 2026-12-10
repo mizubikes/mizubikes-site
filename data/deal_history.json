@@ -2263,7 +2263,7 @@
    "variant": "",
    "was": 899.99
   },
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "low": 799.99
  },
  "btd:gbrso": {
@@ -23656,8 +23656,8 @@
   "info": {
    "brand": "Specialized",
    "category": "framesets",
-   "pct": 0.3,
-   "price": 2449.95,
+   "pct": 0.429,
+   "price": 1999.95,
    "sponsored": false,
    "store": "fanatik",
    "store_name": "Fanatik Bike Co",
@@ -23667,7 +23667,7 @@
    "was": 3499.99
   },
   "last": "2026-12-09",
-  "low": 2449.95,
+  "low": 1999.95,
   "seed": true
  },
  "fanatik:7074539438126": {
@@ -23854,6 +23854,11 @@
   "last": "2026-11-16",
   "low": 85.95,
   "seed": true
+ },
+ "fanatik:7128646156334": {
+  "first": "2026-12-09",
+  "last": "2026-12-09",
+  "low": 449.95
  },
  "fanatik:7130057408558": {
   "first": "2026-11-16",
@@ -24148,6 +24153,24 @@
   "last": "2026-12-02",
   "low": 119.99,
   "seed": true
+ },
+ "fanatik:7172090069038": {
+  "first": "2026-12-09",
+  "info": {
+   "brand": "Shimano",
+   "category": "drivetrain",
+   "pct": 0.173,
+   "price": 549.95,
+   "sponsored": false,
+   "store": "fanatik",
+   "store_name": "Fanatik Bike Co",
+   "title": "XTR M9250-SGS Di2 Wireless 12-Speed Rear Derailleur - 10-51T",
+   "url": "https://www.fanatikbike.com/products/shimano-xtr-m9250-sgs-di2-wireless-12-speed-rear-derailleur-10-51t?variant=41420812025902",
+   "variant": "",
+   "was": 665.0
+  },
+  "last": "2026-12-09",
+  "low": 549.95
  },
  "fanatik:7172090691630": {
   "first": "2026-11-16",
@@ -31616,7 +31639,7 @@
    "variant": "Gloss White / XX-Large",
    "was": 7899.99
   },
-  "last": "2026-12-04",
+  "last": "2026-12-09",
   "low": 3499.77
  },
  "mikes-bikes:6887293485125": {
