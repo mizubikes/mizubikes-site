@@ -36,7 +36,7 @@ Full build walkthrough is on YouTube:
 | Frame | Factor Ostro VAM V2 (54cm) |
 | Groupset | Shimano Ultegra / Dura-Ace Di2 12-speed |
 | Power Meter | Quarq DFour |
-| Bottom Bracket | SRAM DUB T47A |
+| Bottom Bracket | SRAM DUB T47A ([why T47A](/posts/bottom-bracket-standards-guide/)) |
 | Wheels | BTLos Aerix Pro 52mm, DT 350, Sapim CX-Ray |
 | Cockpit | Tavelo Avro integrated bar/stem |
 | Rotors | 160mm front / 140mm rear |

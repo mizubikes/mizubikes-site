@@ -58,7 +58,7 @@ If you’ve ever struggled to find compatible wheels for an older Super X, this 
 
 ## **Threaded Bottom Bracket for Less Maintenance**
 
-Cannondale finally replaced the **PressFit BB30 bottom bracket** with a **68mm threaded bottom bracket**, making the **2025 Super X much easier to maintain.**
+Cannondale finally replaced the **PressFit BB30 bottom bracket** with a **[68mm threaded bottom bracket](/posts/bottom-bracket-standards-guide/)**, making the **2025 Super X much easier to maintain.**
 
 ### **Why is this important?**
 

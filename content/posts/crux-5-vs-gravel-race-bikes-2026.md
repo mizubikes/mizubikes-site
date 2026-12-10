@@ -45,7 +45,7 @@ Claimed numbers, not my scale. Frame weights in particular are measured differen
 
 **Frame weight.** At 789 grams for the S-Works frame, nothing else in this group with 50mm+ clearance is close. The Grail CFR frame is 200 grams heavier. You feel weight most on long climbs and when you're lifting the bike over things, and if your gravel looks like mine in Southern California, there's a lot of climbing.
 
-**The boring stuff that matters.** The Crux 5 keeps a threaded BSA bottom bracket and a UDH dropout. The Grail moved to PF86 press-fit. Canyon has its reasons, but after years of creaky press-fit bottom brackets on other bikes, I'll take threads every time. UDH also means any of SRAM's Full Mount XPLR derailleurs bolt straight on, which I go into in [this UDH frame guide](/posts/udh-sram-1x13-gravel-frame-compatibility/).
+**The boring stuff that matters.** The Crux 5 keeps a threaded BSA bottom bracket and a UDH dropout. The Grail moved to [PF86 press-fit](/posts/bottom-bracket-standards-guide/). Canyon has its reasons, but after years of creaky press-fit bottom brackets on other bikes, I'll take threads every time. UDH also means any of SRAM's Full Mount XPLR derailleurs bolt straight on, which I go into in [this UDH frame guide](/posts/udh-sram-1x13-gravel-frame-compatibility/).
 
 **The lineup.** Seven price points from a $3,999 GRX Sport to the $13,999 S-Works, all on the new frame shape, plus framesets at $3,499 and $5,799. And you can test ride one at a shop this weekend. That counts for something on a bike you'll put real miles on.
 

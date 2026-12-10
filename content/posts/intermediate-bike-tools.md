@@ -56,7 +56,7 @@ These specialized cutters ensure clean cuts on brake and shift cables, preventin
 
 ### 5\. Bottom Bracket Tool
 
-For those who want to replace or service their bottom bracket, this tool is a must. Different standards (like Hollowtech II, GXP, or PressFit) require specific tools, so always check compatibility before purchasing.
+For those who want to replace or service their bottom bracket, this tool is a must. Different standards (like Hollowtech II, GXP, or PressFit) require specific tools, so always check compatibility before purchasing. If you are not sure which standard your frame uses, my [bottom bracket standards guide](/posts/bottom-bracket-standards-guide/) walks through it.
 
 [Park Bottom Bracket Tools](https://amzn.to/4lRv5E3)
 

@@ -29,7 +29,7 @@ Canyon's pitch is that gravel doesn't have the same gap between what the pros ne
 
 The person actually driving that logic at Canyon, by their own account, is gravel pro Rosa Klöser, who reportedly made clearance above 50mm a non-negotiable when she signed with the team. Getting there wasn't free: the new Grail is 1x-only now, and Canyon had to build a solid, non-dropped driveside chainstay to make the wider tire fit — a first for the brand. If you were hoping the Grail would keep its 2x option for long fire-road climbs, that's gone. This is a bike built around one chainring and clearance, full stop.
 
-The bottom bracket also moved to PF86, which Canyon frames as a clearance-and-stiffness call rather than a reliability regression — the company's stated position is that bonding BSA threads into carbon brings its own long-term failure modes, tire clearance aside. Worth watching how that ages, but it's a defensible engineering argument, not just a cost-cutting one.
+The bottom bracket also moved to [PF86](/posts/bottom-bracket-standards-guide/), which Canyon frames as a clearance-and-stiffness call rather than a reliability regression — the company's stated position is that bonding BSA threads into carbon brings its own long-term failure modes, tire clearance aside. Worth watching how that ages, but it's a defensible engineering argument, not just a cost-cutting one.
 
 ## The aero claims, and why I'm skeptical but not dismissive
 
