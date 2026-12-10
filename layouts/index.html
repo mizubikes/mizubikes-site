@@ -45,7 +45,7 @@
     <div class="mb-hero-overlay">
       <div class="mb-hero-cat">{{ partial "cat-badge.html" $featured }}</div>
       <h1 class="mb-hero-title">{{ $featured.Title | safeHTML }}</h1>
-      <div class="mb-hero-meta">By {{ site.Params.author }} &middot; {{ $featured.Date.Format "Jan 2, 2006" }}</div>
+      <div class="mb-hero-meta">{{ $featured.Date.Format "Jan 2, 2006" }}</div>
     </div>
   </a>
 

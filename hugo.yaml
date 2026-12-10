@@ -16,7 +16,7 @@ cascade:
     sitemap:
       disable: true
 params:
-  author: "Jared Shimizu"
+  author: "Jared"
   authorImage: "/images/jared.webp"
   description: "Honest road, gravel, mountain and e-bike reviews, builds and repair guides from an engineer who wrenches on his own bikes."
   defaultTheme: light

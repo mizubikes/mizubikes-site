@@ -705,3 +705,11 @@ h1, h2, h3, h4,
   .post-content img[src="/images/jared-wheelie.webp"] { float: right; width: 300px; margin: 0.3rem 0 1rem 1.75rem; }
   .post-content h2 { clear: both; }
 }
+
+/* Compact author note (replaces the larger box) */
+.mb-author-box { align-items: center; gap: 0.75rem; padding: 0.8rem 1rem; margin: 2rem 0 1.25rem; border-left-width: 1px; }
+.post-single .mb-author-box { max-width: 780px; }
+.mb-avatar--md { width: 40px; height: 40px; font-size: 14px; }
+p.mb-author-text { margin: 0; font-size: 15px; line-height: 1.5; color: var(--secondary); }
+p.mb-author-text a { color: var(--primary); font-weight: 600; text-decoration: none; box-shadow: none; }
+p.mb-author-text a:hover { color: #1B8FAB; }
