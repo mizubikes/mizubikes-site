@@ -698,3 +698,10 @@ h1, h2, h3, h4,
   .post-single .post-content iframe,
   .post-single .post-content div[style*="padding-bottom:56.25%"] { max-width: 100%; }
 }
+
+/* About page photo: floats right beside the intro on desktop */
+.post-content img[src="/images/jared-wheelie.webp"] { border-radius: 10px; }
+@media (min-width: 700px) {
+  .post-content img[src="/images/jared-wheelie.webp"] { float: right; width: 300px; margin: 0.3rem 0 1rem 1.75rem; }
+  .post-content h2 { clear: both; }
+}
