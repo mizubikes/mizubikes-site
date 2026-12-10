@@ -519,3 +519,13 @@ a.dp-amz-card:hover { border-color: #1B8FAB; }
 .dp-promo-list a:hover { text-decoration: underline; }
 .dp-promo-list strong { color: #1B8FAB; margin-right: 4px; }
 .dp-promo-end { color: var(--secondary); font-size: 13px; white-space: nowrap; }
+
+/* Store sales, compact grouped version */
+.dp-promos { padding: 10px 14px; }
+.dp-promo-store + .dp-promo-store { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+.dp-promo-name { display: block; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--secondary); margin-bottom: 4px; }
+.dp-promo-line { font-size: 15px; line-height: 1.6; }
+.dp-promo-line a { color: #1B8FAB; font-weight: 600; text-decoration: none; box-shadow: none; }
+.dp-promo-line a:hover { text-decoration: underline; }
+.dp-promo-sep { color: var(--secondary); margin: 0 8px; }
+.dp-promo-label { color: var(--secondary); margin-right: 6px; }

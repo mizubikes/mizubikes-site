@@ -1,17 +1,31 @@
-{{- /* Store-wide sales from data/store_promos.yaml, filtered to what is live at build time (Pacific dates). */ -}}
+{{- /* Store-wide sales from data/store_promos.yaml, live at build time (Pacific dates), grouped by store:
+       one line of sales, one line of gift guides. */ -}}
 {{- $live := slice -}}
 {{- range (site.Data.store_promos | default dict).promos -}}
   {{- $s := time.AsTime (printf "%sT00:00:00-08:00" (string .start)) -}}
   {{- $e := time.AsTime (printf "%sT23:59:59-08:00" (string .end)) -}}
   {{- if and (le $s.Unix now.Unix) (ge $e.Unix now.Unix) }}{{ $live = $live | append (dict "p" . "e" $e) }}{{ end -}}
 {{- end -}}
+{{- $stores := slice -}}
+{{- range $live }}{{ if not (in $stores .p.store) }}{{ $stores = $stores | append .p.store }}{{ end }}{{ end -}}
 {{- with $live }}
 <section class="dp-promos" aria-label="Store-wide sales">
-  <span class="dp-brands-label">Store sales</span>
-  <ul class="dp-promo-list">
-    {{- range . }}
-    <li><a href="{{ .p.url }}" rel="sponsored nofollow noopener" target="_blank"><strong>{{ .p.store }}</strong> {{ .p.title }}</a> <span class="dp-promo-end">ends {{ .e.Format "Jan 2" }}</span></li>
+  {{- range $store := $stores }}
+  {{- $sales := slice }}{{ $gifts := slice }}
+  {{- range $live }}{{ if eq .p.store $store }}{{ if eq .p.kind "gift" }}{{ $gifts = $gifts | append . }}{{ else }}{{ $sales = $sales | append . }}{{ end }}{{ end }}{{ end }}
+  <div class="dp-promo-store">
+    <span class="dp-promo-name">{{ $store }} sales</span>
+    {{- with $sales }}
+    <div class="dp-promo-line">
+      {{- range $i, $x := . }}{{ if $i }}<span class="dp-promo-sep">&middot;</span>{{ end }}<a href="{{ $x.p.url }}" rel="sponsored nofollow noopener" target="_blank">{{ $x.p.title }}</a> <span class="dp-promo-end">ends {{ $x.e.Format "Jan 2" }}</span>{{ end }}
+    </div>
     {{- end }}
-  </ul>
+    {{- with $gifts }}
+    <div class="dp-promo-line dp-promo-gifts"><span class="dp-promo-label">Gift guides:</span>
+      {{- range $i, $x := . }}{{ if $i }}<span class="dp-promo-sep">&middot;</span>{{ end }}<a href="{{ $x.p.url }}" rel="sponsored nofollow noopener" target="_blank">{{ $x.p.title }}</a>{{ end }}
+    </div>
+    {{- end }}
+  </div>
+  {{- end }}
 </section>
 {{- end }}
