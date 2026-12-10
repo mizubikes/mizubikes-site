@@ -1,0 +1,6 @@
+{{- /* Author avatar: photo if site.Params.authorImage is set, otherwise a JS initials badge. Arg: size class */ -}}
+{{- with site.Params.authorImage }}
+<img class="mb-avatar {{ $.size }}" src="{{ . }}" alt="{{ site.Params.author }}" width="64" height="64" loading="lazy">
+{{- else }}
+<span class="mb-avatar mb-avatar--initials {{ .size }}" aria-hidden="true">JS</span>
+{{- end }}

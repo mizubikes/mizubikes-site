@@ -41,6 +41,7 @@
     {{- else }}{{ .Content }}{{ end }}
   </div>
   {{- end }}
+  {{- if eq .Type "posts" }}{{ partial "author-box.html" . }}{{ end }}
   {{- if eq .Type "posts" }}{{ partial "deals/post-brand-link.html" . }}{{ end }}
   {{- if eq .Type "posts" }}{{ partial "related-posts.html" . }}{{ end }}
 

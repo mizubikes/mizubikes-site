@@ -1,0 +1,12 @@
+{{- /* Mizubikes post meta: byline, date, and reading time only on longer posts */ -}}
+{{- $parts := slice -}}
+{{- if and (eq .Type "posts") (not (.Param "hideAuthor")) -}}
+{{- $parts = $parts | append (printf "<span class=\"mb-byline\">%s<span>By <a href=\"/about/\" rel=\"author\">%s</a></span></span>" (partial "author-avatar.html" (dict "size" "mb-avatar--sm")) site.Params.author) -}}
+{{- end -}}
+{{- if not .Date.IsZero -}}
+{{- $parts = $parts | append (printf "<span title='%s'>%s</span>" (.Date) (.Date | time.Format ":date_long")) -}}
+{{- end -}}
+{{- if and (.Param "ShowReadingTime") (ge .ReadingTime 4) -}}
+{{- $parts = $parts | append (printf "<span>%d min read</span>" .ReadingTime) -}}
+{{- end -}}
+{{- delimit $parts "&nbsp;·&nbsp;" | safeHTML -}}

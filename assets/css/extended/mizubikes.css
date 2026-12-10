@@ -626,3 +626,75 @@ body {
 .sale-ended a { font-weight: 700; color: #1B8FAB !important; box-shadow: none !important; }
 
 .mb-related .mb-new{font-style:normal;font-size:.7em;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#fff;background:#1B8FAB;border-radius:3px;padding:1px 5px;margin-left:6px;vertical-align:middle}
+
+/* ===== Editorial refresh (Dec 2026): headline font, byline, author box, homepage ===== */
+:root { --mb-head: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, h4,
+.post-title, .mb-hero-title, .mb-section-title, .mb-card-title, .mb-side-title,
+.mb-cat-banner-title, .mb-follow-title, .dp-group-title, .dp-browse-title {
+  font-family: var(--mb-head);
+  font-stretch: 92%;
+}
+.post-title { font-weight: 800; letter-spacing: -0.015em; line-height: 1.15; }
+.post-content h2 { font-weight: 800; letter-spacing: -0.01em; }
+.post-content h3 { font-weight: 700; }
+
+/* Homepage type scale */
+.mb-hero-title { font-size: 30px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.15; }
+.mb-hero-meta { font-size: 13px; }
+.mb-section-title { font-size: 24px; letter-spacing: -0.015em; }
+.mb-card-title { font-size: 19px; font-weight: 700; line-height: 1.25; letter-spacing: -0.005em; }
+.mb-side-title { font-size: 16px; font-weight: 700; line-height: 1.25; }
+.mb-section { margin-bottom: 3rem; }
+@media (min-width: 769px) {
+  .mb-hero { grid-template-columns: 1fr 380px; }
+  .mb-side-card { grid-template-columns: 120px 1fr; gap: 0.9rem; }
+  .mb-side-card img { width: 120px; aspect-ratio: 3/2; }
+}
+.mb-all-posts { text-align: center; margin: -1rem 0 2.5rem; }
+
+/* Avatar */
+.mb-avatar { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.mb-avatar--initials { background: #1B8FAB; color: #fff; font-family: var(--mb-head); font-weight: 800; letter-spacing: 0.02em; }
+.mb-avatar--sm { width: 26px; height: 26px; font-size: 11px; }
+.mb-avatar--lg { width: 64px; height: 64px; font-size: 22px; }
+
+/* Byline */
+.mb-byline { display: inline-flex; align-items: center; gap: 0.45rem; vertical-align: middle; }
+.mb-byline a { color: var(--primary); font-weight: 600; text-decoration: none; box-shadow: none; }
+.mb-byline a:hover { color: #1B8FAB; }
+
+/* Author box */
+.mb-author-box {
+  display: flex; gap: 1.1rem; align-items: flex-start;
+  margin: 2.5rem 0 1.5rem; padding: 1.25rem 1.4rem;
+  border: 1px solid var(--border); border-left: 4px solid #1B8FAB; border-radius: 10px;
+  background: var(--entry);
+}
+.mb-author-name { font-family: var(--mb-head); font-weight: 800; font-size: 18px; margin-bottom: 0.3rem; }
+.mb-author-name a { color: var(--primary); text-decoration: none; box-shadow: none; }
+.mb-author-text p { margin: 0 0 0.6rem; font-size: 16px; line-height: 1.55; color: var(--secondary); }
+.mb-author-links { display: flex; flex-wrap: wrap; gap: 1.1rem; font-size: 15px; font-weight: 600; }
+.mb-author-links a { color: #1B8FAB; text-decoration: none; box-shadow: none; }
+.mb-author-links a:hover { text-decoration: underline; }
+@media (max-width: 600px) {
+  .mb-author-box { padding: 1rem; gap: 0.8rem; }
+  .mb-avatar--lg { width: 48px; height: 48px; font-size: 17px; }
+  .mb-hero-title { font-size: 22px; }
+  .mb-card-title { font-size: 17px; }
+}
+
+/* Readable line length on posts: text column ~780px, cover image stays wide */
+@media (min-width: 900px) {
+  .post-single .post-header,
+  .post-single .post-content,
+  .post-single .mb-author-box,
+  .post-single .post-footer {
+    max-width: 780px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .post-single .post-content table { display: block; overflow-x: auto; }
+  .post-single .post-content iframe,
+  .post-single .post-content div[style*="padding-bottom:56.25%"] { max-width: 100%; }
+}

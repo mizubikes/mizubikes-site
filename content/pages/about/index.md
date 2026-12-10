@@ -4,6 +4,7 @@ date: 2020-07-29
 lastmod: 2026-11-01
 description: 'Mizubikes is run by Jared, a Southern California engineer who builds, wrenches on and rides road, gravel and mountain bikes.'
 url: /about/
+hideMeta: true
 ---
 
 I'm Jared, and Mizubikes is where I write about the bikes I build, ride and wrench on.

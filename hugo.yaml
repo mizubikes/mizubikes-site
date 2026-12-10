@@ -16,6 +16,8 @@ cascade:
     sitemap:
       disable: true
 params:
+  author: "Jared Shimizu"
+  authorImage: ""   # set to e.g. /images/jared.webp to show a photo instead of the JS badge
   description: "Honest road, gravel, mountain and e-bike reviews, builds and repair guides from an engineer who wrenches on his own bikes."
   defaultTheme: light
   disableThemeToggle: true

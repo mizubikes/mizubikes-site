@@ -1,0 +1,12 @@
+{{- /* About-the-author box at the end of every post */ -}}
+<aside class="mb-author-box" aria-label="About the author">
+  {{ partial "author-avatar.html" (dict "size" "mb-avatar--lg") }}
+  <div class="mb-author-text">
+    <div class="mb-author-name">Written by <a href="/about/" rel="author">{{ site.Params.author }}</a></div>
+    <p>Engineer in Southern California who builds, wrenches on and rides road, gravel and mountain bikes. Every build and weight on this site comes from my own garage and my own scale.</p>
+    <div class="mb-author-links">
+      <a href="/about/">About Mizubikes</a>
+      <a href="https://www.youtube.com/@mizubikes?sub_confirmation=1" target="_blank" rel="noopener">Watch the builds on YouTube</a>
+    </div>
+  </div>
+</aside>
