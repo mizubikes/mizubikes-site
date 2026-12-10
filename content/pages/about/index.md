@@ -9,6 +9,8 @@ hideMeta: true
 
 I'm Jared, and Mizubikes is where I write about the bikes I build, ride and wrench on.
 
+![Jared Shimizu riding a wheelie on a Specialized road bike on a coastal road](/images/jared-wheelie.webp)
+
 I'm an engineer by trade. My day job is hands-on work in embedded systems, motion control and medical device process development, so I'm used to reading spec sheets skeptically and measuring things myself. That habit carries over to bikes. When I write about a wheelset, a drivetrain or a frame, I want to know what the numbers actually mean on the road or trail, what it costs per gram, and what you give up to get it.
 
 I'm based in Southern California and ride road, gravel and mountain bikes. Lately that means a [2026 SuperSix Evo with a 13-speed 1x drivetrain](/posts/cannondale-supersix-evo-2026-xplr-1x-build/), a [Cannondale Scalpel HT I converted into a drop bar gravel bike](/posts/mtb-to-gravel-garbaruk-10-52/), and a [Stumpjumper 15 Alloy trail build](/posts/stumpjumper-15-alloy-build/). I do my own builds and maintenance, and a lot of what's on this site comes straight out of my garage.
