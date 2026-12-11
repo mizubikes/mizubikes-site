@@ -5,7 +5,7 @@
 {{- $flag := "" -}}
 {{- if $it.lower }}{{ $flag = `<span class="dp-card-flag">▼ Lower again</span>` }}
 {{- else if $it.new }}{{ $flag = `<span class="dp-card-flag">● New today</span>` }}
-{{- else if $it.popular }}{{ $flag = `<span class="dp-card-flag dp-flag-gen">Current gen</span>` }}{{ end -}}
+{{- end -}}
 {{- $flag = $flag | safeHTML -}}
 <a class="dp-card" href="{{ $href }}"
    {{- if not $internal }} target="_blank" rel="{{ if $it.sponsored }}sponsored {{ end }}nofollow noopener"{{ end }}
