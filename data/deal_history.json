@@ -2371,6 +2371,11 @@
   "last": "2026-11-26",
   "low": 499.99
  },
+ "btd:gjari": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 262.0
+ },
  "btd:huhot": {
   "first": "2026-11-20",
   "last": "2026-11-30",
@@ -7872,15 +7877,92 @@
   "last": "2026-12-07",
   "low": 82.5
  },
+ "btd:snbhg": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.13,
+   "price": 21.75,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Titanium Cage Bolts (4 Pack)",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-titanium-cage-bolts-4-pack",
+   "variant": "",
+   "was": 25.0
+  },
+  "last": "2026-12-10",
+  "low": 21.75
+ },
+ "btd:snchi": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 73.0
+ },
+ "btd:snero": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "tires",
+   "pct": 0.257,
+   "price": 26.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Schradero Schrader Chuck",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-schradero-schrader-chuck",
+   "variant": "",
+   "was": 35.0
+  },
+  "last": "2026-12-10",
+  "low": 26.0
+ },
  "btd:sng1w": {
   "first": "2026-11-18",
   "last": "2026-11-30",
   "low": 30.0
  },
+ "btd:sngra": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.13,
+   "price": 65.25,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Gravelero Mini-Pump",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-gravelero-mini-pump",
+   "variant": "",
+   "was": 75.0
+  },
+  "last": "2026-12-10",
+  "low": 65.25
+ },
  "btd:snhfc": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
-  "low": 120.0
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.26,
+   "price": 111.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Hirobel Frame Clamp",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-hirobel-frame-clamp",
+   "variant": "",
+   "was": 150.0
+  },
+  "last": "2026-12-10",
+  "low": 111.0
+ },
+ "btd:snhv2": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 60.9
  },
  "btd:snhwm": {
   "first": "2026-11-18",
@@ -7894,13 +7976,44 @@
  },
  "btd:sniak": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 36.0
  },
  "btd:snian": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.25,
+   "price": 30.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Italian Army Knife Multitool - Nove",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-italian-army-knife-multitool-nove",
+   "variant": "",
+   "was": 40.0
+  },
+  "last": "2026-12-10",
   "low": 28.0
+ },
+ "btd:snimp": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.14,
+   "price": 85.14,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Impero Ultimate II Frame Pump",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-impero-ultimate-ii-frame-pump",
+   "variant": "",
+   "was": 99.0
+  },
+  "last": "2026-12-10",
+  "low": 85.14
  },
  "btd:snldu": {
   "first": "2026-11-18",
@@ -7925,9 +8038,14 @@
   "last": "2026-12-10",
   "low": 40.0
  },
+ "btd:snnhs": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 60.0
+ },
  "btd:snnjh": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 68.0
  },
  "btd:snnnh": {
@@ -7953,20 +8071,69 @@
   "last": "2026-12-10",
   "low": 109.0
  },
+ "btd:snppf": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.39,
+   "price": 131.15,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Pista Plus Floor Pump",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-pista-plus-floor-pump",
+   "variant": "",
+   "was": 215.0
+  },
+  "last": "2026-12-10",
+  "low": 131.15
+ },
  "btd:snprw": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 87.2
  },
  "btd:snsbc": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 24.0
  },
  "btd:snsbx": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.128,
+   "price": 109.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Bicycle Spa Box",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-bicycle-spa-box",
+   "variant": "",
+   "was": 125.0
+  },
+  "last": "2026-12-10",
   "low": 100.0
+ },
+ "btd:snsec": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.276,
+   "price": 21.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "EnduranceChip",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-endurancechip",
+   "variant": "",
+   "was": 29.0
+  },
+  "last": "2026-12-10",
+  "low": 21.0
  },
  "btd:snsga": {
   "first": "2026-11-18",
@@ -8004,6 +8171,24 @@
   "last": "2026-12-10",
   "low": 44.0
  },
+ "btd:snsph": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.13,
+   "price": 443.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "SuperPista Ultimate Floor Pump",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-superpista-ultimate-floor-pump_1",
+   "variant": "",
+   "was": 509.0
+  },
+  "last": "2026-12-10",
+  "low": 443.0
+ },
  "btd:snspu": {
   "first": "2026-12-10",
   "info": {
@@ -8022,14 +8207,29 @@
   "last": "2026-12-10",
   "low": 34.0
  },
+ "btd:snssc": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 21.0
+ },
  "btd:snstp": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 29.0
+ },
+ "btd:snstt": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 20.88
+ },
+ "btd:snstu": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 34.0
  },
  "btd:snstv": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 22.4
  },
  "btd:snsu1": {
@@ -8042,9 +8242,45 @@
   "last": "2026-11-30",
   "low": 20.0
  },
+ "btd:snter": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.258,
+   "price": 118.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Terra Floor Pump",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-terra-floor-pump",
+   "variant": "",
+   "was": 159.0
+  },
+  "last": "2026-12-10",
+  "low": 118.0
+ },
+ "btd:sntmp": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.13,
+   "price": 60.9,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Tattico Mini Pump",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-tattico-mini-pump",
+   "variant": "",
+   "was": 70.0
+  },
+  "last": "2026-12-10",
+  "low": 60.9
+ },
  "btd:snubw": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 20.0
  },
  "btd:snucs": {
@@ -8054,17 +8290,17 @@
  },
  "btd:snucw": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 24.0
  },
  "btd:snudh": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
-  "low": 79.2
+  "last": "2026-12-10",
+  "low": 73.0
  },
  "btd:snugs": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 36.0
  },
  "btd:snwsy": {
@@ -8087,7 +8323,7 @@
  },
  "btd:snygr": {
   "first": "2026-11-18",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 36.37
  },
  "btd:snzoe": {
@@ -8260,7 +8496,7 @@
  },
  "btd:tpf3z": {
   "first": "2026-11-25",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "low": 71.96
  },
  "btd:tpgun": {
@@ -9573,6 +9809,19 @@
  },
  "competitive-cyclist:CNE1WUD": {
   "first": "2026-12-09",
+  "info": {
+   "brand": "Cane Creek",
+   "category": "suspension",
+   "pct": 0.3,
+   "price": 769.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Helm MK II 29in Boost Coil Fork",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fcane-creek-helm-mk-ii-29in-boost-coil-fork",
+   "variant": "",
+   "was": 1099.99
+  },
   "last": "2026-12-10",
   "low": 769.99
  },
@@ -10301,6 +10550,19 @@
  },
  "competitive-cyclist:ENV2STR": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "ENVE",
+   "category": "wheels",
+   "pct": 0.3,
+   "price": 539.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "XC28 Carbon Wheel - Tubeless",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fenve-xc28-carbon-wheel-tubeless",
+   "variant": "",
+   "was": 770.0
+  },
   "last": "2026-12-10",
   "low": 539.0
  },
@@ -11992,6 +12254,19 @@
  },
  "competitive-cyclist:NIN1WZ5": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Industry Nine",
+   "category": "tires",
+   "pct": 0.439,
+   "price": 1441.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "65 Solix SL Excl Road Carbon Whlset+Vittoria Tire Bundle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Findustry-nine-65-solix-sl-excl-road-carbon-whlsetvittoria-tire-bundle",
+   "variant": "",
+   "was": 2568.98
+  },
   "last": "2026-12-10",
   "low": 1441.99
  },
@@ -15645,6 +15920,19 @@
  },
  "competitive-cyclist:SNZK1O3": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.198,
+   "price": 7499.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Bronson CC X0 AXS Transmission Carbon Wheel Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-bronson-cc-x0-axs-transmission-carbon-wheel-mountain-bike",
+   "variant": "",
+   "was": 9349.0
+  },
   "last": "2026-12-10",
   "low": 7499.0
  },
@@ -24868,6 +25156,39 @@
   "last": "2026-12-03",
   "low": 215.0
  },
+ "fanatik:7717555830830": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Deity",
+   "category": "cockpit",
+   "pct": 0.19,
+   "price": 85.0,
+   "sponsored": false,
+   "store": "fanatik",
+   "store_name": "Fanatik Bike Co",
+   "title": "Copperhead 35 - 42mm - Silver - Fanatik Outlet",
+   "url": "https://www.fanatikbike.com/products/deity-copperhead-35-42mm-silver-fanatik-outlet?variant=43055761883182",
+   "variant": "",
+   "was": 105.0
+  },
+  "last": "2026-12-10",
+  "low": 85.0
+ },
+ "fanatik:7717592301614": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 135.0
+ },
+ "fanatik:7717592989742": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 72.0
+ },
+ "fanatik:7717600231470": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 24.95
+ },
  "fanatik:7801762243": {
   "first": "2026-11-16",
   "info": {
@@ -28966,6 +29287,19 @@
  },
  "incycle:8633448202371": {
   "first": "2026-12-08",
+  "info": {
+   "brand": "Specialized",
+   "category": "bikes",
+   "pct": 0.2,
+   "price": 3759.99,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "Tarmac SL8 Comp - SRAM Rival AXS (2026)",
+   "url": "https://www.incycle.com/products/2026-specialized-tarmac-sl8-comp-sram-rival-axs?variant=45421239926915",
+   "variant": "Satin Carbon / White / 56",
+   "was": 4699.99
+  },
   "last": "2026-12-10",
   "low": 3759.99
  },
@@ -29049,7 +29383,7 @@
    "variant": "Gloss Silver Dust / Shadow Silver Dry Impasto / Photon Orange Tint Over Silver Dust / 54",
    "was": 3499.99
   },
-  "last": "2026-12-06",
+  "last": "2026-12-10",
   "low": 2799.99,
   "seed": true
  },
@@ -30030,6 +30364,11 @@
   "last": "2026-12-10",
   "low": 64.95
  },
+ "mikes-bikes:2089298100291": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 99.95
+ },
  "mikes-bikes:2089323495491": {
   "first": "2026-11-16",
   "last": "2026-12-10",
@@ -30945,7 +31284,7 @@
  },
  "mikes-bikes:6737889034309": {
   "first": "2026-11-16",
-  "last": "2026-12-02",
+  "last": "2026-12-10",
   "low": 199.77
  },
  "mikes-bikes:6737904435269": {
@@ -33237,8 +33576,8 @@
    "store": "mikes-bikes",
    "store_name": "Mike's Bikes",
    "title": "Shuttle LT Ride 70/90 Eagle Transmission",
-   "url": "https://mikesbikes.com/products/pivot-shuttle-lt-ride-70-90-eagle-transmission-2027?variant=44559824748613",
-   "variant": "Stone Cold White / Small",
+   "url": "https://mikesbikes.com/products/pivot-shuttle-lt-ride-70-90-eagle-transmission-2027?variant=44559824977989",
+   "variant": "Black Royal Purple / X-Large",
    "was": 8999.0
   },
   "last": "2026-12-10",
@@ -33651,6 +33990,11 @@
   "last": "2026-12-10",
   "low": 40.0
  },
+ "obed:7001237094575": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 49.0
+ },
  "obed:7201650475183": {
   "first": "2026-11-19",
   "last": "2026-12-10",
@@ -34062,7 +34406,7 @@
  },
  "pearl-izumi:14718606344557": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 76.5
  },
  "pearl-izumi:14722447343981": {
@@ -35884,7 +36228,7 @@
  },
  "planet-cyclery:8042858971308": {
   "first": "2026-11-16",
-  "last": "2026-11-29",
+  "last": "2026-12-10",
   "low": 23.99,
   "seed": true
  },
@@ -38605,7 +38949,7 @@
  },
  "planet-cyclery:8043649663148": {
   "first": "2026-11-16",
-  "last": "2026-12-05",
+  "last": "2026-12-10",
   "low": 21.99,
   "seed": true
  },
@@ -42920,7 +43264,7 @@
  },
  "planet-cyclery:8044311707820": {
   "first": "2026-11-16",
-  "last": "2026-11-25",
+  "last": "2026-12-10",
   "low": 259.99
  },
  "planet-cyclery:8044311904428": {
@@ -43889,7 +44233,7 @@
  },
  "planet-cyclery:8044426756268": {
   "first": "2026-11-16",
-  "last": "2026-11-30",
+  "last": "2026-12-10",
   "low": 29.99,
   "seed": true
  },
@@ -45703,6 +46047,11 @@
   "first": "2026-11-20",
   "last": "2026-12-10",
   "low": 69.95
+ },
+ "planet-cyclery:8044628574380": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 43.99
  },
  "planet-cyclery:8044629131436": {
   "first": "2026-11-16",
@@ -51402,7 +51751,7 @@
  "sierra-bicycle-supply:15460673192184": {
   "first": "2026-11-16",
   "last": "2026-12-10",
-  "low": 3099.99
+  "low": 2999.99
  },
  "sierra-bicycle-supply:15464013431032": {
   "first": "2026-11-23",
@@ -54543,24 +54892,60 @@
   "last": "2026-12-04",
   "low": 279.99
  },
+ "silca:1094677252": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.256,
+   "price": 93.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "HX-ONE Home Essential kit",
+   "url": "https://silca.cc/products/hx-one-home-and-travel-essentials?variant=4137882884",
+   "variant": "",
+   "was": 125.0
+  },
+  "last": "2026-12-10",
+  "low": 93.0
+ },
  "silca:1333035663458": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 44.0
+ },
+ "silca:14615401562483": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 78.0
  },
  "silca:14875465974131": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "info": {
+   "brand": "Silca",
+   "category": "tires",
+   "pct": 0.262,
+   "price": 31.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Ultimate Tubeless Sealant",
+   "url": "https://silca.cc/products/ultimate-tubeless-sealant?variant=51983936782707",
+   "variant": "1L",
+   "was": 42.0
+  },
+  "last": "2026-12-10",
   "low": 28.0
  },
  "silca:15062715957619": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 103.0
  },
  "silca:15103580897651": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 100.0
  },
  "silca:15124732871027": {
@@ -54570,7 +54955,7 @@
  },
  "silca:15148652953971": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 20.0
  },
  "silca:1523671748": {
@@ -54578,8 +54963,8 @@
   "info": {
    "brand": "Silca",
    "category": "tools",
-   "pct": 0.253,
-   "price": 74.0,
+   "pct": 0.263,
+   "price": 73.0,
    "sponsored": false,
    "store": "silca",
    "store_name": "Silca",
@@ -54593,22 +54978,35 @@
  },
  "silca:15239094075763": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.143,
+   "price": 24.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Ultimate Tubeless Valves",
+   "url": "https://silca.cc/products/tubeless-valves?variant=62340472504691",
+   "variant": "50mm",
+   "was": 28.0
+  },
+  "last": "2026-12-10",
   "low": 22.0
  },
  "silca:182198566940": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 20.0
  },
  "silca:2111719833698": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
-  "low": 120.0
+  "last": "2026-12-10",
+  "low": 111.0
  },
  "silca:2133495939170": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 30.0
  },
  "silca:2211984670818": {
@@ -54618,47 +55016,73 @@
  },
  "silca:341328105": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 56.0
  },
  "silca:4353359675490": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:4374539012": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 52.0
  },
  "silca:4398636925026": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.267,
+   "price": 33.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Super Secret Chain Lube",
+   "url": "https://silca.cc/products/silca-super-secret-chain-lube?variant=31536317497442",
+   "variant": "8oz (240ml) Drip Bottle",
+   "was": 45.0
+  },
+  "last": "2026-12-10",
   "low": 29.0
  },
  "silca:4429318148": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 407.0
  },
  "silca:4450589081698": {
   "first": "2026-11-27",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:4454525993058": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
-  "low": 32.0
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.25,
+   "price": 30.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Secret Chain Blend - Hot Melt Wax",
+   "url": "https://silca.cc/products/secret-chain-wax-blend?variant=39433348677730",
+   "variant": "",
+   "was": 40.0
+  },
+  "last": "2026-12-10",
+  "low": 30.0
  },
  "silca:4509216866402": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:4512691978338": {
   "first": "2026-11-16",
-  "last": "2026-11-17",
+  "last": "2026-12-10",
   "low": 30.0
  },
  "silca:4520115798114": {
@@ -54671,8 +55095,8 @@
   "info": {
    "brand": "Silca",
    "category": "tools",
-   "pct": 0.253,
-   "price": 74.0,
+   "pct": 0.263,
+   "price": 73.0,
    "sponsored": false,
    "store": "silca",
    "store_name": "Silca",
@@ -54682,66 +55106,92 @@
    "was": 99.0
   },
   "last": "2026-12-10",
-  "low": 74.0
+  "low": 73.0
  },
  "silca:6552734105698": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 28.0
  },
  "silca:6560630440034": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.129,
+   "price": 61.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "SICURO Titanium Bottle Cage - V2",
+   "url": "https://silca.cc/products/sicuro-titanium-bottle-cage-v2?variant=39327060066402",
+   "variant": "",
+   "was": 70.0
+  },
+  "last": "2026-12-10",
   "low": 56.0
  },
  "silca:6598145015906": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.133,
+   "price": 26.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Titanium Cage Bolts (pack of 4)",
+   "url": "https://silca.cc/products/titanium-cage-bolts?variant=39476782923874",
+   "variant": "Black Cerakote",
+   "was": 30.0
+  },
+  "last": "2026-12-10",
   "low": 20.0
  },
  "silca:6598959693922": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 68.0
  },
  "silca:6599862419554": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6599862452322": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6603029610594": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 68.0
  },
  "silca:6609478844514": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 68.0
  },
  "silca:6609499881570": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 68.0
  },
  "silca:6609499947106": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 68.0
  },
  "silca:6613802582114": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 44.0
  },
  "silca:6621711237218": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 24.0
  },
  "silca:6667127849058": {
@@ -54764,17 +55214,17 @@
  },
  "silca:6696245756002": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6696258338914": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6696258797666": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6696259485794": {
@@ -54784,17 +55234,17 @@
  },
  "silca:6696272330850": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6696278163554": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6696278360162": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6696278982754": {
@@ -54822,47 +55272,78 @@
  },
  "silca:6709071478882": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 24.0
  },
  "silca:6709071609954": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 20.0
  },
  "silca:6709071839330": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 36.0
  },
  "silca:6709072134242": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 24.0
+ },
+ "silca:6713853771874": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "apparel",
+   "pct": 0.267,
+   "price": 22.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Gravel Wool Sock",
+   "url": "https://silca.cc/products/gravel-wool-sock?variant=40546179580002",
+   "variant": "S 35-37 / White",
+   "was": 30.0
+  },
+  "last": "2026-12-10",
+  "low": 22.0
  },
  "silca:6721975353442": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6752764919906": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 60.0
  },
  "silca:6773823406178": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
-  "low": 127.0
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.258,
+   "price": 118.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Terra Floor Pump",
+   "url": "https://silca.cc/products/terra-floor-pump?variant=40026353205346",
+   "variant": "",
+   "was": 159.0
+  },
+  "last": "2026-12-10",
+  "low": 118.0
  },
  "silca:6783057789026": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 100.0
  },
  "silca:6804302397538": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 21.0
  },
  "silca:6814230675554": {
@@ -54882,6 +55363,24 @@
   },
   "last": "2026-12-10",
   "low": 29.0
+ },
+ "silca:6820153852002": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "apparel",
+   "pct": 0.267,
+   "price": 22.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Aero Socks - Tall",
+   "url": "https://silca.cc/products/aero-socks-tall?variant=62880787071347",
+   "variant": "S 35-37 / White w/Logo",
+   "was": 30.0
+  },
+  "last": "2026-12-10",
+  "low": 22.0
  },
  "silca:6837740929122": {
   "first": "2026-11-17",
@@ -54903,91 +55402,166 @@
  },
  "silca:6851559555170": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 68.0
  },
  "silca:6851942940770": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.12,
+   "price": 22.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "CRUD CLOTH - 7 PACK",
+   "url": "https://silca.cc/products/crud-cloth-pack?variant=40282833682530",
+   "variant": "Uncented - 7 Pack",
+   "was": 25.0
+  },
+  "last": "2026-12-10",
   "low": 20.0
  },
  "silca:6867778699362": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 29.0
  },
  "silca:6894963458146": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 51.0
  },
  "silca:6894965981282": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 51.0
  },
  "silca:6894994554978": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 51.0
  },
  "silca:6894997405794": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 51.0
  },
  "silca:6894997536866": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 51.0
  },
  "silca:6894997995618": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 51.0
  },
  "silca:6894998224994": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 51.0
  },
  "silca:6894998323298": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 51.0
  },
  "silca:6894998618210": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
-  "low": 79.0
+  "last": "2026-12-10",
+  "low": 73.0
+ },
+ "silca:6986515415138": {
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "low": 21.0
  },
  "silca:6986519281762": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 69.0
  },
  "silca:6989023445090": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.26,
+   "price": 74.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Chain Waxing System - UK Plug",
+   "url": "https://silca.cc/products/chain-waxing-system-2?variant=40743763705954",
+   "variant": "",
+   "was": 99.99
+  },
+  "last": "2026-12-10",
   "low": 69.0
  },
  "silca:6990722269282": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.387,
+   "price": 98.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Grinta Roll Top Bag",
+   "url": "https://silca.cc/products/grinta-roll-top-bag?variant=40749854916706",
+   "variant": "",
+   "was": 160.0
+  },
+  "last": "2026-12-10",
   "low": 40.0
  },
  "silca:6990726725730": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "info": {
+   "brand": "Silca",
+   "category": "cockpit",
+   "pct": 0.389,
+   "price": 58.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Grinta Handlebar Bag",
+   "url": "https://silca.cc/products/grinta-handlebar-bag?variant=40749869858914",
+   "variant": "",
+   "was": 95.0
+  },
+  "last": "2026-12-10",
   "low": 24.0
+ },
+ "silca:7209823993954": {
+  "first": "2026-12-10",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.276,
+   "price": 21.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Wax Additives",
+   "url": "https://silca.cc/products/performance-chips?variant=41380417437794",
+   "variant": "SpeedChip",
+   "was": 29.0
+  },
+  "last": "2026-12-10",
+  "low": 21.0
  },
  "silca:772515201122": {
   "first": "2026-11-17",
   "info": {
    "brand": "Silca",
    "category": "tools",
-   "pct": 0.248,
-   "price": 124.0,
+   "pct": 0.388,
+   "price": 101.0,
    "sponsored": false,
    "store": "silca",
    "store_name": "Silca",
@@ -55001,12 +55575,12 @@
  },
  "silca:7747353864": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 36.0
  },
  "silca:7751074760": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 60.0
  },
  "silca:7772917448": {
@@ -55029,7 +55603,7 @@
  },
  "silca:882028228": {
   "first": "2026-11-17",
-  "last": "2026-12-01",
+  "last": "2026-12-10",
   "low": 52.0
  },
  "specialized:1000097790": {
@@ -59245,7 +59819,7 @@
  },
  "the-lost-co:9025852604614": {
   "first": "2026-11-16",
-  "last": "2026-11-25",
+  "last": "2026-12-10",
   "low": 26.99,
   "seed": true
  },
