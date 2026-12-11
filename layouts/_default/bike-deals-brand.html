@@ -56,7 +56,6 @@
   <p class="fp-blurb">Today's bike deals, sorted by brand. Counts update every morning when the deal finder checks {{ len (where ($d.stores | default slice) "ok" true) }} US bike shops for real discounts off list price.</p>
   {{- end }}
 
-  {{ partial "deals/brand-browse.html" (dict "byBrand" $byBrand "current" $slug) }}
   </div>
 </article>
 {{- end }}

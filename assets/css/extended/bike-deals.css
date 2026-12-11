@@ -544,3 +544,12 @@ a.dp-amz-card:hover { border-color: #1B8FAB; }
 .dp-promo-store .dp-promo-list li { font-size: 14px; }
 .dp-promo-store .dp-promo-list a { color: #1B8FAB; font-weight: 600; }
 .dp-ride-on .dp-promos { display: none; }
+
+/* Bottom category links: one wrapped row of small pills, no counts */
+.dp-browse--compact { margin-top: 32px; padding-top: 16px; }
+.post-content .dp-browse--compact .dp-browse-title { font-size: 15px; margin-bottom: 8px; color: var(--secondary); }
+.dp-browse--compact ul, .dp-browse--compact ul { display: flex; flex-wrap: wrap; gap: 6px; grid-template-columns: none; }
+.dp-browse--compact li { font-size: 14px; }
+.post-content .dp-browse--compact a { display: inline-block; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; box-shadow: none; color: var(--primary); }
+.post-content .dp-browse--compact a:hover { border-color: #1B8FAB; color: #1B8FAB; }
+@media (max-width: 640px) { .dp-browse--compact ul { grid-template-columns: none; } }
