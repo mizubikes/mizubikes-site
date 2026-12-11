@@ -63,6 +63,8 @@ Shimano's mechanical groups work with any frame that takes a regular derailleur 
 
 ## Key Takeaways
 
+Already set on SRAM and stuck between the two Transmission tiers? See [SRAM Eagle 70 vs Eagle 90 Transmission: is the upgrade worth it](/posts/sram-eagle-70-vs-eagle-90-transmission-worth-it/). For the head-to-head with Shimano's Di2 option, see [SRAM Eagle 90 vs Shimano XT M8200](/posts/sram-eagle-90-vs-shimano-xt/).
+
 ### Best Value Drivetrain
 
 The **Shimano SLX M7100** stands out for riders who want modern 12-speed shifting, solid weight savings and reliable performance at a low cost. It's about 430g lighter than Eagle 70 for about $100 less, and it fits any frame.

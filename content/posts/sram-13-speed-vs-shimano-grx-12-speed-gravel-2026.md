@@ -73,7 +73,7 @@ Treat these as tendencies. Both brands brake well enough that lever reach and ha
 
 ## Will Shimano go 13-speed?
 
-There's chatter about it. One Italian site is speculating about a 13-speed GRX, but it says Shimano hasn't released official dates or confirmation. That's a rumor, so I wouldn't hold off a purchase for it. If you're buying now, the question is which of today's systems fits your bike and budget. If you can wait and ride your current setup, waiting costs nothing.
+There's chatter about it. One Italian site is speculating about a 13-speed GRX, but it says Shimano hasn't released official dates or confirmation. I'm tracking the leaks and what's actually confirmed in [Shimano GRX 13-Speed: Is It Out Yet?](/posts/shimano-grx-13-speed/) That's a rumor, so I wouldn't hold off a purchase for it. If you're buying now, the question is which of today's systems fits your bike and budget. If you can wait and ride your current setup, waiting costs nothing.
 
 ## Which one I'd buy
 
