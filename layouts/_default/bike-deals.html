@@ -331,6 +331,8 @@
     }
 
     function render() {
+      /* the store-sales box is general; hide it while a Ride filter is on */
+      document.documentElement.classList.toggle('dp-ride-on', !!state.ride);
       tabs.forEach(function (t) { t.setAttribute('aria-pressed', t.dataset.cat === state.cat ? 'true' : 'false'); });
       var onFront = state.cat === 'best' && front && front.children.length > 0;
       if (front) front.hidden = !onFront;

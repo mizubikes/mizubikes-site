@@ -529,3 +529,18 @@ a.dp-amz-card:hover { border-color: #1B8FAB; }
 .dp-promo-line a:hover { text-decoration: underline; }
 .dp-promo-sep { color: var(--secondary); margin: 0 8px; }
 .dp-promo-label { color: var(--secondary); margin-right: 6px; }
+
+/* Store sales: one compact line per store, the rest behind "+N more" */
+.dp-promos { padding: 8px 12px; margin: 0 0 14px; }
+.dp-promo-store + .dp-promo-store { margin-top: 6px; padding-top: 6px; }
+.dp-promo-store summary { list-style: none; cursor: pointer; font-size: 15px; line-height: 1.45; }
+.dp-promo-store summary::-webkit-details-marker { display: none; }
+.dp-promo-store summary .dp-promo-name { display: block; font-size: 11px; margin: 0 0 1px; }
+.dp-promo-store summary a { color: #1B8FAB; font-weight: 600; text-decoration: none; box-shadow: none; }
+.dp-promo-more { color: var(--secondary); font-size: 13px; margin-left: 6px; white-space: nowrap; }
+.dp-promo-more::after { content: " ▾"; }
+.dp-promo-store[open] .dp-promo-more::after { content: " ▴"; }
+.dp-promo-store .dp-promo-list { margin: 6px 0 2px; gap: 4px; }
+.dp-promo-store .dp-promo-list li { font-size: 14px; }
+.dp-promo-store .dp-promo-list a { color: #1B8FAB; font-weight: 600; }
+.dp-ride-on .dp-promos { display: none; }
