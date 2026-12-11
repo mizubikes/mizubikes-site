@@ -21,10 +21,10 @@
 {{- if ge (len $popular) 3 }}{{ $popular = first (mul (div (len $popular) 3) 3) $popular }}{{ end }}
 {{- range $popular }}{{ $shown = $shown | append . }}{{ end }}
 {{- $sections := slice
-    (dict "title" "Latest from the Workshop" "more" "/categories/bike-builds/" "cats" (slice "Bike Repair" "Bike Builds"))
-    (dict "title" "Latest Gravel" "more" "/categories/gravel/" "cats" (slice "Gravel"))
-    (dict "title" "Latest Road" "more" "/categories/road/" "cats" (slice "Road"))
-    (dict "title" "Latest Mountain" "more" "/categories/mountain/" "cats" (slice "Mountain")) }}
+    (dict "title" "Latest from the Workshop" "more" "/bike-building/" "cats" (slice "Bike Repair" "Bike Builds"))
+    (dict "title" "Latest Gravel" "more" "/gravel-bikes/" "cats" (slice "Gravel"))
+    (dict "title" "Latest Road" "more" "/road-bikes/" "cats" (slice "Road"))
+    (dict "title" "Latest Mountain" "more" "/mountain-bikes/" "cats" (slice "Mountain")) }}
 {{- $built := slice }}
 {{- range $sections }}
   {{- $cats := .cats }}

@@ -69,15 +69,15 @@ menu:
   main:
     - identifier: menu-road
       name: Road
-      url: /categories/road/
+      url: /road-bikes/
       weight: 1
     - identifier: menu-mountain
       name: Mountain
-      url: /categories/mountain/
+      url: /mountain-bikes/
       weight: 2
     - identifier: menu-gravel
       name: Gravel
-      url: /categories/gravel/
+      url: /gravel-bikes/
       weight: 3
     - identifier: menu-ebike
       name: E-Bike
