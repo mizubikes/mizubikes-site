@@ -231,17 +231,17 @@
     {{- end }}
 
     {{- if and (not $catKey) $allCats }}
-    <nav class="dp-browse" aria-label="Browse deals by category">
-      <h2 class="dp-browse-title">Browse deals by category</h2>
+    <nav class="dp-browse dp-browse--compact" aria-label="Browse deals by category">
+      <h2 class="dp-browse-title">More categories</h2>
       <ul>
         {{- range $allCats }}
-        <li><a href="/bike-deals/{{ .key }}/">{{ .title }}</a> <span>{{ .main_total | default (len .items) }}</span></li>
+        <li><a href="/bike-deals/{{ .key }}/">{{ .title }}</a></li>
         {{- end }}
       </ul>
     </nav>
     {{- end }}
 
-    {{ partial "deals/brand-browse.html" (dict) }}
+    {{- /* brands: the chips at the top of the page cover them (with "All brands") */ -}}
 
     </div>{{/* #dp-main */}}
 
