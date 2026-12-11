@@ -21,10 +21,10 @@
 {{- if ge (len $popular) 3 }}{{ $popular = first (mul (div (len $popular) 3) 3) $popular }}{{ end }}
 {{- range $popular }}{{ $shown = $shown | append . }}{{ end }}
 {{- $sections := slice
-    (dict "title" "Latest from the Workshop" "more" "/categories/bike-builds/" "cats" (slice "Bike Repair" "Bike Builds"))
-    (dict "title" "Latest Gravel" "more" "/categories/gravel/" "cats" (slice "Gravel"))
-    (dict "title" "Latest Road" "more" "/categories/road/" "cats" (slice "Road"))
-    (dict "title" "Latest Mountain" "more" "/categories/mountain/" "cats" (slice "Mountain")) }}
+    (dict "title" "Latest from the Workshop" "more" "/bike-building/" "cats" (slice "Bike Repair" "Bike Builds"))
+    (dict "title" "Latest Gravel" "more" "/gravel-bikes/" "cats" (slice "Gravel"))
+    (dict "title" "Latest Road" "more" "/road-bikes/" "cats" (slice "Road"))
+    (dict "title" "Latest Mountain" "more" "/mountain-bikes/" "cats" (slice "Mountain")) }}
 {{- $built := slice }}
 {{- range $sections }}
   {{- $cats := .cats }}
@@ -36,57 +36,7 @@
   {{- $built = $built | append (dict "title" .title "more" .more "pages" $picks) }}
 {{- end }}
 
-{{- if $featured }}
-<div class="mb-hero">
-  <a href="{{ $featured.RelPermalink }}" class="mb-hero-main{{ if not $featured.Params.cover.image }} mb-hero-main--noimg{{ end }}">
-    {{- with $featured.Params.cover.image }}
-    <img src="{{ . }}" alt="{{ $featured.Title }}" loading="eager" fetchpriority="high">
-    {{- end }}
-    <div class="mb-hero-overlay">
-      <div class="mb-hero-cat">{{ partial "cat-badge.html" $featured }}</div>
-      <h1 class="mb-hero-title">{{ $featured.Title | safeHTML }}</h1>
-      <div class="mb-hero-meta">{{ $featured.Date.Format "Jan 2, 2006" }}</div>
-    </div>
-  </a>
-
-  <div class="mb-hero-sidebar">
-    {{- range $secondary }}
-    {{- $p := . }}
-    <a href="{{ .RelPermalink }}" class="mb-side-card">
-      {{- with .Params.cover.image }}
-      <img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy">
-      {{- end }}
-      <div class="mb-side-info">
-        <div class="mb-cat">{{ partial "cat-badge.html" . }}</div>
-        <div class="mb-side-title">{{ .Title | safeHTML }}</div>
-        <div class="mb-side-date">{{ .Date.Format "Jan 2, 2006" }}</div>
-      </div>
-    </a>
-    {{- end }}
-  </div>
-</div>
-{{- end }}
-
-{{- if $secondary }}
-<div class="mb-mobile-latest">
-  <div class="mb-section-header">
-    <span class="mb-section-title">Latest Posts</span>
-  </div>
-  {{- range $secondary }}
-  {{- $p := . }}
-  <a href="{{ .RelPermalink }}" class="mb-mobile-card">
-    {{- with .Params.cover.image }}
-    <img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy">
-    {{- end }}
-    <div class="mb-mobile-card-info">
-      <div class="mb-cat">{{ partial "cat-badge.html" . }}</div>
-      <div class="mb-side-title">{{ .Title | safeHTML }}</div>
-      <div class="mb-side-date">{{ .Date.Format "Jan 2, 2006" }}</div>
-    </div>
-  </a>
-  {{- end }}
-</div>
-{{- end }}
+{{- partial "home-hero.html" (dict "featured" $featured "secondary" $secondary "heading" "h1") }}
 
 {{- partial "deals/home-strip.html" . }}
 

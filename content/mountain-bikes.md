@@ -2,6 +2,7 @@
 title: "Mountain Bike Guides"
 description: "Every Mizubikes mountain bike guide in one place: XC bikes, Flight Attendant, trail bike builds, Shimano and SRAM drivetrains and eMTBs."
 layout: hub
+hub_disc: mountain     # which tagged deals show on this page
 url: /mountain-bikes/
 hub_category: Mountain
 ShowReadingTime: false

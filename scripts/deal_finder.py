@@ -36,6 +36,8 @@ from zoneinfo import ZoneInfo
 import requests
 import yaml
 
+from discipline import ORDER as DISCIPLINES, classify as discipline_of
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STORES = ROOT / "data" / "deal_stores.yaml"
 DEALS = ROOT / "data" / "deals.json"
@@ -1020,6 +1022,8 @@ def scan_store(store: dict, cfg: dict, brands: "SiteBrands", seen: dict) -> tupl
             "pct": round(pct, 3),
             "save": round(was - price, 2),
             "category": category,
+            # road / gravel / mountain; can be more than one, empty = fits any bike
+            "disc": discipline_of(title, category, vtitle, p.get("product_type") or ""),
             "amazon": amazon_link(brand, title, tag)
                       if tag and category not in (cfg.get("amazon_skip") or []) else "",
             "url": href,
@@ -1036,11 +1040,11 @@ def scan_store(store: dict, cfg: dict, brands: "SiteBrands", seen: dict) -> tupl
 
 
 def pick(pool: list[dict], limit: int, per_store: int, per_category: int | None = None,
-         per_family: int = 1):
-    """Top `limit` by score, capped per store, per category and per model
-    family so one shop, category or product line can't dominate."""
+         per_family: int = 1, key=None):
+    """Top `limit` by score (or by `key`), capped per store, per category and
+    per model family so one shop, category or product line can't dominate."""
     out, by_store, by_cat, by_fam = [], {}, {}, {}
-    for it in sorted(pool, key=lambda x: x.get("rot") or score(x), reverse=True):
+    for it in sorted(pool, key=key or (lambda x: x.get("rot") or score(x)), reverse=True):
         fam = family(it)
         if by_store.get(it["store"], 0) >= per_store:
             continue
@@ -1248,12 +1252,33 @@ def main() -> int:
     ended = ended[:ENDED_MAX]
     top = mix_brands(pick(shown, int(cfg["top_count"]), per_store=3, per_category=2))
 
+    # best deals for each riding discipline, for the Road / Gravel / Mountain
+    # hub pages: from every main-list deal tagged with it, at most two per
+    # store and per category so a page isn't all tires or all one shop
+    # Gear tagged for one discipline only (a gravel tire, a Crux) ranks ahead
+    # of gear shared with another (a Rival AXS crank), and the first pass
+    # takes one per category so the strip mixes bikes, wheels, tires and parts.
+    def disc_rank(it):
+        return (it.get("rot") or score(it)) * (1.0 if len(it.get("disc") or []) == 1 else 0.55)
+
+    by_disc = {}
+    n_disc = int(cfg.get("disc_count", 6))
+    for disc in DISCIPLINES:
+        cand = [it for it in main_pool if disc in (it.get("disc") or [])]
+        rows = pick(cand, n_disc, per_store=2, per_category=1, key=disc_rank)
+        if len(rows) < n_disc:
+            have = {it["key"] for it in rows}
+            rows += pick([it for it in cand if it["key"] not in have], n_disc - len(rows),
+                         per_store=2, per_category=1, key=disc_rank)
+        by_disc[disc] = {"total": len(cand), "items": mix_brands(rows)}
+
     out = {
         "updated": now.astimezone(ZoneInfo("America/Los_Angeles")).isoformat(),
         "min_discount_pct": round(cfg["min_discount"] * 100),
         "total_found": len(pool),
         "stores": status,
         "top": top,
+        "by_disc": by_disc,
         "categories": categories,
         "ended": ended,
     }
@@ -1269,6 +1294,10 @@ def main() -> int:
     if args.dry_run:
         for it in top:
             print(f"  {it['pct']*100:4.0f}%  ${it['price']:>8.2f}  {it['store_name']}: {it['title']}")
+        for disc, v in by_disc.items():
+            print(f"  [{disc}] {v['total']} tagged")
+            for it in v["items"]:
+                print(f"      {it['pct']*100:3.0f}%  ${it['price']:>8.2f}  {it.get('name') or it['title']}")
         for c in categories:
             print(f"  [{c['key']}] {c['total']} found")
             for it in c["items"][:5]:
@@ -1283,7 +1312,7 @@ def main() -> int:
     rows = [[it.get("name") or it["title"], it["brand"], it["variant"], it["store_name"], it["price"], it["was"],
              round(it["pct"] * 100), it["category"], it["url"], it.get("amazon", ""),
              1 if it.get("sponsored") else 0, it.get("image", ""),
-             " · ".join(it.get("sizes") or [])]
+             " · ".join(it.get("sizes") or []), ",".join(it.get("disc") or [])]
             for it in sorted(pool, key=score, reverse=True)]
     ALL.parent.mkdir(parents=True, exist_ok=True)
     ALL.write_text(json.dumps({"updated": out["updated"], "cats": dict(CATEGORIES), "items": rows},

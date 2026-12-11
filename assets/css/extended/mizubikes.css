@@ -717,3 +717,14 @@ p.mb-author-text a:hover { color: #1B8FAB; }
   .post-single .mb-post-deals,
   .post-single .mb-related { max-width: 780px; margin-left: auto; margin-right: auto; }
 }
+
+/* ---------- Discipline hubs (/gravel-bikes/ etc.): homepage-style layout ---------- */
+.mb-hub-head { margin: 0.25rem 0 1.25rem; }
+.mb-hub-title { font-size: 32px; font-weight: 700; line-height: 1.2; margin: 0 0 0.35rem; }
+.mb-hub-desc { font-size: 15px; color: var(--secondary); margin: 0; max-width: 820px; }
+.mb-hub-intro { font-size: 16px; color: var(--secondary); margin: 0 0 2rem; max-width: 820px; }
+.mb-hub-intro p { margin: 0; }
+.mb-hub-intro a { color: #1B8FAB; box-shadow: none; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 768px) {
+  .mb-hub-title { font-size: 26px; }
+}

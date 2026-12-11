@@ -1,0 +1,26 @@
+{{- /* Hub page strip: today's best deals tagged for one discipline (road,
+       gravel or mountain), picked by the deal finder into deals.json "by_disc".
+       Arg: the discipline key. Hidden until the daily run has tagged deals. */ -}}
+{{- $disc := . -}}
+{{- $d := site.Data.deals | default dict -}}
+{{- $set := index ($d.by_disc | default dict) $disc | default dict -}}
+{{- $picks := $set.items | default slice -}}
+{{- if ge (len $picks) 3 }}
+{{- $picks = first 3 $picks -}}{{/* one row, like the homepage strip */}}
+{{- $titles := dict -}}
+{{- range $d.categories }}{{ $titles = merge $titles (dict .key .title) }}{{ end -}}
+<div class="mb-section fp dp dp-home">
+  <div class="mb-section-header">
+    <span class="mb-section-title">Best {{ title $disc }} Deals Today</span>
+  </div>
+  <div class="dp-grid dp-row">
+    {{- range $picks }}
+    {{ partial "deals/card.html" (dict "it" . "cat" (index $titles .category)) }}
+    {{- end }}
+  </div>
+  <div class="dp-home-more">
+    <a class="dp-home-btn" href="/bike-deals/?ride={{ $disc }}">See more {{ lower $disc }} deals &rarr;</a>
+    <span class="dp-home-foot">Bikes, frames, parts and gear picked for {{ lower $disc }} riding · checked every morning{{ with $d.updated }} · last run {{ time.Format "Jan 2" . }}{{ end }}</span>
+  </div>
+</div>
+{{- end }}

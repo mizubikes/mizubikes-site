@@ -1,30 +1,57 @@
 {{- define "main" }}
-{{- /* Topic hub: curated groups of posts (front matter `groups`: title, intro,
-       posts = list of URL slugs), then every other post in `hub_category`. */ -}}
+{{- /* Topic hub, laid out like the homepage but for one discipline:
+       title, hero + latest posts from `hub_category`, then the curated groups
+       (front matter `groups`: title, intro, posts = list of URL slugs), the
+       YouTube band, and every remaining post in `hub_category`. */ -}}
 {{- $posts := where site.RegularPages "Type" "posts" -}}
 {{- $bySlug := dict -}}
 {{- range $posts }}{{ $bySlug = merge $bySlug (dict (path.Base (strings.TrimSuffix "/" .RelPermalink)) .) }}{{ end -}}
+{{- $cat := .Params.hub_category -}}
+{{- $inCat := slice -}}
+{{- with $cat }}{{ range $posts.ByDate.Reverse }}{{ if in (.Params.categories | default slice) $cat }}{{ $inCat = $inCat | append . }}{{ end }}{{ end }}{{ end -}}
+{{- $featured := index $inCat 0 -}}
+{{- $secondary := slice -}}
+{{- if gt (len $inCat) 1 }}{{ $secondary = after 1 $inCat | first 4 }}{{ end -}}
 {{- $used := slice -}}
-<article class="post-single">
-  <header class="mb-cat-banner mb-cat-banner--plain">
-    <div class="mb-cat-banner-overlay">
-      <div class="mb-cat-banner-kicker">Start here</div>
-      <h1 class="mb-cat-banner-title">{{ .Title }}</h1>
-      {{- with .Description }}<p class="mb-cat-banner-desc">{{ . }}</p>{{ end }}
-    </div>
-  </header>
-  <div class="post-content">{{ .Content }}</div>
-  {{- range .Params.groups }}
-    {{- $pages := slice -}}
-    {{- range .posts }}{{ with index $bySlug . }}{{ $pages = $pages | append . }}{{ $used = $used | append . }}{{ end }}{{ end -}}
-    {{- if $pages }}
-    {{ partial "home-section.html" (dict "title" .title "more" "" "pages" $pages "intro" .intro) }}
-    {{- end }}
+{{- with $featured }}{{ $used = $used | append . }}{{ end -}}
+{{- range $secondary }}{{ $used = $used | append . }}{{ end -}}
+{{- $latestTitle := cond (ne $cat nil) (printf "Latest %s" $cat) "Latest Posts" -}}
+
+<header class="mb-hub-head">
+  <h1 class="mb-hub-title">{{ .Title }}</h1>
+  {{- with .Description }}<p class="mb-hub-desc">{{ . }}</p>{{ end }}
+</header>
+
+{{- partial "home-hero.html" (dict "featured" $featured "secondary" $secondary "heading" "h2" "latestTitle" $latestTitle) }}
+
+{{- with .Content }}<div class="mb-hub-intro">{{ . }}</div>{{ end }}
+
+{{- with .Params.hub_disc }}{{ partial "deals/disc-strip.html" . }}{{ end }}
+
+{{- $groups := .Params.groups | default slice -}}
+{{- range $i, $g := $groups }}
+  {{- $pages := slice -}}
+  {{- range $g.posts }}{{ with index $bySlug . }}{{ $pages = $pages | append . }}{{ $used = $used | append . }}{{ end }}{{ end -}}
+  {{- if $pages }}
+  {{ partial "home-section.html" (dict "title" $g.title "more" "" "pages" $pages "intro" $g.intro) }}
   {{- end }}
-  {{- with .Params.hub_category }}
-  {{- $rest := slice -}}
-  {{- range $posts.ByDate.Reverse }}{{ if and (in (.Params.categories | default slice) $.Params.hub_category) (not (in $used .)) }}{{ $rest = $rest | append . }}{{ end }}{{ end -}}
-  {{ partial "home-section.html" (dict "title" (printf "More %s posts" (lower $.Params.hub_category)) "more" (printf "/categories/%s/" (urlize (lower $.Params.hub_category))) "pages" $rest) }}
+  {{- if eq $i 0 }}
+<div class="mb-follow-band">
+  <div class="mb-follow-text">
+    <div class="mb-follow-title">Every build on this site starts as a video</div>
+    <div class="mb-follow-sub">Full builds, teardowns, and the stuff that doesn&rsquo;t make it into the articles &mdash; on the Mizubikes YouTube channel.</div>
+  </div>
+  <a href="https://www.youtube.com/@mizubikes?sub_confirmation=1" target="_blank" rel="noopener" class="mb-follow-btn">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
+    Subscribe on YouTube
+  </a>
+</div>
   {{- end }}
-</article>
+{{- end }}
+
+{{- with $cat }}
+{{- $rest := slice -}}
+{{- range $inCat }}{{ if not (in $used .) }}{{ $rest = $rest | append . }}{{ end }}{{ end -}}
+{{ partial "home-section.html" (dict "title" (printf "More %s posts" (lower $cat)) "more" (printf "/categories/%s/" (urlize (lower $cat))) "pages" $rest) }}
+{{- end }}
 {{- end }}
