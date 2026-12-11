@@ -1,5 +1,7 @@
-{{- /* Store-wide sales from data/store_promos.yaml, live at build time (Pacific dates), grouped by store:
-       one line of sales, one line of gift guides. */ -}}
+{{- /* Store-wide sales from data/store_promos.yaml, live at build time (Pacific dates).
+       One compact line per store: its first sale, plus a "+N more" toggle that opens
+       the other sales and gift guides. The deals page script hides the whole box
+       while a Ride filter (road / gravel / mountain) is on. */ -}}
 {{- $live := slice -}}
 {{- range (site.Data.store_promos | default dict).promos -}}
   {{- $s := time.AsTime (printf "%sT00:00:00-08:00" (string .start)) -}}
@@ -9,23 +11,28 @@
 {{- $stores := slice -}}
 {{- range $live }}{{ if not (in $stores .p.store) }}{{ $stores = $stores | append .p.store }}{{ end }}{{ end -}}
 {{- with $live }}
-<section class="dp-promos" aria-label="Store-wide sales">
+<section class="dp-promos" id="dp-promos" aria-label="Store-wide sales">
   {{- range $store := $stores }}
   {{- $sales := slice }}{{ $gifts := slice }}
   {{- range $live }}{{ if eq .p.store $store }}{{ if eq .p.kind "gift" }}{{ $gifts = $gifts | append . }}{{ else }}{{ $sales = $sales | append . }}{{ end }}{{ end }}{{ end }}
-  <div class="dp-promo-store">
-    <span class="dp-promo-name">{{ $store }} sales</span>
-    {{- with $sales }}
-    <div class="dp-promo-line">
-      {{- range $i, $x := . }}{{ if $i }}<span class="dp-promo-sep">&middot;</span>{{ end }}<a href="{{ $x.p.url }}" rel="sponsored nofollow noopener" target="_blank">{{ $x.p.title }}</a> <span class="dp-promo-end">ends {{ $x.e.Format "Jan 2" }}</span>{{ end }}
-    </div>
+  {{- $lead := index ($sales | default $gifts) 0 }}
+  {{- $more := slice }}
+  {{- range ($sales | append $gifts) }}{{ if ne . $lead }}{{ $more = $more | append . }}{{ end }}{{ end }}
+  <details class="dp-promo-store">
+    <summary>
+      <span class="dp-promo-name">{{ $store }}</span>
+      <a href="{{ $lead.p.url }}" rel="sponsored nofollow noopener" target="_blank">{{ $lead.p.title }}</a>
+      {{- if ne $lead.p.kind "gift" }} <span class="dp-promo-end">ends {{ $lead.e.Format "Jan 2" }}</span>{{ end }}
+      {{- with $more }} <span class="dp-promo-more">+{{ len . }} more</span>{{ end }}
+    </summary>
+    {{- with $more }}
+    <ul class="dp-promo-list">
+      {{- range . }}
+      <li><a href="{{ .p.url }}" rel="sponsored nofollow noopener" target="_blank">{{ if eq .p.kind "gift" }}Gift guide: {{ end }}{{ .p.title }}</a>{{ if ne .p.kind "gift" }} <span class="dp-promo-end">ends {{ .e.Format "Jan 2" }}</span>{{ end }}</li>
+      {{- end }}
+    </ul>
     {{- end }}
-    {{- with $gifts }}
-    <div class="dp-promo-line dp-promo-gifts"><span class="dp-promo-label">Gift guides:</span>
-      {{- range $i, $x := . }}{{ if $i }}<span class="dp-promo-sep">&middot;</span>{{ end }}<a href="{{ $x.p.url }}" rel="sponsored nofollow noopener" target="_blank">{{ $x.p.title }}</a>{{ end }}
-    </div>
-    {{- end }}
-  </div>
+  </details>
   {{- end }}
 </section>
 {{- end }}
