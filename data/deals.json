@@ -13237,7 +13237,7 @@
      "disc": [],
      "image": "https://cdn.shopify.com/s/files/1/0309/9521/files/UDHDM1_2f6b93ec-6576-4ee1-abad-5177c2142d75.jpg?v=1692992104&width=400",
      "key": "silca:6894998618210",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "UDH Derailleur Hanger",
      "new": false,
@@ -13641,7 +13641,7 @@
      "disc": [],
      "image": "https://static.biketiresdirect.com/ProductImages/Images286/snudh1-1.jpg",
      "key": "btd:snudh",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "3D Ti UDH Derailleur Hanger",
      "new": false,
@@ -29117,7 +29117,7 @@
      "disc": [],
      "image": "https://cdn.shopify.com/s/files/1/0309/9521/products/DSC_0067a_Ultimate_Impero_Frame_Pump1.jpg?v=1676647726&width=400",
      "key": "silca:553828420",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "Impero Ultimate II Frame Pump",
      "new": false,
@@ -29154,7 +29154,7 @@
      "disc": [],
      "image": "https://cdn.shopify.com/s/files/1/0309/9521/products/TERRAPumpMain-small.png?v=1666974446&width=400",
      "key": "silca:6773823406178",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "Terra Floor Pump",
      "new": false,
@@ -29282,7 +29282,7 @@
      "disc": [],
      "image": "https://cdn.shopify.com/s/files/1/0309/9521/files/Secret_Chain_Blend_-_Visma_Logo.png?v=1721824640&width=400",
      "key": "silca:4454525993058",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "Secret Chain Blend - Hot Melt Wax",
      "new": false,
@@ -29768,7 +29768,7 @@
      "disc": [],
      "image": "https://cdn.shopify.com/s/files/1/0309/9521/files/Hirobel_1200x801_DSC_2151.png?v=1781630061&width=400",
      "key": "silca:2111719833698",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "Hirobel Frame Clamp",
      "new": false,
@@ -30490,7 +30490,7 @@
      "disc": [],
      "image": "https://static.biketiresdirect.com/ProductImages/Images286/snhfc3-1.jpg",
      "key": "btd:snhfc",
-     "lower": true,
+     "lower": false,
      "main": true,
      "name": "Hirobel Frame Clamp",
      "new": false,
@@ -33085,7 +33085,7 @@
    "id": "incycle",
    "name": "inCycle",
    "ok": true,
-   "scanned": 25000
+   "scanned": 24999
   },
   {
    "deals": 263,
@@ -33133,7 +33133,7 @@
    "id": "mikes-bikes",
    "name": "Mike's Bikes",
    "ok": true,
-   "scanned": 4550
+   "scanned": 4553
   },
   {
    "deals": 485,
@@ -33740,5 +33740,5 @@
   }
  ],
  "total_found": 4576,
- "updated": "2026-12-10T17:56:40-08:00"
+ "updated": "2026-12-10T18:55:11-08:00"
 }
