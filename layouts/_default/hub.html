@@ -19,7 +19,7 @@
 
 <header class="mb-hub-head">
   <h1 class="mb-hub-title">{{ .Title }}</h1>
-  {{- with .Description }}<p class="mb-hub-desc">{{ . }}</p>{{ end }}
+  {{- /* .Description stays as the meta description only; not shown on the page */ -}}
 </header>
 
 {{- partial "home-hero.html" (dict "featured" $featured "secondary" $secondary "heading" "h2" "latestTitle" $latestTitle) }}
