@@ -1,0 +1,59 @@
+{{- /* Big hero post + four-post sidebar (desktop) / "Latest" list (mobile).
+       Used by the homepage and the discipline hubs.
+       Args: featured (page), secondary (pages), heading ("h1" on the homepage,
+       "h2" on hubs, which already have their own h1), latestTitle (optional). */ -}}
+{{- $featured := .featured }}
+{{- $secondary := .secondary | default slice }}
+{{- $h := .heading | default "h2" }}
+{{- $latestTitle := .latestTitle | default "Latest Posts" }}
+{{- if $featured }}
+<div class="mb-hero">
+  <a href="{{ $featured.RelPermalink }}" class="mb-hero-main{{ if not $featured.Params.cover.image }} mb-hero-main--noimg{{ end }}">
+    {{- with $featured.Params.cover.image }}
+    <img src="{{ . }}" alt="{{ $featured.Title }}" loading="eager" fetchpriority="high">
+    {{- end }}
+    <div class="mb-hero-overlay">
+      <div class="mb-hero-cat">{{ partial "cat-badge.html" $featured }}</div>
+      {{ printf "<%s class=\"mb-hero-title\">%s</%s>" $h $featured.Title $h | safeHTML }}
+      <div class="mb-hero-meta">{{ $featured.Date.Format "Jan 2, 2006" }}</div>
+    </div>
+  </a>
+
+  <div class="mb-hero-sidebar">
+    {{- range $secondary }}
+    {{- $p := . }}
+    <a href="{{ .RelPermalink }}" class="mb-side-card">
+      {{- with .Params.cover.image }}
+      <img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy">
+      {{- end }}
+      <div class="mb-side-info">
+        <div class="mb-cat">{{ partial "cat-badge.html" . }}</div>
+        <div class="mb-side-title">{{ .Title | safeHTML }}</div>
+        <div class="mb-side-date">{{ .Date.Format "Jan 2, 2006" }}</div>
+      </div>
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{- end }}
+
+{{- if $secondary }}
+<div class="mb-mobile-latest">
+  <div class="mb-section-header">
+    <span class="mb-section-title">{{ $latestTitle }}</span>
+  </div>
+  {{- range $secondary }}
+  {{- $p := . }}
+  <a href="{{ .RelPermalink }}" class="mb-mobile-card">
+    {{- with .Params.cover.image }}
+    <img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy">
+    {{- end }}
+    <div class="mb-mobile-card-info">
+      <div class="mb-cat">{{ partial "cat-badge.html" . }}</div>
+      <div class="mb-side-title">{{ .Title | safeHTML }}</div>
+      <div class="mb-side-date">{{ .Date.Format "Jan 2, 2006" }}</div>
+    </div>
+  </a>
+  {{- end }}
+</div>
+{{- end }}
