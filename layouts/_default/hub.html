@@ -26,6 +26,8 @@
 
 {{- with .Content }}<div class="mb-hub-intro">{{ . }}</div>{{ end }}
 
+{{- with .Params.hub_disc }}{{ partial "deals/disc-strip.html" . }}{{ end }}
+
 {{- $groups := .Params.groups | default slice -}}
 {{- range $i, $g := $groups }}
   {{- $pages := slice -}}

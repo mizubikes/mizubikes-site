@@ -73,6 +73,14 @@
       <div class="dp-controls" id="dp-controls">
       <span class="dp-count" id="dp-count" aria-live="polite"></span>
       <div class="dp-controls-right">
+      <label class="dp-sort" id="dp-ride-wrap" hidden>Ride
+        <select id="dp-ride" aria-label="Filter deals by type of riding">
+          <option value="">All riding</option>
+          <option value="road">Road</option>
+          <option value="gravel">Gravel</option>
+          <option value="mountain">Mountain</option>
+        </select>
+      </label>
       <label class="dp-sort" id="dp-size-wrap" hidden>Size
         <select id="dp-size" aria-label="Filter deals by size in stock">
           <option value="">Any size</option>
@@ -268,7 +276,10 @@
       high: function (a, b) { return num(b, 'price') - num(a, 'price'); },
       new:  function (a, b) { return a.dataset.since < b.dataset.since ? 1 : a.dataset.since > b.dataset.since ? -1 : num(b, 'score') - num(a, 'score'); }
     };
-    var state = { cat: 'best', sort: 'best', size: '' };
+    var state = { cat: 'best', sort: 'best', size: '', ride: '' };
+    var rideSel = document.getElementById('dp-ride'), rideWrap = document.getElementById('dp-ride-wrap');
+    /* road / gravel / mountain tags from the deal finder; a deal can have several */
+    function inRide(c) { return !state.ride || (' ' + (c.dataset.disc || '') + ' ').indexOf(' ' + state.ride + ' ') >= 0; }
     var front = document.getElementById('dp-front'), sortWrap = document.getElementById('dp-sort-wrap');
     var sizeSel = document.getElementById('dp-size'), sizeWrap = document.getElementById('dp-size-wrap');
 
@@ -307,7 +318,7 @@
     function fillSizes() {
       if (!sizeSel) return;
       var counts = {};
-      cards.filter(function (c) { return state.cat === 'best' || inCat(c); }).forEach(function (c) {
+      cards.filter(function (c) { return (state.cat === 'best' || inCat(c)) && inRide(c); }).forEach(function (c) {
         c._sizes.forEach(function (z) { counts[z] = (counts[z] || 0) + 1; });
       });
       var list = Object.keys(counts).sort(sizeOrder);
@@ -331,7 +342,7 @@
         return;
       }
       var list = cards.filter(function (c) {
-        return inCat(c) && (!state.size || c._sizes.indexOf(state.size) >= 0);
+        return inCat(c) && inRide(c) && (!state.size || c._sizes.indexOf(state.size) >= 0);
       });
       if (state.cat === 'best' && state.sort === 'best') {
         list.sort(function (a, b) { return num(a, 'rank') - num(b, 'rank'); });
@@ -341,7 +352,7 @@
       flat.innerHTML = '';
       list.forEach(function (c) { flat.appendChild(c); });
       if (countEl) countEl.textContent = list.length + (list.length === 1 ? ' deal' : ' deals') +
-        (state.size ? ' in size ' + state.size : '');
+        (state.ride ? ' for ' + state.ride : '') + (state.size ? ' in size ' + state.size : '');
       if (empty) empty.hidden = list.length > 0;
       tabs.forEach(function (t) { t.setAttribute('aria-pressed', t.dataset.cat === state.cat ? 'true' : 'false'); });
     }
@@ -352,8 +363,9 @@
       if (keys.indexOf(cat) < 0) cat = keys[0];
       state.cat = cat;
       if (cat === 'best') {              /* back to the top picks: clear filters */
-        state.sort = 'best'; state.size = '';
+        state.sort = 'best'; state.size = ''; state.ride = '';
         if (sortSel) sortSel.value = 'best';
+        if (rideSel) rideSel.value = '';
       }
       fillSizes();
       render();
@@ -374,6 +386,13 @@
     if (sortSel) sortSel.addEventListener('change', function () {
       state.sort = sortSel.value; leaveBest(); fillSizes(); render();
     });
+    if (rideSel) {
+      /* only offer it once the deals carry tags (the daily run adds them) */
+      if (rideWrap) rideWrap.hidden = !cards.some(function (c) { return c.dataset.disc; });
+      rideSel.addEventListener('change', function () {
+        state.ride = rideSel.value; leaveBest(); fillSizes(); render();
+      });
+    }
     if (sizeSel) sizeSel.addEventListener('change', function () {
       state.size = sizeSel.value; leaveBest(); render();
     });
@@ -381,6 +400,11 @@
     /* a #category link opens that tab once; the hash is then dropped so a
        refresh or a saved link always comes back to "Best today" */
     pick(location.hash.slice(1) || keys[0], false);
+    /* ?ride=gravel (from the Gravel page's deals link) opens filtered */
+    var ride = (location.search.match(/[?&]ride=(road|gravel|mountain)\b/) || [])[1];
+    if (ride && rideSel && rideWrap && !rideWrap.hidden) {
+      state.ride = rideSel.value = ride; leaveBest(); fillSizes(); render();
+    }
     if (location.hash && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
   }
 

@@ -2,6 +2,7 @@
 title: "Road Bike Guides"
 description: "Every Mizubikes road guide in one place: Tarmac SL9 and other race bikes, SRAM and Shimano groupsets, 1x vs 2x gearing and wheels."
 layout: hub
+hub_disc: road     # which tagged deals show on this page
 url: /road-bikes/
 hub_category: Road
 ShowReadingTime: false
