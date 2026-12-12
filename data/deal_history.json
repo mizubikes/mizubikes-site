@@ -1915,8 +1915,8 @@
  },
  "btd:fifa1": {
   "first": "2026-11-18",
-  "last": "2026-12-02",
-  "low": 172.49
+  "last": "2026-12-11",
+  "low": 160.99
  },
  "btd:fifa3": {
   "first": "2026-11-18",
@@ -5308,6 +5308,11 @@
   "last": "2026-12-11",
   "low": 104.0
  },
+ "btd:pgprs": {
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "low": 259.0
+ },
  "btd:pgpsc": {
   "first": "2026-12-11",
   "last": "2026-12-11",
@@ -7881,6 +7886,11 @@
   "last": "2026-12-07",
   "low": 112.5
  },
+ "btd:shst6": {
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "low": 33.75
+ },
  "btd:shste": {
   "first": "2026-11-20",
   "last": "2026-11-28",
@@ -8383,6 +8393,19 @@
  },
  "btd:snsbc": {
   "first": "2026-11-18",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.133,
+   "price": 26.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Ultimate Brake and Drivetrain Cleaner, 16oz",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-ultimate-brake-and-drivetrain-cleaner-16oz",
+   "variant": "",
+   "was": 30.0
+  },
   "last": "2026-12-11",
   "low": 24.0
  },
@@ -9085,6 +9108,11 @@
   "first": "2026-11-20",
   "last": "2026-12-11",
   "low": 252.6
+ },
+ "btd:v1tmp": {
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "low": 275.25
  },
  "btd:v1tra": {
   "first": "2026-12-05",
@@ -10876,6 +10904,19 @@
  },
  "competitive-cyclist:ENV2SS6": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "ENVE",
+   "category": "wheels",
+   "pct": 0.4,
+   "price": 462.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "AG25 Disc Brake Wheel",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fenve-ag25-disc-wheel",
+   "variant": "",
+   "was": 770.0
+  },
   "last": "2026-12-11",
   "low": 462.0
  },
@@ -12583,6 +12624,19 @@
  },
  "competitive-cyclist:NIN1WYZ": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Industry Nine",
+   "category": "tires",
+   "pct": 0.446,
+   "price": 544.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "1/1 Enduro V5 MX Wheelset + Vittoria Tire Bundle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Findustry-nine-1-1-enduro-v5-mx-wheelset-vittoria-tire-bundle",
+   "variant": "",
+   "was": 982.98
+  },
   "last": "2026-12-11",
   "low": 544.99
  },
@@ -16155,6 +16209,19 @@
  },
  "competitive-cyclist:SHIU36T": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Shimano",
+   "category": "tires",
+   "pct": 0.394,
+   "price": 1586.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Dura-Ace WH-R9270 C60 Carb Rd TLR Whlset+Vittoria Tire Bndle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fshimano-dura-ace-wh-r9270-c60-carb-rd-tlr-whlsetvittoria-tire-bndle",
+   "variant": "",
+   "was": 2618.98
+  },
   "last": "2026-12-11",
   "low": 1586.99
  },
@@ -18362,6 +18429,19 @@
  },
  "competitive-cyclist:ZIPZ05L": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "cockpit",
+   "pct": 0.15,
+   "price": 242.15,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "SL Speed Carbon B2 Stem",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-sl-speed-carbon-b2-stem",
+   "variant": "",
+   "was": 285.0
+  },
   "last": "2026-12-11",
   "low": 242.15
  },
@@ -26177,6 +26257,19 @@
  },
  "incycle:6729303588995": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Silca",
+   "category": "cockpit",
+   "pct": 0.401,
+   "price": 32.97,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "Mattone Grande Pack",
+   "url": "https://www.incycle.com/products/silca-mattone-grande-pack?variant=39656444592259",
+   "variant": "",
+   "was": 55.0
+  },
   "last": "2026-12-11",
   "low": 32.97,
   "seed": true
@@ -46582,8 +46675,8 @@
    "store": "planet-cyclery",
    "store_name": "Planet Cyclery",
    "title": "Dropper Post V3 - 240mm",
-   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-240mm?variant=43770420986028",
-   "variant": "Black / 30.9mm - 610mm / 240mm Drop",
+   "url": "https://www.planetcyclery.com/products/oneup-dropper-post-v3-240mm?variant=43770421051564",
+   "variant": "Black / 34.9mm - 610mm / 240mm Drop",
    "was": 269.99
   },
   "last": "2026-12-11",
@@ -55605,6 +55698,19 @@
  },
  "silca:6609499947106": {
   "first": "2026-11-17",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.129,
+   "price": 74.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Royal Purple Titanium Cage",
+   "url": "https://silca.cc/products/royal-purple-full-color-titanium-cage?variant=39461176541282",
+   "variant": "",
+   "was": 85.0
+  },
   "last": "2026-12-11",
   "low": 68.0
  },
@@ -55839,6 +55945,19 @@
  },
  "silca:6851559555170": {
   "first": "2026-11-17",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.129,
+   "price": 74.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Unicorn Titanium Cage",
+   "url": "https://silca.cc/products/unicorn-titanium-cage?variant=40281667305570",
+   "variant": "",
+   "was": 85.0
+  },
   "last": "2026-12-11",
   "low": 68.0
  },
@@ -58699,8 +58818,8 @@
    "store": "the-lost-co",
    "store_name": "The Lost Co",
    "title": "Factory Float X2 Shock w/ Climb Switch - 230 x 57.5/60/62.5/65 mm (2026)",
-   "url": "https://www.thelostco.com/products/2026-fox-factory-float-x2-shock-w-climb-switch-230-x-57-5-60-62-5-65-mm?variant=44487110000838",
-   "variant": "230 x 57.5 mm",
+   "url": "https://www.thelostco.com/products/2026-fox-factory-float-x2-shock-w-climb-switch-230-x-57-5-60-62-5-65-mm?variant=44487110033606",
+   "variant": "230 x 60 mm",
    "was": 809.0
   },
   "last": "2026-12-11",
