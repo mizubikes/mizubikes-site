@@ -19,6 +19,8 @@ The SRAM versus Shimano gravel question looks like a speeds argument: 13 versus 
 
 Here is how the two systems compare as of November 2026, using published specs and US pricing. I haven't ridden these back to back, so the ride-feel points come from other reviewers' reporting.
 
+Looking for Shimano GRX 13-speed? It hasn't been released. Here's [what's confirmed and what's rumor about Shimano GRX 13-speed](/posts/shimano-grx-13-speed/).
+
 ## What you're actually choosing between
 
 SRAM's gravel line is the XPLR family. Red, Force and Rival are all 1x13, wireless AXS, with a 10-46T cassette. The range works out to about 460%, per BikeRadar's [gravel groupset table](https://www.bikeradar.com/advice/buyers-guides/gravel-bike-groupsets). The derailleurs bolt straight to the frame, so they need a UDH dropout.
