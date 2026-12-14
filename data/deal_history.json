@@ -561,8 +561,8 @@
    "store": "bikes-online",
    "store_name": "Bikes Online",
    "title": "Speedframe RS Helmet",
-   "url": "https://www.bikesonline.com/products/fox-speedframe-rs-helmet?variant=52046262665508",
-   "variant": "MATTE BLACK / L",
+   "url": "https://www.bikesonline.com/products/fox-speedframe-rs-helmet?variant=52046262698276",
+   "variant": "MATTE WHITE / S",
    "was": 319.95
   },
   "last": "2026-12-13",
@@ -4071,7 +4071,7 @@
  },
  "btd:p4uyt": {
   "first": "2026-12-05",
-  "last": "2026-12-10",
+  "last": "2026-12-13",
   "low": 10075.0
  },
  "btd:p4yhg": {
@@ -12569,6 +12569,19 @@
  },
  "competitive-cyclist:NIN1WZ3": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Industry Nine",
+   "category": "tires",
+   "pct": 0.4,
+   "price": 571.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "1/1 Trail S Wheelset + Vittoria Tire Bundle",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Findustry-nine-1-1-trail-s-wheelset-vittoria-tire-bundle",
+   "variant": "",
+   "was": 952.98
+  },
   "last": "2026-12-13",
   "low": 571.99
  },
@@ -18406,6 +18419,19 @@
  },
  "competitive-cyclist:ZIPZ05I": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "cockpit",
+   "pct": 0.18,
+   "price": 96.8,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Service Course SL 80 Handlebar",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-service-course-sl-80-handlebar",
+   "variant": "",
+   "was": 118.0
+  },
   "last": "2026-12-13",
   "low": 96.8
  },
@@ -25455,7 +25481,7 @@
    "variant": "",
    "was": 55.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 35.0,
   "seed": true
  },
@@ -27282,7 +27308,7 @@
    "variant": "",
    "was": 1049.99
   },
-  "last": "2026-12-10",
+  "last": "2026-12-13",
   "low": 679.99
  },
  "incycle:7848549744771": {
@@ -54765,6 +54791,19 @@
  },
  "sierra-bicycle-supply:9350112903416": {
   "first": "2026-12-12",
+  "info": {
+   "brand": "Garmin",
+   "category": "electronics",
+   "pct": 0.167,
+   "price": 499.99,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "Rally RS110 Power Meter Pedals - Single Sided Clipless, Composite, 9/16\", Black, Pair, Single-Sensing, Shimano SPD-SL",
+   "url": "https://shopbikesupply.com/products/garmin-rally-rs110-power-meter-pedals-single-sided-clipless-composite-9-16-black-pair-single-sensing-shimano-spd-sl?variant=47702717366520",
+   "variant": "",
+   "was": 599.99
+  },
   "last": "2026-12-13",
   "low": 499.99
  },
@@ -55365,9 +55404,14 @@
   "last": "2026-12-13",
   "low": 244.0
  },
+ "sierra-bicycle-supply:9996281708792": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 424.99
+ },
  "sierra-bicycle-supply:9996282003704": {
   "first": "2026-12-01",
-  "last": "2026-12-04",
+  "last": "2026-12-13",
   "low": 379.99
  },
  "sierra-bicycle-supply:9996282102008": {
