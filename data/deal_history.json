@@ -8480,6 +8480,19 @@
  },
  "btd:snugs": {
   "first": "2026-11-18",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.133,
+   "price": 39.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Ultimate Graphene Spray Wax, 16oz",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsilca-ultimate-graphene-spray-wax-16oz",
+   "variant": "",
+   "was": 45.0
+  },
   "last": "2026-12-13",
   "low": 36.0
  },
@@ -10036,8 +10049,13 @@
  },
  "competitive-cyclist:CKGA00P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 172.0
+ },
+ "competitive-cyclist:CKGA012": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 149.6
  },
  "competitive-cyclist:CNE000D": {
   "first": "2026-12-05",
@@ -10080,8 +10098,8 @@
   "info": {
    "brand": "Cane Creek",
    "category": "suspension",
-   "pct": 0.3,
-   "price": 769.99,
+   "pct": 0.2,
+   "price": 879.99,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -10131,13 +10149,18 @@
  },
  "competitive-cyclist:CNE1WWE": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 74.99
  },
  "competitive-cyclist:CNE1WWH": {
   "first": "2026-12-05",
   "last": "2026-12-13",
   "low": 83.99
+ },
+ "competitive-cyclist:CNE1WWP": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 22.74
  },
  "competitive-cyclist:CONF04K": {
   "first": "2026-12-05",
@@ -10146,62 +10169,62 @@
  },
  "competitive-cyclist:CPG005J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 724.5
  },
  "competitive-cyclist:CPG005R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 99.99
  },
  "competitive-cyclist:CPGA048": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 271.6
  },
  "competitive-cyclist:CPGA06C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 3339.84
  },
  "competitive-cyclist:CPGA06J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 500.47
  },
  "competitive-cyclist:CPGA06K": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 636.48
  },
  "competitive-cyclist:CPGA06M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 584.97
  },
  "competitive-cyclist:CRN001O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 103.99
  },
  "competitive-cyclist:CRN001W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.99
  },
  "competitive-cyclist:CRN002A": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 76.99
  },
  "competitive-cyclist:CRN003L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.74
  },
  "competitive-cyclist:CRN003M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 149.99
  },
  "competitive-cyclist:CRNH009": {
@@ -10224,7 +10247,7 @@
    "variant": "",
    "was": 199.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 121.5
  },
  "competitive-cyclist:CRNH00F": {
@@ -10242,12 +10265,12 @@
    "variant": "",
    "was": 329.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 148.5
  },
  "competitive-cyclist:CRNH00P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 71.49
  },
  "competitive-cyclist:CRNH012": {
@@ -10255,8 +10278,8 @@
   "info": {
    "brand": "Crank Brothers",
    "category": "apparel",
-   "pct": 0.4,
-   "price": 95.99,
+   "pct": 0.35,
+   "price": 103.99,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -10265,7 +10288,7 @@
    "variant": "",
    "was": 159.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 95.99
  },
  "competitive-cyclist:CRNH015": {
@@ -10283,7 +10306,7 @@
    "variant": "",
    "was": 179.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 107.99
  },
  "competitive-cyclist:CRNH016": {
@@ -10301,8 +10324,8 @@
    "variant": "",
    "was": 159.99
   },
-  "last": "2026-12-12",
-  "low": 103.99
+  "last": "2026-12-13",
+  "low": 80.0
  },
  "competitive-cyclist:CRNH01C": {
   "first": "2026-12-05",
@@ -10319,7 +10342,7 @@
    "variant": "",
    "was": 269.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 148.49
  },
  "competitive-cyclist:CRNH02C": {
@@ -10337,7 +10360,7 @@
    "variant": "",
    "was": 439.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 215.7
  },
  "competitive-cyclist:CRNH02E": {
@@ -10347,12 +10370,12 @@
  },
  "competitive-cyclist:CRNH02O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.24
  },
  "competitive-cyclist:CRNH02P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 152.45
  },
  "competitive-cyclist:CRNH02Q": {
@@ -10370,7 +10393,7 @@
    "variant": "",
    "was": 169.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 101.99
  },
  "competitive-cyclist:CVL1WWD": {
@@ -10393,7 +10416,7 @@
  },
  "competitive-cyclist:CVL1WXI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 9750.0
  },
  "competitive-cyclist:CVL1WXL": {
@@ -10403,7 +10426,7 @@
  },
  "competitive-cyclist:CVL1WXR": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 260.0
  },
  "competitive-cyclist:CVL1X1R": {
@@ -10462,7 +10485,7 @@
  },
  "competitive-cyclist:CVL1X2Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 8400.0
  },
  "competitive-cyclist:CVL1X2U": {
@@ -10490,97 +10513,97 @@
  },
  "competitive-cyclist:CVL1X3T": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 7650.0
  },
  "competitive-cyclist:CVL1X3U": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 4675.0
  },
  "competitive-cyclist:CVL1X3V": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6637.5
  },
  "competitive-cyclist:CVL1X3W": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 10752.5
  },
  "competitive-cyclist:CVL1X3X": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 12197.5
  },
  "competitive-cyclist:CVL1X3Y": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 8712.5
  },
  "competitive-cyclist:CVL1X3Z": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 12325.0
  },
  "competitive-cyclist:CVL1X41": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 8585.0
  },
  "competitive-cyclist:CVL1X43": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 4930.0
  },
  "competitive-cyclist:CVL1X44": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 7650.0
  },
  "competitive-cyclist:CVL1X45": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6290.0
  },
  "competitive-cyclist:CVL1X4B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6080.0
  },
  "competitive-cyclist:CVL1X4C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6000.0
  },
  "competitive-cyclist:CVL1X4D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 5360.0
  },
  "competitive-cyclist:CVL1X4K": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 5992.5
  },
  "competitive-cyclist:CVL1X4L": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 3612.5
  },
  "competitive-cyclist:CVL1X4M": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 3017.5
  },
  "competitive-cyclist:CVL1X4Z": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 5227.5
  },
  "competitive-cyclist:CVL1X50": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 8032.5
  },
  "competitive-cyclist:CVL1X51": {
@@ -10590,22 +10613,22 @@
  },
  "competitive-cyclist:CVL1X53": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 5525.0
  },
  "competitive-cyclist:CVL1X54": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 4280.0
  },
  "competitive-cyclist:CVL1X56": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 5880.0
  },
  "competitive-cyclist:CVL1X57": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 8200.0
  },
  "competitive-cyclist:CVL1X58": {
@@ -10633,32 +10656,32 @@
  },
  "competitive-cyclist:CVL1X5A": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 3187.5
  },
  "competitive-cyclist:CVL1X5E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 10612.5
  },
  "competitive-cyclist:CVL1X5F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 11520.0
  },
  "competitive-cyclist:CVL1X5H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 7575.0
  },
  "competitive-cyclist:DTS999I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 127.72
  },
  "competitive-cyclist:DTS999Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 287.18
  },
  "competitive-cyclist:DTS99A1": {
@@ -10668,57 +10691,57 @@
  },
  "competitive-cyclist:DTS99AT": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.0
  },
  "competitive-cyclist:EAS001Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 35.5
  },
  "competitive-cyclist:EAS002H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 104.71
  },
  "competitive-cyclist:EAS002L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 239.99
  },
  "competitive-cyclist:EAS002P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 29.88
  },
  "competitive-cyclist:EASI156": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 430.19
  },
  "competitive-cyclist:EASI15B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 146.82
  },
  "competitive-cyclist:EASI15C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 35.66
  },
  "competitive-cyclist:EASI15F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 79.99
  },
  "competitive-cyclist:EASI15L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 25.34
  },
  "competitive-cyclist:EASI15R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.48
  },
  "competitive-cyclist:ENV006N": {
@@ -10726,8 +10749,8 @@
   "info": {
    "brand": "ENVE",
    "category": "cockpit",
-   "pct": 0.4,
-   "price": 240.0,
+   "pct": 0.35,
+   "price": 260.0,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -10744,8 +10767,8 @@
   "info": {
    "brand": "ENVE",
    "category": "wheels",
-   "pct": 0.4,
-   "price": 1530.0,
+   "pct": 0.35,
+   "price": 1657.5,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -10773,15 +10796,15 @@
    "was": 140.0
   },
   "last": "2026-12-13",
-  "low": 42.0
+  "low": 39.0
  },
  "competitive-cyclist:ENV2SRK": {
   "first": "2026-12-05",
   "info": {
    "brand": "ENVE",
    "category": "wheels",
-   "pct": 0.4,
-   "price": 840.0,
+   "pct": 0.35,
+   "price": 910.0,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -10816,8 +10839,8 @@
   "info": {
    "brand": "ENVE",
    "category": "wheels",
-   "pct": 0.4,
-   "price": 462.0,
+   "pct": 0.35,
+   "price": 500.5,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -10872,7 +10895,7 @@
  },
  "competitive-cyclist:FRS00AR": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 21.55
  },
  "competitive-cyclist:FRSC068": {
@@ -10913,12 +10936,12 @@
  },
  "competitive-cyclist:FRSC08B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 25.24
  },
  "competitive-cyclist:FRSC08O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 58.33
  },
  "competitive-cyclist:FRSC08R": {
@@ -10969,117 +10992,122 @@
  },
  "competitive-cyclist:FRSC0AK": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 207.2
  },
  "competitive-cyclist:FSA001A": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.37
  },
  "competitive-cyclist:FSA001K": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.7
  },
  "competitive-cyclist:FSA002H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 33.6
  },
  "competitive-cyclist:FSA003D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 270.9
  },
  "competitive-cyclist:FSA003G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 54.19
  },
  "competitive-cyclist:FSA0222": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 150.76
  },
  "competitive-cyclist:FSAD128": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 43.2
  },
  "competitive-cyclist:FSAD129": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 77.41
  },
  "competitive-cyclist:FSAD12E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 72.26
  },
  "competitive-cyclist:FSAD12F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 286.7
  },
  "competitive-cyclist:FSAD12L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.2
  },
  "competitive-cyclist:FSAD12M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 70.51
  },
  "competitive-cyclist:FSAD12N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 136.3
  },
  "competitive-cyclist:FSAD12O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.7
  },
  "competitive-cyclist:FSAD12Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 37.41
  },
  "competitive-cyclist:FSAD12S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 35.7
  },
  "competitive-cyclist:FSAD12U": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 133.6
  },
  "competitive-cyclist:FSAD12W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.85
+ },
+ "competitive-cyclist:FSAD12Y": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 29.91
  },
  "competitive-cyclist:FSAD12Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 163.53
  },
  "competitive-cyclist:FSAD13E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 326.8
  },
  "competitive-cyclist:FSAD13F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 94.0
  },
  "competitive-cyclist:FSAD13I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 47.84
  },
  "competitive-cyclist:FSAD13K": {
@@ -11089,27 +11117,27 @@
  },
  "competitive-cyclist:FSAD13M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 109.35
  },
  "competitive-cyclist:FSAD13S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 42.4
  },
  "competitive-cyclist:FSAD140": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 53.2
  },
  "competitive-cyclist:FSAD14B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 401.24
  },
  "competitive-cyclist:FSAD14G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 311.66
  },
  "competitive-cyclist:FSAD153": {
@@ -11119,37 +11147,37 @@
  },
  "competitive-cyclist:FSAD158": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 36.8
  },
  "competitive-cyclist:FSAD15R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 113.96
  },
  "competitive-cyclist:FSAD160": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 35.0
  },
  "competitive-cyclist:FSAD1AH": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 714.28
  },
  "competitive-cyclist:FSAD1AK": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 357.14
  },
  "competitive-cyclist:FSAD1AO": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 401.24
  },
  "competitive-cyclist:FSAD1AQ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 478.28
  },
  "competitive-cyclist:FXRZ3TM": {
@@ -11159,12 +11187,12 @@
  },
  "competitive-cyclist:FXRZ3TN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 58.47
  },
  "competitive-cyclist:FXRZ4FB": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 106.5
  },
  "competitive-cyclist:FXRZ4RO": {
@@ -11174,22 +11202,22 @@
  },
  "competitive-cyclist:FXRZ4RS": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 20.97
  },
  "competitive-cyclist:FXRZ4SJ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 58.47
  },
  "competitive-cyclist:FXRZ57Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 174.99
  },
  "competitive-cyclist:FXRZ58C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 164.97
  },
  "competitive-cyclist:FXRZ5RV": {
@@ -11212,37 +11240,37 @@
  },
  "competitive-cyclist:FXRZ5SU": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 193.69
  },
  "competitive-cyclist:FXRZ5XM": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 178.79
  },
  "competitive-cyclist:GIR005V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 49.98
+  "last": "2026-12-13",
+  "low": 44.98
  },
  "competitive-cyclist:GIR008C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 32.97
+  "last": "2026-12-13",
+  "low": 30.22
  },
  "competitive-cyclist:GIR00DB": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 59.97
  },
  "competitive-cyclist:GIR00DL": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 174.98
  },
  "competitive-cyclist:GIR00FV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 244.96
  },
  "competitive-cyclist:GIR00K3": {
@@ -11252,37 +11280,37 @@
  },
  "competitive-cyclist:GIR00K5": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 110.47
  },
  "competitive-cyclist:GIR00KI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 74.98
  },
  "competitive-cyclist:GIR00KK": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 44.98
  },
  "competitive-cyclist:GIR00KL": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 39.98
  },
  "competitive-cyclist:GIR00KN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 62.98
+  "last": "2026-12-13",
+  "low": 55.98
  },
  "competitive-cyclist:GIR00MI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 99.0
  },
  "competitive-cyclist:GIR00MJ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 206.22
  },
  "competitive-cyclist:GIR00ML": {
@@ -11305,7 +11333,7 @@
  },
  "competitive-cyclist:GIR00MM": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 119.98
  },
  "competitive-cyclist:GIRZ31F": {
@@ -11315,32 +11343,32 @@
  },
  "competitive-cyclist:GIRZ31K": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 65.97
  },
  "competitive-cyclist:GIRZ31M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 103.97
  },
  "competitive-cyclist:GIRZ31P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 69.98
  },
  "competitive-cyclist:GIRZ31Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 89.98
  },
  "competitive-cyclist:GIRZ31R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.98
  },
  "competitive-cyclist:GIRZ326": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 112.48
  },
  "competitive-cyclist:GIRZ32Y": {
@@ -11368,27 +11396,27 @@
  },
  "competitive-cyclist:GIRZ33D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 68.72
  },
  "competitive-cyclist:GIRZ33E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 62.48
  },
  "competitive-cyclist:GIRZ33G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 112.48
  },
  "competitive-cyclist:GIRZ33I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 39.98
  },
  "competitive-cyclist:GIRZ33K": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.48
  },
  "competitive-cyclist:GIRZ33M": {
@@ -11398,97 +11426,97 @@
  },
  "competitive-cyclist:GIRZ33N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 82.47
  },
  "competitive-cyclist:GIRZ33Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 62.48
  },
  "competitive-cyclist:GIRZ34Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 79.98
  },
  "competitive-cyclist:GIRZ34S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 209.96
  },
  "competitive-cyclist:GIRZ34T": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 119.98
  },
  "competitive-cyclist:GIRZ34U": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 104.97
  },
  "competitive-cyclist:GIRZ34V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 131.97
  },
  "competitive-cyclist:GIRZ350": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 69.98
  },
  "competitive-cyclist:GIRZ351": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 71.97
  },
  "competitive-cyclist:GIRZ352": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 51.97
  },
  "competitive-cyclist:GIRZ355": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 59.98
  },
  "competitive-cyclist:GIRZ36I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 219.97
  },
  "competitive-cyclist:GIRZ38B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 131.97
  },
  "competitive-cyclist:GIRZ38C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 244.96
  },
  "competitive-cyclist:GIRZ38F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 149.98
  },
  "competitive-cyclist:GIRZ38H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 212.48
  },
  "competitive-cyclist:GIRZ39O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 99.98
  },
  "competitive-cyclist:GIRZ39Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 159.98
  },
  "competitive-cyclist:GIRZ39R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 53.98
  },
  "competitive-cyclist:GIRZ39T": {
@@ -11503,37 +11531,37 @@
  },
  "competitive-cyclist:GYR1WUD": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 45.47
  },
  "competitive-cyclist:GYR1WUE": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 45.47
  },
  "competitive-cyclist:GYR1WUF": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 44.97
  },
  "competitive-cyclist:GYR1WUG": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 45.47
  },
  "competitive-cyclist:GYR1WV5": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.72
  },
  "competitive-cyclist:GYR1WV6": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.72
  },
  "competitive-cyclist:GYR1WV7": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.72
  },
  "competitive-cyclist:HPEB00S": {
@@ -11561,8 +11589,8 @@
  },
  "competitive-cyclist:IBSB052": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 38.97
+  "last": "2026-12-13",
+  "low": 33.27
  },
  "competitive-cyclist:IBSB0C4": {
   "first": "2026-12-05",
@@ -11612,7 +11640,7 @@
  },
  "competitive-cyclist:IBSB0FJ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 7199.0
  },
  "competitive-cyclist:IBSB0FL": {
@@ -11622,77 +11650,82 @@
  },
  "competitive-cyclist:IBSB0FN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 3499.0
  },
  "competitive-cyclist:IBSB0FX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 3499.0
+ },
+ "competitive-cyclist:KSKZ00B": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 134.25
  },
  "competitive-cyclist:LCYD03F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 70.5
  },
  "competitive-cyclist:LCYD03M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 69.55
  },
  "competitive-cyclist:LCYD03R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 33.0
  },
  "competitive-cyclist:LCYD03S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.8
  },
  "competitive-cyclist:LCYD03T": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 79.54
  },
  "competitive-cyclist:LCYD048": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 55.3
  },
  "competitive-cyclist:MAVZ25C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.91
  },
  "competitive-cyclist:MAVZ26D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 83.6
  },
  "competitive-cyclist:MAVZ26E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 109.5
  },
  "competitive-cyclist:MAVZ26F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 195.3
  },
  "competitive-cyclist:MAVZ26Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 192.74
  },
  "competitive-cyclist:MAVZ26V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 153.3
  },
  "competitive-cyclist:MAVZ271": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 124.5
  },
  "competitive-cyclist:MAVZ28M": {
@@ -11702,7 +11735,7 @@
  },
  "competitive-cyclist:MAVZ28P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1275.0
  },
  "competitive-cyclist:MAVZ28Q": {
@@ -11712,27 +11745,27 @@
  },
  "competitive-cyclist:MAVZ2A1": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 143.52
  },
  "competitive-cyclist:MAVZ2A2": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 149.4
  },
  "competitive-cyclist:MAVZ2A3": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 149.5
+  "last": "2026-12-13",
+  "low": 120.01
  },
  "competitive-cyclist:MAVZ2AA": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 287.55
  },
  "competitive-cyclist:MAVZ2BW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 447.85
  },
  "competitive-cyclist:MAVZ2CF": {
@@ -11752,22 +11785,22 @@
  },
  "competitive-cyclist:MAVZ2CU": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1096.7
  },
  "competitive-cyclist:MAVZ2CW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 430.0
  },
  "competitive-cyclist:MAVZ2CX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 211.75
  },
  "competitive-cyclist:MAVZ2DG": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1351.99
  },
  "competitive-cyclist:MAVZ2DR": {
@@ -11782,42 +11815,42 @@
  },
  "competitive-cyclist:MAVZ2G4": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 479.0
  },
  "competitive-cyclist:MAVZ2G8": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 500.0
  },
  "competitive-cyclist:MAVZ2GA": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 741.99
  },
  "competitive-cyclist:MAVZ2GC": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 500.0
  },
  "competitive-cyclist:MGR002L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 26.52
  },
  "competitive-cyclist:MGRG00G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 30.55
  },
  "competitive-cyclist:MOS1WUC": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 93.75
  },
  "competitive-cyclist:MOS1WUD": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 280.0
  },
  "competitive-cyclist:MUCB03C": {
@@ -11835,7 +11868,7 @@
    "variant": "",
    "was": 31.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 25.59
  },
  "competitive-cyclist:MUCB03R": {
@@ -11853,7 +11886,7 @@
    "variant": "",
    "was": 92.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 41.85
  },
  "competitive-cyclist:MUCB04J": {
@@ -11871,7 +11904,7 @@
    "variant": "",
    "was": 50.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.22
  },
  "competitive-cyclist:MXX003M": {
@@ -12111,12 +12144,12 @@
  },
  "competitive-cyclist:MXXE01R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 54.0
  },
  "competitive-cyclist:MXXE01S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 54.0
  },
  "competitive-cyclist:MXXE01X": {
@@ -12204,7 +12237,7 @@
  },
  "competitive-cyclist:MXXE039": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 54.0
  },
  "competitive-cyclist:MXXE03A": {
@@ -12304,12 +12337,12 @@
  },
  "competitive-cyclist:MXXE055": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.0
  },
  "competitive-cyclist:MXXE056": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.0
  },
  "competitive-cyclist:MXXE057": {
@@ -12319,12 +12352,12 @@
  },
  "competitive-cyclist:MXXE059": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.0
  },
  "competitive-cyclist:MXXE05A": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.0
  },
  "competitive-cyclist:MXXE05B": {
@@ -12357,6 +12390,11 @@
   "last": "2026-12-13",
   "low": 135.99
  },
+ "competitive-cyclist:MXXE06M": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 128.99
+ },
  "competitive-cyclist:MXXE06Q": {
   "first": "2026-12-05",
   "last": "2026-12-06",
@@ -12374,12 +12412,12 @@
  },
  "competitive-cyclist:NIN000G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 121.55
  },
  "competitive-cyclist:NIN000N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 128.7
  },
  "competitive-cyclist:NIN003G": {
@@ -12402,22 +12440,22 @@
  },
  "competitive-cyclist:NIN0047": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 573.75
  },
  "competitive-cyclist:NIN004C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 420.75
+  "last": "2026-12-13",
+  "low": 391.69
  },
  "competitive-cyclist:NIN1WU1": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 193.98
  },
  "competitive-cyclist:NIN1WU5": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.0
  },
  "competitive-cyclist:NIN1WU7": {
@@ -12455,7 +12493,7 @@
  },
  "competitive-cyclist:NIN1WVO": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1413.0
  },
  "competitive-cyclist:NIN1WVR": {
@@ -12473,8 +12511,8 @@
   "info": {
    "brand": "Industry Nine",
    "category": "accessories",
-   "pct": 0.45,
-   "price": 382.0,
+   "pct": 0.35,
+   "price": 451.75,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -12517,31 +12555,31 @@
  "competitive-cyclist:NIN1WXN": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 1207.5
+  "low": 966.0
  },
  "competitive-cyclist:NIN1WXQ": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 725.0
+  "low": 652.5
  },
  "competitive-cyclist:NIN1WYJ": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 479.4
+  "low": 439.45
  },
  "competitive-cyclist:NIN1WYK": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 479.4
  },
  "competitive-cyclist:NIN1WYV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 755.99
  },
  "competitive-cyclist:NIN1WYX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 584.73
  },
  "competitive-cyclist:NIN1WYZ": {
@@ -12559,12 +12597,12 @@
    "variant": "",
    "was": 982.98
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 544.99
  },
  "competitive-cyclist:NIN1WZ1": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 534.99
  },
  "competitive-cyclist:NIN1WZ3": {
@@ -12633,12 +12671,12 @@
  },
  "competitive-cyclist:NNR0001": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 45.0
  },
  "competitive-cyclist:NNR0014": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 45.0
  },
  "competitive-cyclist:OGS1WU0": {
@@ -12648,12 +12686,12 @@
  },
  "competitive-cyclist:OUC0009": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 20.7
  },
  "competitive-cyclist:OUC0023": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 59.99
  },
  "competitive-cyclist:OUC002P": {
@@ -12665,6 +12703,11 @@
   "first": "2026-12-05",
   "last": "2026-12-13",
   "low": 599.99
+ },
+ "competitive-cyclist:PANB00J": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 49.0
  },
  "competitive-cyclist:PEDF02Y": {
   "first": "2026-12-05",
@@ -12686,13 +12729,18 @@
  },
  "competitive-cyclist:PINI06J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 2499.0
  },
  "competitive-cyclist:PINI06V": {
   "first": "2026-12-05",
   "last": "2026-12-13",
   "low": 5560.0
+ },
+ "competitive-cyclist:PINI06X": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 2700.0
  },
  "competitive-cyclist:PINI06Y": {
   "first": "2026-12-05",
@@ -12701,7 +12749,7 @@
  },
  "competitive-cyclist:PINI07W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 11625.0
  },
  "competitive-cyclist:PIR0046": {
@@ -12711,17 +12759,17 @@
  },
  "competitive-cyclist:PIR1WU9": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 57.14
  },
  "competitive-cyclist:PIR1WUB": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 57.14
  },
  "competitive-cyclist:PIR1WUC": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.11
  },
  "competitive-cyclist:PIR1WUY": {
@@ -12731,23 +12779,46 @@
  },
  "competitive-cyclist:PIR1WVG": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 47.84
  },
  "competitive-cyclist:PIR1WW5": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 59.9
  },
  "competitive-cyclist:PIR1WWH": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 29.94
  },
  "competitive-cyclist:PIR1WY2": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 113.99
+ },
+ "competitive-cyclist:PIR1WY4": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Pirelli",
+   "category": "tires",
+   "pct": 0.432,
+   "price": 117.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Cinturato GRAVEL M 650b TLR Tire Set",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fpirelli-cinturato-gravel-m-650b-tlr-tire-set",
+   "variant": "",
+   "was": 207.8
+  },
+  "last": "2026-12-13",
+  "low": 117.99
+ },
+ "competitive-cyclist:PIR1WY6": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 114.99
  },
  "competitive-cyclist:PIR1WY8": {
   "first": "2026-12-09",
@@ -12769,7 +12840,7 @@
    "variant": "",
    "was": 8999.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 5799.99
  },
  "competitive-cyclist:PIV1X52": {
@@ -12823,7 +12894,7 @@
    "variant": "",
    "was": 7999.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 4399.99
  },
  "competitive-cyclist:PIV1X57": {
@@ -12895,42 +12966,42 @@
    "variant": "",
    "was": 8499.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 5499.99
  },
  "competitive-cyclist:PLZ00U7": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 33.25
+  "last": "2026-12-13",
+  "low": 28.5
  },
  "competitive-cyclist:PLZ00UA": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 44.0
  },
  "competitive-cyclist:PLZ00UB": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.88
  },
  "competitive-cyclist:PLZ00UC": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 40.95
  },
  "competitive-cyclist:PLZO8HG": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.0
  },
  "competitive-cyclist:PLZO8K1": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 170.0
+  "last": "2026-12-13",
+  "low": 158.01
  },
  "competitive-cyclist:PLZO8KQ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 44.0
  },
  "competitive-cyclist:POC0175": {
@@ -12963,7 +13034,7 @@
  },
  "competitive-cyclist:POCZ1A3": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 59.98
  },
  "competitive-cyclist:POCZ1BV": {
@@ -12986,7 +13057,7 @@
  },
  "competitive-cyclist:POCZ1D8": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 55.0
  },
  "competitive-cyclist:POCZ1DD": {
@@ -12996,27 +13067,27 @@
  },
  "competitive-cyclist:POCZ1DE": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 277.5
  },
  "competitive-cyclist:POCZ1E3": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 300.0
  },
  "competitive-cyclist:POCZ1E4": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 90.0
  },
  "competitive-cyclist:POCZ1EG": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 85.0
  },
  "competitive-cyclist:POCZ1ES": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 180.0
  },
  "competitive-cyclist:POCZ1HD": {
@@ -13046,7 +13117,7 @@
  },
  "competitive-cyclist:POCZ1M4": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 195.0
  },
  "competitive-cyclist:POCZ1M5": {
@@ -13061,7 +13132,7 @@
  },
  "competitive-cyclist:POCZ1MI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 165.0
  },
  "competitive-cyclist:POCZ1MJ": {
@@ -13109,12 +13180,12 @@
  },
  "competitive-cyclist:PRS000H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 201.92
  },
  "competitive-cyclist:PRSJ00R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.5
  },
  "competitive-cyclist:QRQ802I": {
@@ -13176,8 +13247,8 @@
   "info": {
    "brand": "Quarq",
    "category": "electronics",
-   "pct": 0.35,
-   "price": 545.35,
+   "pct": 0.3,
+   "price": 587.3,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -13270,17 +13341,17 @@
  },
  "competitive-cyclist:RCFW09V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.75
  },
  "competitive-cyclist:RCFW09Y": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.71
  },
  "competitive-cyclist:RCFW09Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 28.59
  },
  "competitive-cyclist:RCFW0AO": {
@@ -13313,12 +13384,12 @@
  },
  "competitive-cyclist:RCFW0AZ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 108.96
  },
  "competitive-cyclist:RCFW0B0": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 112.22
  },
  "competitive-cyclist:RCFW0B9": {
@@ -13333,12 +13404,12 @@
  },
  "competitive-cyclist:RCFW0DH": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 26.4
  },
  "competitive-cyclist:RCFW0DJ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 26.4
  },
  "competitive-cyclist:RCFW0DK": {
@@ -13348,7 +13419,7 @@
  },
  "competitive-cyclist:RCFW0DL": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 209.6
  },
  "competitive-cyclist:REN0025": {
@@ -13504,12 +13575,12 @@
  },
  "competitive-cyclist:RSX0044": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 26.6
  },
  "competitive-cyclist:RSX008W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 28.02
  },
  "competitive-cyclist:RSX009B": {
@@ -13555,23 +13626,28 @@
  },
  "competitive-cyclist:RSXB050": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.8
  },
  "competitive-cyclist:RSXB051": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 54.2
  },
  "competitive-cyclist:RSXB052": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 33.38
  },
  "competitive-cyclist:RSXB05E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 29.25
+ },
+ "competitive-cyclist:RSXB05H": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 22.5
  },
  "competitive-cyclist:RSXB05Q": {
   "first": "2026-12-05",
@@ -13611,12 +13687,12 @@
  },
  "competitive-cyclist:RSXB05T": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.0
  },
  "competitive-cyclist:RSXB06Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 68.0
  },
  "competitive-cyclist:RSXB076": {
@@ -13635,7 +13711,7 @@
    "was": 896.0
   },
   "last": "2026-12-13",
-  "low": 403.2
+  "low": 370.88
  },
  "competitive-cyclist:RSXB077": {
   "first": "2026-12-05",
@@ -13662,47 +13738,47 @@
  },
  "competitive-cyclist:RSXB07M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 63.0
  },
  "competitive-cyclist:RSXB07N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 93.6
  },
  "competitive-cyclist:RSXB07Y": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.28
  },
  "competitive-cyclist:RSXB07Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 54.6
  },
  "competitive-cyclist:RSXB080": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 405.3
  },
  "competitive-cyclist:RSXB083": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.8
  },
  "competitive-cyclist:RSXB084": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 404.25
  },
  "competitive-cyclist:RSXB085": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 377.3
  },
  "competitive-cyclist:RSXB08C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 35.34
  },
  "competitive-cyclist:RSXB08J": {
@@ -13797,41 +13873,59 @@
  },
  "competitive-cyclist:RSXB08U": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 219.72
  },
  "competitive-cyclist:RSXB08X": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.85
  },
  "competitive-cyclist:RSXB0AT": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.95
  },
  "competitive-cyclist:RSXB0AW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 40.74
  },
  "competitive-cyclist:RSXB0B0": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 30.58
  },
  "competitive-cyclist:RSXB0B7": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 73.95
+ },
+ "competitive-cyclist:RTR1WV9": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Rotor",
+   "category": "electronics",
+   "pct": 0.353,
+   "price": 759.37,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "2INpower SL Dual Sided Gravel 1x Power Meter Crankset",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Frotor-2inpower-sl-dual-sided-gravel-1x-power-meter-crankset",
+   "variant": "",
+   "was": 1174.0
+  },
+  "last": "2026-12-13",
+  "low": 759.37
  },
  "competitive-cyclist:RVJ000O": {
   "first": "2026-12-05",
   "info": {
    "brand": "Roval",
    "category": "cockpit",
-   "pct": 0.4,
-   "price": 359.99,
+   "pct": 0.35,
+   "price": 389.99,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -13873,7 +13967,7 @@
    "variant": "",
    "was": 925.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 416.25
  },
  "competitive-cyclist:RVJ002A": {
@@ -13932,7 +14026,7 @@
  },
  "competitive-cyclist:RVJ002L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 846.3
  },
  "competitive-cyclist:RVJ0034": {
@@ -13947,7 +14041,7 @@
  },
  "competitive-cyclist:RVV002J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 615.12
  },
  "competitive-cyclist:RVV002L": {
@@ -13993,7 +14087,7 @@
  },
  "competitive-cyclist:RVV003X": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 879.45
  },
  "competitive-cyclist:RVV004O": {
@@ -14052,7 +14146,7 @@
  },
  "competitive-cyclist:RVV004U": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1696.99
  },
  "competitive-cyclist:RVV004W": {
@@ -14093,12 +14187,12 @@
  },
  "competitive-cyclist:RVV0050": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1505.99
  },
  "competitive-cyclist:RVV0058": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 2360.99
  },
  "competitive-cyclist:RVV005C": {
@@ -14113,37 +14207,42 @@
  },
  "competitive-cyclist:SCHG01B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 72.92
  },
  "competitive-cyclist:SCO00K9": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 71.99
  },
  "competitive-cyclist:SCOL17L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 118.99
  },
  "competitive-cyclist:SCOL194": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 65.99
+ },
+ "competitive-cyclist:SCOL1ES": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 314.96
  },
  "competitive-cyclist:SCOL1F2": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 314.96
  },
  "competitive-cyclist:SCOL1HV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 3749.99
  },
  "competitive-cyclist:SCOL1HW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6749.99
  },
  "competitive-cyclist:SCOL1HX": {
@@ -14163,22 +14262,40 @@
  },
  "competitive-cyclist:SCOL1JO": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 12000.0
  },
  "competitive-cyclist:SCOL1WF": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 174.99
  },
  "competitive-cyclist:SCOL1WN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6749.99
+ },
+ "competitive-cyclist:SCQ000M": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Specialized",
+   "category": "apparel",
+   "pct": 0.5,
+   "price": 59.99,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Torch 1.0 Cycling Shoe",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-torch-1.0-cycling-shoe-mens",
+   "variant": "",
+   "was": 119.99
+  },
+  "last": "2026-12-13",
+  "low": 59.99
  },
  "competitive-cyclist:SCQ00EM": {
   "first": "2026-12-07",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 83.99
  },
  "competitive-cyclist:SCQ00IH": {
@@ -14224,8 +14341,8 @@
  },
  "competitive-cyclist:SCQ00TT": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 49.99
+  "last": "2026-12-13",
+  "low": 33.75
  },
  "competitive-cyclist:SCQ00UY": {
   "first": "2026-12-05",
@@ -14247,7 +14364,7 @@
  },
  "competitive-cyclist:SCQ00UZ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 224.99
  },
  "competitive-cyclist:SCQ00V0": {
@@ -14265,13 +14382,13 @@
    "variant": "",
    "was": 499.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 324.99
  },
  "competitive-cyclist:SCQ00V9": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 59.99
+  "last": "2026-12-13",
+  "low": 55.99
  },
  "competitive-cyclist:SCQ1WV1": {
   "first": "2026-12-07",
@@ -14293,7 +14410,7 @@
  },
  "competitive-cyclist:SCQ1WVX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 47.21
  },
  "competitive-cyclist:SCQ1WWC": {
@@ -14312,11 +14429,11 @@
    "was": 80.0
   },
   "last": "2026-12-13",
-  "low": 40.0
+  "low": 24.0
  },
  "competitive-cyclist:SCQ1WX8": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 62.93
  },
  "competitive-cyclist:SCQ1WZ4": {
@@ -14339,7 +14456,7 @@
  },
  "competitive-cyclist:SCQ1X05": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 174.99
  },
  "competitive-cyclist:SCQ1X0A": {
@@ -14367,7 +14484,7 @@
  },
  "competitive-cyclist:SCQ1X4D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 4425.0
  },
  "competitive-cyclist:SELA09T": {
@@ -14390,17 +14507,17 @@
    "variant": "",
    "was": 379.9
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 246.94
  },
  "competitive-cyclist:SELA0BM": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 71.0
  },
  "competitive-cyclist:SELA0BU": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 55.0
  },
  "competitive-cyclist:SELA0D1": {
@@ -14418,7 +14535,7 @@
    "variant": "",
    "was": 479.9
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 335.93
  },
  "competitive-cyclist:SHI000M": {
@@ -14428,37 +14545,37 @@
  },
  "competitive-cyclist:SHI000N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.5
  },
  "competitive-cyclist:SHI000T": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 30.83
  },
  "competitive-cyclist:SHI000Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 40.27
  },
  "competitive-cyclist:SHI001I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 77.5
  },
  "competitive-cyclist:SHI002D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 27.0
  },
  "competitive-cyclist:SHI002I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 28.8
  },
  "competitive-cyclist:SHI002Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 26.41
  },
  "competitive-cyclist:SHI005I": {
@@ -14466,8 +14583,8 @@
   "info": {
    "brand": "Shimano",
    "category": "drivetrain",
-   "pct": 0.485,
-   "price": 455.78,
+   "pct": 0.4,
+   "price": 531.0,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -14479,29 +14596,34 @@
   "last": "2026-12-13",
   "low": 455.78
  },
+ "competitive-cyclist:SHI006U": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 20.14
+ },
  "competitive-cyclist:SHI007P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 22.49
  },
  "competitive-cyclist:SHI007U": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 36.0
  },
  "competitive-cyclist:SHI007V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 84.5
  },
  "competitive-cyclist:SHI008G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.0
  },
  "competitive-cyclist:SHI008U": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.24
  },
  "competitive-cyclist:SHI008V": {
@@ -14516,7 +14638,7 @@
  },
  "competitive-cyclist:SHI00AO": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 52.14
  },
  "competitive-cyclist:SHI00B6": {
@@ -14539,13 +14661,18 @@
  },
  "competitive-cyclist:SHI00BD": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 29.25
  },
  "competitive-cyclist:SHI00BJ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 40.58
+ },
+ "competitive-cyclist:SHI00BM": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 29.25
  },
  "competitive-cyclist:SHI00BX": {
   "first": "2026-12-05",
@@ -14559,82 +14686,82 @@
  },
  "competitive-cyclist:SHI00CD": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.22
  },
  "competitive-cyclist:SHI00CF": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 145.0
  },
  "competitive-cyclist:SHI00CG": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 246.42
  },
  "competitive-cyclist:SHI00CH": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 86.88
  },
  "competitive-cyclist:SHI00CL": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 99.19
  },
  "competitive-cyclist:SHI00CR": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 37.5
  },
  "competitive-cyclist:SHI00CS": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.25
  },
  "competitive-cyclist:SHI00DF": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 27.95
  },
  "competitive-cyclist:SHI00DN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 39.86
  },
  "competitive-cyclist:SHI00DQ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 200.68
  },
  "competitive-cyclist:SHI00DR": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 454.23
  },
  "competitive-cyclist:SHI00DS": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 92.39
  },
  "competitive-cyclist:SHI00DT": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 317.85
  },
  "competitive-cyclist:SHI00DU": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 225.0
  },
  "competitive-cyclist:SHI00DV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 225.0
  },
  "competitive-cyclist:SHI00EI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 58.52
  },
  "competitive-cyclist:SHI00EN": {
@@ -14644,32 +14771,32 @@
  },
  "competitive-cyclist:SHI00EO": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 247.5
  },
  "competitive-cyclist:SHI00EP": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 217.5
  },
  "competitive-cyclist:SHI00ET": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 54.94
  },
  "competitive-cyclist:SHI00EV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 115.5
  },
  "competitive-cyclist:SHI00EW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 99.31
  },
  "competitive-cyclist:SHI00EX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 77.44
  },
  "competitive-cyclist:SHI00FP": {
@@ -14692,12 +14819,12 @@
  },
  "competitive-cyclist:SHI00FQ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 30.24
  },
  "competitive-cyclist:SHI00FR": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 21.7
  },
  "competitive-cyclist:SHI00FT": {
@@ -14707,22 +14834,22 @@
  },
  "competitive-cyclist:SHI00FY": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.39
  },
  "competitive-cyclist:SHI00FZ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 63.88
  },
  "competitive-cyclist:SHI00G0": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 190.97
  },
  "competitive-cyclist:SHI00G2": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 203.0
  },
  "competitive-cyclist:SHI00G3": {
@@ -14732,12 +14859,12 @@
  },
  "competitive-cyclist:SHI00G4": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 81.99
  },
  "competitive-cyclist:SHI00GA": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 250.25
  },
  "competitive-cyclist:SHI00HE": {
@@ -14752,87 +14879,87 @@
  },
  "competitive-cyclist:SHI00I4": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.78
  },
  "competitive-cyclist:SHI00KF": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 73.5
  },
  "competitive-cyclist:SHI00KH": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 37.71
  },
  "competitive-cyclist:SHI00KI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 45.0
  },
  "competitive-cyclist:SHI00KK": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 52.5
  },
  "competitive-cyclist:SHI00KL": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 39.97
  },
  "competitive-cyclist:SHI00KN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 35.32
  },
  "competitive-cyclist:SHI00KO": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.25
  },
  "competitive-cyclist:SHI00KV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 29.25
  },
  "competitive-cyclist:SHI00L2": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 325.38
  },
  "competitive-cyclist:SHI00L3": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 303.06
  },
  "competitive-cyclist:SHI00L5": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 401.47
  },
  "competitive-cyclist:SHI00L6": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 75.68
  },
  "competitive-cyclist:SHI00L7": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 212.95
  },
  "competitive-cyclist:SHI00L8": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 223.43
  },
  "competitive-cyclist:SHI00L9": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 198.0
  },
  "competitive-cyclist:SHI00LB": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 99.16
  },
  "competitive-cyclist:SHI00LK": {
@@ -14842,12 +14969,12 @@
  },
  "competitive-cyclist:SHI00LM": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.6
  },
  "competitive-cyclist:SHI00LN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 137.04
  },
  "competitive-cyclist:SHI00MF": {
@@ -14857,27 +14984,32 @@
  },
  "competitive-cyclist:SHI00MK": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.2
  },
  "competitive-cyclist:SHI00MM": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 22.0
  },
  "competitive-cyclist:SHI00MP": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 36.0
+ },
+ "competitive-cyclist:SHI00MQ": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 36.75
  },
  "competitive-cyclist:SHI00MU": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 459.98
  },
  "competitive-cyclist:SHI00MW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 434.99
  },
  "competitive-cyclist:SHI00N4": {
@@ -14902,42 +15034,42 @@
  },
  "competitive-cyclist:SHI00NN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 206.25
  },
  "competitive-cyclist:SHI00NO": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 228.0
  },
  "competitive-cyclist:SHI00NW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 93.75
  },
  "competitive-cyclist:SHI00NX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.0
  },
  "competitive-cyclist:SHI00NY": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 150.0
  },
  "competitive-cyclist:SHI00NZ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 157.5
  },
  "competitive-cyclist:SHI00OQ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 89.38
  },
  "competitive-cyclist:SHI0101": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 22.1
  },
  "competitive-cyclist:SHI0259": {
@@ -14952,12 +15084,12 @@
  },
  "competitive-cyclist:SHI0394": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 25.71
  },
  "competitive-cyclist:SHI0398": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 20.2
  },
  "competitive-cyclist:SHI0430": {
@@ -14972,7 +15104,7 @@
  },
  "competitive-cyclist:SHI0493": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 23.65
  },
  "competitive-cyclist:SHI0513": {
@@ -14982,33 +15114,38 @@
  },
  "competitive-cyclist:SHI0535": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 27.0
  },
  "competitive-cyclist:SHI0625": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 110.5
  },
  "competitive-cyclist:SHI0650": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 96.4
  },
  "competitive-cyclist:SHIU17C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 53.38
  },
  "competitive-cyclist:SHIU182": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.65
  },
  "competitive-cyclist:SHIU183": {
   "first": "2026-12-05",
   "last": "2026-12-08",
   "low": 348.75
+ },
+ "competitive-cyclist:SHIU186": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 60.0
  },
  "competitive-cyclist:SHIU189": {
   "first": "2026-12-05",
@@ -15017,17 +15154,17 @@
  },
  "competitive-cyclist:SHIU18C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 181.55
  },
  "competitive-cyclist:SHIU18D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 164.85
  },
  "competitive-cyclist:SHIU18F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.1
  },
  "competitive-cyclist:SHIU18G": {
@@ -15073,7 +15210,7 @@
  },
  "competitive-cyclist:SHIU18J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.0
  },
  "competitive-cyclist:SHIU18L": {
@@ -15083,12 +15220,12 @@
  },
  "competitive-cyclist:SHIU18M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.0
  },
  "competitive-cyclist:SHIU18O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 58.93
  },
  "competitive-cyclist:SHIU18Z": {
@@ -15111,32 +15248,32 @@
  },
  "competitive-cyclist:SHIU192": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.78
  },
  "competitive-cyclist:SHIU193": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 109.99
  },
  "competitive-cyclist:SHIU195": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 159.0
  },
  "competitive-cyclist:SHIU196": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 169.99
  },
  "competitive-cyclist:SHIU199": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 139.99
  },
  "competitive-cyclist:SHIU19J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 229.99
  },
  "competitive-cyclist:SHIU19L": {
@@ -15159,12 +15296,12 @@
  },
  "competitive-cyclist:SHIU19M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 187.5
  },
  "competitive-cyclist:SHIU19N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 189.99
  },
  "competitive-cyclist:SHIU19Q": {
@@ -15179,7 +15316,7 @@
  },
  "competitive-cyclist:SHIU19S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.94
  },
  "competitive-cyclist:SHIU19U": {
@@ -15189,7 +15326,7 @@
  },
  "competitive-cyclist:SHIU19W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 170.5
  },
  "competitive-cyclist:SHIU1A0": {
@@ -15204,12 +15341,12 @@
  },
  "competitive-cyclist:SHIU1A5": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 27.75
  },
  "competitive-cyclist:SHIU1A6": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 29.64
  },
  "competitive-cyclist:SHIU1AU": {
@@ -15229,7 +15366,7 @@
  },
  "competitive-cyclist:SHIU1C1": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.2
  },
  "competitive-cyclist:SHIU1C2": {
@@ -15244,33 +15381,33 @@
  },
  "competitive-cyclist:SHIU1C6": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.25
  },
  "competitive-cyclist:SHIU1C7": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.0
  },
  "competitive-cyclist:SHIU1C9": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.0
  },
  "competitive-cyclist:SHIU1CA": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 75.0
  },
  "competitive-cyclist:SHIU1CC": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 37.76
  },
  "competitive-cyclist:SHIU1CD": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 78.0
+  "last": "2026-12-13",
+  "low": 71.25
  },
  "competitive-cyclist:SHIU1CF": {
   "first": "2026-12-05",
@@ -15279,32 +15416,37 @@
  },
  "competitive-cyclist:SHIU1CG": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.5
  },
  "competitive-cyclist:SHIU1CH": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 62.55
  },
  "competitive-cyclist:SHIU1CI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 62.48
+ },
+ "competitive-cyclist:SHIU1CJ": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 42.75
  },
  "competitive-cyclist:SHIU1CK": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 52.5
  },
  "competitive-cyclist:SHIU1CN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 23.93
  },
  "competitive-cyclist:SHIU1CR": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 21.45
  },
  "competitive-cyclist:SHIU1CU": {
@@ -15337,7 +15479,7 @@
  },
  "competitive-cyclist:SHIU1DB": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 44.8
  },
  "competitive-cyclist:SHIU1DG": {
@@ -15352,7 +15494,7 @@
  },
  "competitive-cyclist:SHIU1EC": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 169.99
  },
  "competitive-cyclist:SHIU1EI": {
@@ -15396,8 +15538,8 @@
   "info": {
    "brand": "Shimano",
    "category": "wheels",
-   "pct": 0.45,
-   "price": 1256.75,
+   "pct": 0.35,
+   "price": 1485.25,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -15424,22 +15566,27 @@
    "variant": "",
    "was": 2465.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1355.75
  },
  "competitive-cyclist:SHIU1ER": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 50.48
+ },
+ "competitive-cyclist:SHIU1ES": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 20.91
  },
  "competitive-cyclist:SHIU1EV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 28.5
  },
  "competitive-cyclist:SHIU1EW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.52
  },
  "competitive-cyclist:SHIU1FC": {
@@ -15480,12 +15627,12 @@
  },
  "competitive-cyclist:SHIU1FG": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 86.15
  },
  "competitive-cyclist:SHIU1FH": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 338.63
  },
  "competitive-cyclist:SHIU1FX": {
@@ -15513,7 +15660,7 @@
  },
  "competitive-cyclist:SHIU1GE": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 23.09
  },
  "competitive-cyclist:SHIU1GG": {
@@ -15576,27 +15723,27 @@
  },
  "competitive-cyclist:SHIU1GR": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 210.0
  },
  "competitive-cyclist:SHIU1GS": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 102.0
  },
  "competitive-cyclist:SHIU1GT": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 180.0
  },
  "competitive-cyclist:SHIU1GX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 76.5
  },
  "competitive-cyclist:SHIU1HF": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 184.99
  },
  "competitive-cyclist:SHIU1HI": {
@@ -15616,7 +15763,7 @@
  },
  "competitive-cyclist:SHIU1HL": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.2
  },
  "competitive-cyclist:SHIU1HM": {
@@ -15646,23 +15793,23 @@
  },
  "competitive-cyclist:SHIU1HU": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.0
  },
  "competitive-cyclist:SHIU1HZ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.0
  },
  "competitive-cyclist:SHIU1I0": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 147.0
  },
  "competitive-cyclist:SHIU1I8": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 243.75
+  "last": "2026-12-13",
+  "low": 232.5
  },
  "competitive-cyclist:SHIU1IC": {
   "first": "2026-12-05",
@@ -15726,7 +15873,7 @@
  },
  "competitive-cyclist:SHIU1MD": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 91.0
  },
  "competitive-cyclist:SHIU1ME": {
@@ -16127,7 +16274,7 @@
  },
  "competitive-cyclist:SHIU33O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 30.95
  },
  "competitive-cyclist:SHIU345": {
@@ -16222,22 +16369,22 @@
    "variant": "",
    "was": 2618.98
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1586.99
  },
  "competitive-cyclist:SHIU36Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 475.0
  },
  "competitive-cyclist:SHIU371": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 475.0
  },
  "competitive-cyclist:SHIU373": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 480.0
  },
  "competitive-cyclist:SHIU37B": {
@@ -16247,13 +16394,247 @@
  },
  "competitive-cyclist:SHIU37D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 385.0
  },
  "competitive-cyclist:SHIU37F": {
   "first": "2026-12-05",
   "last": "2026-12-13",
   "low": 465.0
+ },
+ "competitive-cyclist:SLC000S": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.259,
+   "price": 137.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "T-Handle Folio",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-t-handle-folio",
+   "variant": "",
+   "was": 185.0
+  },
+  "last": "2026-12-13",
+  "low": 137.0
+ },
+ "competitive-cyclist:SLC000T": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.25,
+   "price": 30.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Italian Army Knife",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-italian-army-knife",
+   "variant": "",
+   "was": 40.0
+  },
+  "last": "2026-12-13",
+  "low": 30.0
+ },
+ "competitive-cyclist:SLCD012": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.26,
+   "price": 111.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Hirobel Frame Clamp",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-hirobel-frame-clamp",
+   "variant": "",
+   "was": 150.0
+  },
+  "last": "2026-12-13",
+  "low": 111.0
+ },
+ "competitive-cyclist:SLCD013": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 33.0
+ },
+ "competitive-cyclist:SLCD015": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 44.0
+ },
+ "competitive-cyclist:SLCD01B": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Silca",
+   "category": "cockpit",
+   "pct": 0.12,
+   "price": 44.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Nastro Cuscino Bar Tape",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-nastro-cuscino-bar-tape",
+   "variant": "",
+   "was": 50.0
+  },
+  "last": "2026-12-13",
+  "low": 44.0
+ },
+ "competitive-cyclist:SLCD01W": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 74.0
+ },
+ "competitive-cyclist:SLCD028": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 22.0
+ },
+ "competitive-cyclist:SLCD029": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.133,
+   "price": 26.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Ultimate Brake And Drivetrain Cleaner",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-ultimate-brake-and-drivetrain-cleaner",
+   "variant": "",
+   "was": 30.0
+  },
+  "last": "2026-12-13",
+  "low": 26.0
+ },
+ "competitive-cyclist:SLCD02A": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 26.0
+ },
+ "competitive-cyclist:SLCD02B": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 39.0
+ },
+ "competitive-cyclist:SLCD02L": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 30.0
+ },
+ "competitive-cyclist:SLCD02M": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 31.0
+ },
+ "competitive-cyclist:SLCD02N": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 31.0
+ },
+ "competitive-cyclist:SLCD02O": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 109.0
+ },
+ "competitive-cyclist:SLCD02P": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 22.0
+ },
+ "competitive-cyclist:SLCD02S": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Silca",
+   "category": "tools",
+   "pct": 0.26,
+   "price": 74.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Chain Waxing System",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-chain-waxing-system",
+   "variant": "",
+   "was": 99.99
+  },
+  "last": "2026-12-13",
+  "low": 74.0
+ },
+ "competitive-cyclist:SLCD02T": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 21.0
+ },
+ "competitive-cyclist:SLCD02U": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.276,
+   "price": 21.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "EnduranceChip Hot Wax Additive",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-endurancechip-hot-wax-additive",
+   "variant": "",
+   "was": 29.0
+  },
+  "last": "2026-12-13",
+  "low": 21.0
+ },
+ "competitive-cyclist:SLCD02V": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.276,
+   "price": 21.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "SpeedChip Hot Wax Additive",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsilca-speedchip-hot-wax-additive",
+   "variant": "",
+   "was": 29.0
+  },
+  "last": "2026-12-13",
+  "low": 21.0
+ },
+ "competitive-cyclist:SLCD033": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 63.0
+ },
+ "competitive-cyclist:SLCD034": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 73.0
+ },
+ "competitive-cyclist:SLCD035": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 34.0
+ },
+ "competitive-cyclist:SLCD03C": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 95.0
+ },
+ "competitive-cyclist:SLCD03H": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 21.0
+ },
+ "competitive-cyclist:SLCD03I": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 24.0
  },
  "competitive-cyclist:SLCD03Q": {
   "first": "2026-12-05",
@@ -16288,7 +16669,7 @@
    "variant": "",
    "was": 188.99
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 169.99
  },
  "competitive-cyclist:SLCD03W": {
@@ -16303,83 +16684,101 @@
  },
  "competitive-cyclist:SLCD04A": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 213.99
  },
  "competitive-cyclist:SMI00HX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 120.0
  },
  "competitive-cyclist:SMI00KV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 171.0
  },
  "competitive-cyclist:SMI00KW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 171.0
+ },
+ "competitive-cyclist:SMIZ998": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 57.0
  },
  "competitive-cyclist:SMIZ99F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 262.5
  },
  "competitive-cyclist:SMIZ9G9": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 90.0
  },
  "competitive-cyclist:SMIZ9GC": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.0
  },
  "competitive-cyclist:SMIZ9HY": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 149.5
  },
  "competitive-cyclist:SMIZ9HZ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 138.0
  },
  "competitive-cyclist:SNZK1N3": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 4099.0
  },
  "competitive-cyclist:SNZK1NS": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 5799.0
+  "low": 5149.0
  },
  "competitive-cyclist:SNZK1NV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 7949.0
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.251,
+   "price": 6999.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Blur CC TR X0 AXS Transmission Carbon Wheel Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-blur-cc-tr-x0-axs-transmission-carbon-wheel-mountain-bike",
+   "variant": "",
+   "was": 9349.0
+  },
+  "last": "2026-12-13",
+  "low": 6999.0
  },
  "competitive-cyclist:SNZK1NW": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 9949.0
+  "last": "2026-12-13",
+  "low": 8749.0
  },
  "competitive-cyclist:SNZK1NX": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 7949.0
+  "low": 6999.0
  },
  "competitive-cyclist:SNZK1NY": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 11449.0
+  "last": "2026-12-13",
+  "low": 10099.0
  },
  "competitive-cyclist:SNZK1O2": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 3249.0
+  "low": 3049.0
  },
  "competitive-cyclist:SNZK1O3": {
   "first": "2026-12-05",
@@ -16396,16 +16795,16 @@
    "variant": "",
    "was": 9349.0
   },
-  "last": "2026-12-12",
-  "low": 7499.0
+  "last": "2026-12-13",
+  "low": 6999.0
  },
  "competitive-cyclist:SNZK1O4": {
   "first": "2026-12-05",
   "info": {
    "brand": "Santa Cruz Bicycles",
    "category": "bikes",
-   "pct": 0.199,
-   "price": 6649.0,
+   "pct": 0.253,
+   "price": 6199.0,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -16415,7 +16814,12 @@
    "was": 8299.0
   },
   "last": "2026-12-13",
-  "low": 6649.0
+  "low": 6199.0
+ },
+ "competitive-cyclist:SNZK1OE": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 7099.0
  },
  "competitive-cyclist:SNZK1OF": {
   "first": "2026-12-05",
@@ -16440,8 +16844,8 @@
   "info": {
    "brand": "Santa Cruz Bicycles",
    "category": "bikes",
-   "pct": 0.198,
-   "price": 7499.0,
+   "pct": 0.251,
+   "price": 6999.0,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -16451,7 +16855,7 @@
    "was": 9349.0
   },
   "last": "2026-12-13",
-  "low": 7499.0
+  "low": 6999.0
  },
  "competitive-cyclist:SNZK1OK": {
   "first": "2026-12-05",
@@ -16469,7 +16873,7 @@
    "was": 8299.0
   },
   "last": "2026-12-13",
-  "low": 6649.0
+  "low": 6199.0
  },
  "competitive-cyclist:SNZK1OL": {
   "first": "2026-12-05",
@@ -16486,28 +16890,28 @@
    "variant": "",
    "was": 11399.0
   },
-  "last": "2026-12-12",
-  "low": 9099.0
+  "last": "2026-12-13",
+  "low": 8549.0
  },
  "competitive-cyclist:SNZK1OM": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 6149.0
+  "low": 5799.0
  },
  "competitive-cyclist:SNZK1ON": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 3549.0
+  "low": 3349.0
  },
  "competitive-cyclist:SNZK1OO": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 8299.0
+  "low": 7799.0
  },
  "competitive-cyclist:SNZK1OP": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 7399.0
+  "last": "2026-12-13",
+  "low": 6949.0
  },
  "competitive-cyclist:SNZK1OQ": {
   "first": "2026-12-05",
@@ -16525,15 +16929,15 @@
    "was": 7249.0
   },
   "last": "2026-12-13",
-  "low": 5799.0
+  "low": 5449.0
  },
  "competitive-cyclist:SNZK1OR": {
   "first": "2026-12-05",
   "info": {
    "brand": "Santa Cruz Bicycles",
    "category": "bikes",
-   "pct": 0.2,
-   "price": 7799.0,
+   "pct": 0.251,
+   "price": 7299.0,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -16543,7 +16947,7 @@
    "was": 9749.0
   },
   "last": "2026-12-13",
-  "low": 7799.0
+  "low": 7299.0
  },
  "competitive-cyclist:SNZK1OS": {
   "first": "2026-12-05",
@@ -16561,16 +16965,16 @@
    "was": 8699.0
   },
   "last": "2026-12-13",
-  "low": 6949.0
+  "low": 6499.0
  },
  "competitive-cyclist:SNZK1OT": {
   "first": "2026-12-05",
   "last": "2026-12-13",
-  "low": 3349.0
+  "low": 3149.0
  },
  "competitive-cyclist:SNZK1OU": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 5799.0
  },
  "competitive-cyclist:SNZK1OV": {
@@ -16593,13 +16997,18 @@
  },
  "competitive-cyclist:SNZK1P0": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 4049.0
+ },
+ "competitive-cyclist:SNZK1P5": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 8349.0
  },
  "competitive-cyclist:SNZK1PL": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 4849.0
+  "last": "2026-12-13",
+  "low": 4249.0
  },
  "competitive-cyclist:SNZK1PP": {
   "first": "2026-12-05",
@@ -16608,12 +17017,12 @@
  },
  "competitive-cyclist:SNZK1PQ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 7749.0
  },
  "competitive-cyclist:SNZK1PR": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 8649.0
  },
  "competitive-cyclist:SNZK1PS": {
@@ -16623,12 +17032,12 @@
  },
  "competitive-cyclist:SNZK1Q0": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 5199.0
+  "last": "2026-12-13",
+  "low": 4899.0
  },
  "competitive-cyclist:SNZK1Q8": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6649.0
  },
  "competitive-cyclist:SNZK1Q9": {
@@ -16638,12 +17047,12 @@
  },
  "competitive-cyclist:SNZK1QH": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 5799.0
  },
  "competitive-cyclist:SNZK1QJ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6649.0
  },
  "competitive-cyclist:SNZK1QK": {
@@ -16651,9 +17060,34 @@
   "last": "2026-12-13",
   "low": 6949.0
  },
+ "competitive-cyclist:SNZK1QL": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 3549.0
+ },
+ "competitive-cyclist:SNZK1QM": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 5799.0
+ },
+ "competitive-cyclist:SNZK1QN": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 6399.0
+ },
+ "competitive-cyclist:SNZK1QO": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 2399.0
+ },
+ "competitive-cyclist:SNZK1QP": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 4299.0
+ },
  "competitive-cyclist:SNZK1QR": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 4649.0
  },
  "competitive-cyclist:SNZK1QS": {
@@ -16676,12 +17110,12 @@
  },
  "competitive-cyclist:SNZK1QT": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 8549.0
  },
  "competitive-cyclist:SNZK1QU": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 9599.0
  },
  "competitive-cyclist:SNZK1QV": {
@@ -16691,27 +17125,27 @@
  },
  "competitive-cyclist:SNZK1RK": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6750.0
  },
  "competitive-cyclist:SNZK1RM": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6000.0
  },
  "competitive-cyclist:SNZK1SI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 7299.0
  },
  "competitive-cyclist:SRM001F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 52.5
  },
  "competitive-cyclist:SRM002K": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 187.2
  },
  "competitive-cyclist:SRM005R": {
@@ -16734,32 +17168,32 @@
  },
  "competitive-cyclist:SRM006Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 102.7
  },
  "competitive-cyclist:SRM007P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 130.61
  },
  "competitive-cyclist:SRM007R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 231.7
  },
  "competitive-cyclist:SRM008A": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 132.0
  },
  "competitive-cyclist:SRM008B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 108.35
  },
  "competitive-cyclist:SRM009R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 69.6
  },
  "competitive-cyclist:SRM009X": {
@@ -16769,17 +17203,17 @@
  },
  "competitive-cyclist:SRM00AH": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 80.25
  },
  "competitive-cyclist:SRM00AI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 85.6
  },
  "competitive-cyclist:SRM00BG": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 593.6
  },
  "competitive-cyclist:SRM00BJ": {
@@ -16787,34 +17221,39 @@
   "last": "2026-12-13",
   "low": 166.03
  },
+ "competitive-cyclist:SRM00BP": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "low": 121.6
+ },
  "competitive-cyclist:SRM00BV": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 57.75
  },
  "competitive-cyclist:SRM00CQ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 96.0
  },
  "competitive-cyclist:SRM00CU": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 182.25
  },
  "competitive-cyclist:SRM00CX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 415.5
  },
  "competitive-cyclist:SRM00CY": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 443.2
  },
  "competitive-cyclist:SRM00D0": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 226.2
  },
  "competitive-cyclist:SRM00D1": {
@@ -16824,82 +17263,82 @@
  },
  "competitive-cyclist:SRM00D4": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 28.8
  },
  "competitive-cyclist:SRM00D7": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 28.28
  },
  "competitive-cyclist:SRM00DX": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 87.75
  },
  "competitive-cyclist:SRM00DZ": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 92.38
  },
  "competitive-cyclist:SRM00F5": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 20.83
  },
  "competitive-cyclist:SRM00FP": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 69.6
  },
  "competitive-cyclist:SRM00G6": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 116.8
  },
  "competitive-cyclist:SRM00G7": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 263.9
  },
  "competitive-cyclist:SRM00G8": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 153.02
  },
  "competitive-cyclist:SRM00G9": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 151.0
  },
  "competitive-cyclist:SRM00GD": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 20.25
  },
  "competitive-cyclist:SRM00GI": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 258.4
  },
  "competitive-cyclist:SRM00GK": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 85.6
  },
  "competitive-cyclist:SRM00GL": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 80.25
  },
  "competitive-cyclist:SRM00GM": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 80.25
  },
  "competitive-cyclist:SRM00GN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 96.0
  },
  "competitive-cyclist:SRM00H4": {
@@ -16917,27 +17356,27 @@
    "variant": "",
    "was": 483.0
   },
-  "last": "2026-12-06",
+  "last": "2026-12-13",
   "low": 386.4
  },
  "competitive-cyclist:SRM0159": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 22.4
  },
  "competitive-cyclist:SRM0334": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 36.8
  },
  "competitive-cyclist:SRM0358": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.8
  },
  "competitive-cyclist:SRM0378": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.8
  },
  "competitive-cyclist:SRM0514": {
@@ -16947,17 +17386,17 @@
  },
  "competitive-cyclist:SRMD11M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 393.01
  },
  "competitive-cyclist:SRMD12O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 76.19
  },
  "competitive-cyclist:SRMD12Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.4
  },
  "competitive-cyclist:SRMD12V": {
@@ -16967,22 +17406,22 @@
  },
  "competitive-cyclist:SRMD12Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 218.91
  },
  "competitive-cyclist:SRMD13P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 443.2
  },
  "competitive-cyclist:SRMD144": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 77.0
  },
  "competitive-cyclist:SRMD145": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 84.0
  },
  "competitive-cyclist:SRMD146": {
@@ -16990,8 +17429,8 @@
   "info": {
    "brand": "SRAM",
    "category": "electronics",
-   "pct": 0.45,
-   "price": 202.4,
+   "pct": 0.35,
+   "price": 239.2,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -17005,7 +17444,7 @@
  },
  "competitive-cyclist:SRMD149": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 136.5
  },
  "competitive-cyclist:SRMD14E": {
@@ -17013,8 +17452,8 @@
   "info": {
    "brand": "SRAM",
    "category": "brakes",
-   "pct": 0.5,
-   "price": 130.0,
+   "pct": 0.4,
+   "price": 156.0,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -17028,63 +17467,81 @@
  },
  "competitive-cyclist:SRMD14I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 128.8
  },
  "competitive-cyclist:SRMD14L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 473.2
  },
  "competitive-cyclist:SRMD14M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 80.8
  },
  "competitive-cyclist:SRMD14N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 80.8
  },
  "competitive-cyclist:SRMD15G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 184.1
  },
  "competitive-cyclist:SRMD15I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 157.8
  },
  "competitive-cyclist:SRMD15K": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 208.31
  },
  "competitive-cyclist:SRMD15O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 42.4
  },
  "competitive-cyclist:SRMD15R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.96
  },
  "competitive-cyclist:SRMD15T": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 95.9
  },
  "competitive-cyclist:SRMD15Y": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 66.51
  },
  "competitive-cyclist:SRMD16Y": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 85.6
+ },
+ "competitive-cyclist:SRMD173": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.272,
+   "price": 131.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "XX SL Eagle Transmission 12-Speed Chain",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-xx-sl-eagle-transmission-12-speed-chain",
+   "variant": "",
+   "was": 180.0
+  },
+  "last": "2026-12-13",
+  "low": 131.0
  },
  "competitive-cyclist:SRMD174": {
   "first": "2026-12-05",
@@ -17106,12 +17563,12 @@
  },
  "competitive-cyclist:SRMD175": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 113.23
  },
  "competitive-cyclist:SRMD176": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 103.75
  },
  "competitive-cyclist:SRMD17D": {
@@ -17175,32 +17632,32 @@
  },
  "competitive-cyclist:SRMD181": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 165.0
  },
  "competitive-cyclist:SRMD182": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 71.5
  },
  "competitive-cyclist:SRMD18N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 182.13
  },
  "competitive-cyclist:SRMD18O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 280.0
  },
  "competitive-cyclist:SRMD19C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 109.6
  },
  "competitive-cyclist:SRMD19D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 27.3
  },
  "competitive-cyclist:SRMD1A3": {
@@ -17228,22 +17685,22 @@
  },
  "competitive-cyclist:SRMD1AF": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.8
  },
  "competitive-cyclist:SRMD1AN": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 40.5
  },
  "competitive-cyclist:SRMD1B3": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 61.75
  },
  "competitive-cyclist:SRMD1B6": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 72.0
  },
  "competitive-cyclist:SRMD1B7": {
@@ -17261,7 +17718,7 @@
    "variant": "",
    "was": 40.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 30.0
  },
  "competitive-cyclist:SRMD1B8": {
@@ -17307,12 +17764,12 @@
  },
  "competitive-cyclist:SRMD1BY": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 28.0
  },
  "competitive-cyclist:SRMD1C1": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.13
  },
  "competitive-cyclist:SRMD1C3": {
@@ -17330,7 +17787,7 @@
    "variant": "",
    "was": 34.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 23.8
  },
  "competitive-cyclist:SRMD1C7": {
@@ -17389,7 +17846,7 @@
  },
  "competitive-cyclist:SRMD1CP": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 85.6
  },
  "competitive-cyclist:SRMD1DE": {
@@ -17417,117 +17874,117 @@
  },
  "competitive-cyclist:SZZB013": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 74.25
+  "last": "2026-12-13",
+  "low": 49.5
  },
  "competitive-cyclist:TOP000F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 62.36
  },
  "competitive-cyclist:TOP000U": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 46.21
  },
  "competitive-cyclist:TOP001N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 431.96
  },
  "competitive-cyclist:TOP002J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 47.96
  },
  "competitive-cyclist:TOPB03K": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 64.97
  },
  "competitive-cyclist:TOPB03L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 63.96
  },
  "competitive-cyclist:TOPB03O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 62.36
  },
  "competitive-cyclist:TOPB03R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.97
  },
  "competitive-cyclist:TOPB049": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 45.96
  },
  "competitive-cyclist:TOPB04A": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 40.47
  },
  "competitive-cyclist:TOPB04D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 47.96
  },
  "competitive-cyclist:TOPB05A": {
   "first": "2026-12-05",
-  "last": "2026-12-06",
+  "last": "2026-12-13",
   "low": 271.96
  },
  "competitive-cyclist:TOPB05D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 99.96
  },
  "competitive-cyclist:TOPB05G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 74.36
  },
  "competitive-cyclist:TOPB05I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 66.36
  },
  "competitive-cyclist:TOPB05J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.36
  },
  "competitive-cyclist:TOPB068": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.97
  },
  "competitive-cyclist:TOPB06M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 23.83
  },
  "competitive-cyclist:TOPB06N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.57
  },
  "competitive-cyclist:TOPB06V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 55.36
  },
  "competitive-cyclist:TOPB07B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 30.36
  },
  "competitive-cyclist:TOPB07Y": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 35.96
  },
  "competitive-cyclist:TRPA015": {
@@ -17542,7 +17999,7 @@
  },
  "competitive-cyclist:TRPA01I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 59.99
  },
  "competitive-cyclist:VIT003V": {
@@ -17552,102 +18009,102 @@
  },
  "competitive-cyclist:VIT004C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 37.6
  },
  "competitive-cyclist:VIT004E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.9
  },
  "competitive-cyclist:VIT004M": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.9
  },
  "competitive-cyclist:VIT004N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 66.03
  },
  "competitive-cyclist:VIT004O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 40.5
  },
  "competitive-cyclist:VIT004W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.2
  },
  "competitive-cyclist:VIT005J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 30.6
+  "last": "2026-12-13",
+  "low": 20.4
  },
  "competitive-cyclist:VIT005K": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 31.0
  },
  "competitive-cyclist:VIT005L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 38.5
+  "last": "2026-12-13",
+  "low": 23.1
  },
  "competitive-cyclist:VIT005U": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.2
  },
  "competitive-cyclist:VIT005W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.2
  },
  "competitive-cyclist:VIT005Y": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.2
  },
  "competitive-cyclist:VIT006A": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 34.2
  },
  "competitive-cyclist:VITC035": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 45.0
  },
  "competitive-cyclist:VITC038": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 72.74
  },
  "competitive-cyclist:VITC039": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.9
  },
  "competitive-cyclist:VITC03B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.9
  },
  "competitive-cyclist:VITC03K": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.99
  },
  "competitive-cyclist:VITC03V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.99
  },
  "competitive-cyclist:VITC042": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.0
  },
  "competitive-cyclist:VITC044": {
@@ -17657,57 +18114,57 @@
  },
  "competitive-cyclist:VITC04E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 80.24
  },
  "competitive-cyclist:VITC04N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
-  "low": 25.5
+  "last": "2026-12-13",
+  "low": 20.4
  },
  "competitive-cyclist:VITC052": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 54.99
  },
  "competitive-cyclist:VITC054": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 68.99
  },
  "competitive-cyclist:VITC056": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 75.99
  },
  "competitive-cyclist:VITC07Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 146.99
  },
  "competitive-cyclist:VITC087": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 64.99
  },
  "competitive-cyclist:VITC089": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 109.04
  },
  "competitive-cyclist:VITC08B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.99
  },
  "competitive-cyclist:VITC08D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 54.99
  },
  "competitive-cyclist:VITC08H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 68.99
  },
  "competitive-cyclist:VITC08N": {
@@ -17717,12 +18174,12 @@
  },
  "competitive-cyclist:VITC08P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 74.99
  },
  "competitive-cyclist:VITC08R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 67.99
  },
  "competitive-cyclist:VITC08T": {
@@ -17755,132 +18212,132 @@
  },
  "competitive-cyclist:VITC099": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 71.99
  },
  "competitive-cyclist:VITC09B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 82.99
  },
  "competitive-cyclist:VITC09D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 66.99
  },
  "competitive-cyclist:VITC09F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 65.99
  },
  "competitive-cyclist:VITC09H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 74.99
  },
  "competitive-cyclist:VITC09J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 74.99
  },
  "competitive-cyclist:VITC09L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 74.99
  },
  "competitive-cyclist:VITC09R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 51.99
  },
  "competitive-cyclist:VST000Z": {
   "first": "2026-12-09",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 45.5
  },
  "competitive-cyclist:VSTB009": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 462.0
  },
  "competitive-cyclist:VSTB00E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 462.0
  },
  "competitive-cyclist:VSTB00Q": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 210.5
  },
  "competitive-cyclist:VSTB00R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1491.6
  },
  "competitive-cyclist:VSTB00S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1268.0
  },
  "competitive-cyclist:VSTB00V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 20.35
  },
  "competitive-cyclist:VSTB00W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1652.7
  },
  "competitive-cyclist:VSTB011": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 33.39
  },
  "competitive-cyclist:VSTB019": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 2313.99
  },
  "competitive-cyclist:VSTB01S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 605.99
  },
  "competitive-cyclist:VSTB01T": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 676.99
  },
  "competitive-cyclist:VSTB02B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 2364.99
  },
  "competitive-cyclist:VSTB02D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1634.99
  },
  "competitive-cyclist:VSTB02F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 656.99
  },
  "competitive-cyclist:VSTB02L": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 727.99
  },
  "competitive-cyclist:VSTB02N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 391.0
  },
  "competitive-cyclist:VSTB02P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 285.48
  },
  "competitive-cyclist:WFCA013": {
@@ -17903,7 +18360,7 @@
  },
  "competitive-cyclist:WFCA01P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.67
  },
  "competitive-cyclist:WFCA01Q": {
@@ -17942,19 +18399,37 @@
   "last": "2026-12-13",
   "low": 54.45
  },
+ "competitive-cyclist:WFCA059": {
+  "first": "2026-12-13",
+  "info": {
+   "brand": "Wolf Tooth Components",
+   "category": "cockpit",
+   "pct": 0.2,
+   "price": 27.96,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Lock-On Fat Paw Grip",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fwolf-tooth-components-lock-on-fat-paw-grip",
+   "variant": "",
+   "was": 34.95
+  },
+  "last": "2026-12-13",
+  "low": 27.96
+ },
  "competitive-cyclist:WTB003F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.21
  },
  "competitive-cyclist:WTBF13H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.71
  },
  "competitive-cyclist:WTBF13I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.71
  },
  "competitive-cyclist:WTBF13S": {
@@ -17974,17 +18449,17 @@
  },
  "competitive-cyclist:WTBF13V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 97.46
  },
  "competitive-cyclist:WTBF13W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.71
  },
  "competitive-cyclist:WTBF13Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.71
  },
  "competitive-cyclist:WTBF143": {
@@ -17994,37 +18469,37 @@
  },
  "competitive-cyclist:WTBF14E": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.98
  },
  "competitive-cyclist:WTBF14I": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 38.48
  },
  "competitive-cyclist:WTBF14J": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.71
  },
  "competitive-cyclist:WTBF14O": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.71
  },
  "competitive-cyclist:WTBF154": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 243.71
  },
  "competitive-cyclist:WTBF156": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.71
  },
  "competitive-cyclist:WTBF157": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 89.96
  },
  "competitive-cyclist:WTBF15C": {
@@ -18034,17 +18509,17 @@
  },
  "competitive-cyclist:WTBF15F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.71
  },
  "competitive-cyclist:WTBF15G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.71
  },
  "competitive-cyclist:WTBF15H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.71
  },
  "competitive-cyclist:WTBF15L": {
@@ -18054,22 +18529,22 @@
  },
  "competitive-cyclist:WTBF15P": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 89.96
  },
  "competitive-cyclist:WTBF15R": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 56.21
  },
  "competitive-cyclist:WTBF15S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 32.98
  },
  "competitive-cyclist:WTBF15X": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 22.46
  },
  "competitive-cyclist:WTBF160": {
@@ -18079,42 +18554,42 @@
  },
  "competitive-cyclist:WTBF162": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.71
  },
  "competitive-cyclist:WTBF165": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.71
  },
  "competitive-cyclist:WTBF169": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 172.46
  },
  "competitive-cyclist:WTBF16A": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 78.71
  },
  "competitive-cyclist:WTBF16B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 97.46
  },
  "competitive-cyclist:WTBF16C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 172.46
  },
  "competitive-cyclist:WTBF16D": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 97.46
  },
  "competitive-cyclist:WTBF16H": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 22.46
  },
  "competitive-cyclist:WTBF16J": {
@@ -18124,7 +18599,7 @@
  },
  "competitive-cyclist:WTBF16Z": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 67.46
  },
  "competitive-cyclist:WTBF170": {
@@ -18134,27 +18609,27 @@
  },
  "competitive-cyclist:WTBF172": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 67.46
  },
  "competitive-cyclist:WTBF17C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 562.46
  },
  "competitive-cyclist:WTBF17G": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 247.45
  },
  "competitive-cyclist:WTBF17W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 59.96
  },
  "competitive-cyclist:WTBF17Y": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 59.96
  },
  "competitive-cyclist:YTIR1OT": {
@@ -18182,7 +18657,7 @@
    "variant": "",
    "was": 6200.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 4749.99
  },
  "competitive-cyclist:YTIR1P2": {
@@ -18205,7 +18680,7 @@
  },
  "competitive-cyclist:YTIR1P3": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 6249.99
  },
  "competitive-cyclist:YTIR1P7": {
@@ -18279,27 +18754,40 @@
  },
  "competitive-cyclist:ZIP000F": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "info": {
+   "brand": "Zipp",
+   "category": "cockpit",
+   "pct": 0.259,
+   "price": 87.38,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Service Course SL-88 Handlebar",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-service-course-sl-88-handlebar",
+   "variant": "",
+   "was": 118.0
+  },
+  "last": "2026-12-13",
   "low": 87.38
  },
  "competitive-cyclist:ZIP004N": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 43.2
  },
  "competitive-cyclist:ZIP006W": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 74.55
  },
  "competitive-cyclist:ZIP007V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 60.6
  },
  "competitive-cyclist:ZIP0122": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 120.8
  },
  "competitive-cyclist:ZIP0220": {
@@ -18322,7 +18810,7 @@
  },
  "competitive-cyclist:ZIPZ048": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 100.38
  },
  "competitive-cyclist:ZIPZ049": {
@@ -18340,7 +18828,7 @@
    "variant": "",
    "was": 59.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 47.2
  },
  "competitive-cyclist:ZIPZ04L": {
@@ -18381,22 +18869,22 @@
  },
  "competitive-cyclist:ZIPZ056": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.0
  },
  "competitive-cyclist:ZIPZ057": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 48.0
  },
  "competitive-cyclist:ZIPZ05B": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 47.2
  },
  "competitive-cyclist:ZIPZ05C": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 47.67
  },
  "competitive-cyclist:ZIPZ05D": {
@@ -18504,7 +18992,7 @@
    "variant": "",
    "was": 120.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 96.0
  },
  "competitive-cyclist:ZIPZ05V": {
@@ -18617,8 +19105,8 @@
   "info": {
    "brand": "Zipp",
    "category": "wheels",
-   "pct": 0.4,
-   "price": 1392.6,
+   "pct": 0.35,
+   "price": 1508.65,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -18640,8 +19128,8 @@
   "info": {
    "brand": "Zipp",
    "category": "wheels",
-   "pct": 0.45,
-   "price": 1276.55,
+   "pct": 0.35,
+   "price": 1508.65,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -18673,7 +19161,7 @@
  },
  "competitive-cyclist:ZIPZ06V": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 35.09
  },
  "competitive-cyclist:ZIPZ06W": {
@@ -18691,7 +19179,7 @@
    "variant": "",
    "was": 1400.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 929.99
  },
  "competitive-cyclist:ZIPZ072": {
@@ -18714,7 +19202,7 @@
  },
  "competitive-cyclist:ZIPZ074": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 24.0
  },
  "competitive-cyclist:ZIPZ077": {
@@ -18737,7 +19225,7 @@
    "variant": "",
    "was": 80.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 64.0
  },
  "competitive-cyclist:ZIPZ07C": {
@@ -18773,7 +19261,7 @@
    "variant": "",
    "was": 80.0
   },
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 64.0
  },
  "competitive-cyclist:ZIPZ07S": {
@@ -18829,7 +19317,7 @@
  },
  "competitive-cyclist:ZIPZ09S": {
   "first": "2026-12-05",
-  "last": "2026-12-12",
+  "last": "2026-12-13",
   "low": 1300.0
  },
  "competitive-cyclist:ZIPZ09U": {
