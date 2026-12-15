@@ -6,9 +6,9 @@ slug: headset-standards-guide
 categories: ["Bike Builds"]
 tags: ["Headsets", "Bike Building", "Forks", "Compatibility"]
 cover:
-  image: "/images/crux-2024.webp"
-  alt: "Specialized Crux gravel bike build"
-  caption: "Photo: Mizubikes"
+  image: "/images/headset-hero.webp"
+  alt: "Chris King headset laid out: GripLock top cap, upper and lower bearings, crown race and compression bolt"
+  caption: "A Chris King headset, taken apart. Photo: Mizubikes"
   relative: false
 draft: false
 ---
