@@ -58,6 +58,11 @@
   "last": "2026-12-13",
   "low": 69.99
  },
+ "bikes-online:10028660752676": {
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "low": 249.99
+ },
  "bikes-online:10028660785444": {
   "first": "2026-12-08",
   "last": "2026-12-14",
@@ -163,6 +168,11 @@
   "first": "2026-12-08",
   "last": "2026-12-14",
   "low": 299.99
+ },
+ "bikes-online:10059773346084": {
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "low": 649.99
  },
  "bikes-online:10062560100644": {
   "first": "2026-11-16",
@@ -5490,6 +5500,11 @@
   "last": "2026-11-30",
   "low": 91.0
  },
+ "btd:s6ssf": {
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "low": 36.0
+ },
  "btd:sa103": {
   "first": "2026-11-20",
   "last": "2026-11-30",
@@ -8860,7 +8875,7 @@
  },
  "btd:tpqw5": {
   "first": "2026-11-25",
-  "last": "2026-12-09",
+  "last": "2026-12-14",
   "low": 123.96
  },
  "btd:tpr4k": {
@@ -13606,8 +13621,8 @@
   "info": {
    "brand": "RockShox",
    "category": "suspension",
-   "pct": 0.443,
-   "price": 479.75,
+   "pct": 0.35,
+   "price": 559.65,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -13700,8 +13715,8 @@
   "info": {
    "brand": "RockShox",
    "category": "suspension",
-   "pct": 0.55,
-   "price": 403.2,
+   "pct": 0.586,
+   "price": 370.88,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -16788,6 +16803,19 @@
  },
  "competitive-cyclist:SNZK1NW": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.252,
+   "price": 8749.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Blur CC TR XX AXS Transmission Carbon Wheel Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-blur-cc-tr-xx-axs-transmission-carbon-wheel-mountain-bike",
+   "variant": "",
+   "was": 11699.0
+  },
   "last": "2026-12-14",
   "low": 8749.0
  },
@@ -16944,8 +16972,8 @@
   "info": {
    "brand": "Santa Cruz Bicycles",
    "category": "bikes",
-   "pct": 0.2,
-   "price": 5799.0,
+   "pct": 0.248,
+   "price": 5449.0,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -17033,6 +17061,19 @@
  },
  "competitive-cyclist:SNZK1PL": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.254,
+   "price": 4249.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Blur Trail C Eagle 90 Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-blur-trail-c-eagle-90-mountain-bike",
+   "variant": "",
+   "was": 5699.0
+  },
   "last": "2026-12-14",
   "low": 4249.0
  },
@@ -18821,8 +18862,8 @@
   "info": {
    "brand": "Zipp",
    "category": "brakes",
-   "pct": 0.2,
-   "price": 37.6,
+   "pct": 0.15,
+   "price": 39.95,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -26661,6 +26702,11 @@
   "last": "2026-12-02",
   "low": 26.24
  },
+ "incycle:5174646866051": {
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "low": 24.97
+ },
  "incycle:5174681370755": {
   "first": "2026-11-16",
   "last": "2026-11-16",
@@ -29075,8 +29121,8 @@
    "store": "incycle",
    "store_name": "inCycle",
    "title": "Stumpjumper 15 Alloy Frameset  - FOX FLOAT GENIE Performance (2025)",
-   "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-alloy-frame?variant=44549932908675",
-   "variant": "Satin Obsidian / Silver Dust / S1",
+   "url": "https://www.incycle.com/products/2025-specialized-stumpjumper-15-alloy-frame?variant=44549932646531",
+   "variant": "Satin Obsidian / Silver Dust / S6",
    "was": 2099.99
   },
   "last": "2026-12-14",
@@ -30253,6 +30299,11 @@
   "last": "2026-12-14",
   "low": 10999.99,
   "seed": true
+ },
+ "incycle:8633448169603": {
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "low": 5599.99
  },
  "incycle:8633448202371": {
   "first": "2026-12-08",
@@ -32500,8 +32551,8 @@
   "info": {
    "brand": "POC",
    "category": "apparel",
-   "pct": 0.346,
-   "price": 179.77,
+   "pct": 0.455,
+   "price": 149.77,
    "sponsored": false,
    "store": "mikes-bikes",
    "store_name": "Mike's Bikes",
@@ -32511,7 +32562,7 @@
    "was": 275.0
   },
   "last": "2026-12-14",
-  "low": 179.77
+  "low": 149.77
  },
  "mikes-bikes:6847478333509": {
   "first": "2026-11-24",
@@ -33207,7 +33258,7 @@
  "mikes-bikes:7001706987589": {
   "first": "2026-11-16",
   "last": "2026-12-14",
-  "low": 175.95
+  "low": 153.77
  },
  "mikes-bikes:7005859971141": {
   "first": "2026-11-16",
@@ -33593,6 +33644,11 @@
   "first": "2026-11-16",
   "last": "2026-12-14",
   "low": 3799.95
+ },
+ "mikes-bikes:7468168314949": {
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "low": 2348.95
  },
  "mikes-bikes:7468531220549": {
   "first": "2026-11-16",
@@ -36870,7 +36926,7 @@
  },
  "planet-cyclery:8042782916780": {
   "first": "2026-11-16",
-  "last": "2026-12-05",
+  "last": "2026-12-14",
   "low": 32.99,
   "seed": true
  },
@@ -36992,7 +37048,7 @@
  },
  "planet-cyclery:8042813030572": {
   "first": "2026-11-16",
-  "last": "2026-12-01",
+  "last": "2026-12-14",
   "low": 34.99,
   "seed": true
  },
@@ -37465,7 +37521,7 @@
  },
  "planet-cyclery:8042902978732": {
   "first": "2026-11-16",
-  "last": "2026-11-27",
+  "last": "2026-12-14",
   "low": 34.99,
   "seed": true
  },
@@ -45361,7 +45417,7 @@
  },
  "planet-cyclery:8044427575468": {
   "first": "2026-11-16",
-  "last": "2026-12-06",
+  "last": "2026-12-14",
   "low": 29.99,
   "seed": true
  },
@@ -50606,7 +50662,7 @@
  },
  "planet-cyclery:8263901773996": {
   "first": "2026-11-20",
-  "last": "2026-12-03",
+  "last": "2026-12-14",
   "low": 299.99
  },
  "planet-cyclery:8263901937836": {
@@ -51127,7 +51183,7 @@
  },
  "planet-cyclery:8320590741676": {
   "first": "2026-11-16",
-  "last": "2026-12-04",
+  "last": "2026-12-14",
   "low": 399.99,
   "seed": true
  },
@@ -56092,6 +56148,19 @@
  },
  "silca:4450589081698": {
   "first": "2026-11-27",
+  "info": {
+   "brand": "Silca",
+   "category": "accessories",
+   "pct": 0.12,
+   "price": 44.0,
+   "sponsored": false,
+   "store": "silca",
+   "store_name": "Silca",
+   "title": "Mattone Seat Pack",
+   "url": "https://silca.cc/products/mattone-seat-pack?variant=31760449896546",
+   "variant": "",
+   "was": 50.0
+  },
   "last": "2026-12-14",
   "low": 40.0
  },
@@ -59901,6 +59970,24 @@
   "last": "2026-12-14",
   "low": 44.0
  },
+ "the-lost-co:8886627729606": {
+  "first": "2026-12-14",
+  "info": {
+   "brand": "Fox Racing Shox",
+   "category": "suspension",
+   "pct": 0.25,
+   "price": 87.0,
+   "sponsored": false,
+   "store": "the-lost-co",
+   "store_name": "The Lost Co",
+   "title": "2026+ Fox 36 Float NA 3 Glidecore Air Shaft Assembly - 160mm - Take Off",
+   "url": "https://www.thelostco.com/products/2026-fox-36-float-na-3-glidecore-air-shaft-assembly-160mm-take-off?variant=45867775361222",
+   "variant": "",
+   "was": 116.0
+  },
+  "last": "2026-12-14",
+  "low": 87.0
+ },
  "the-lost-co:8888458739910": {
   "first": "2026-11-23",
   "last": "2026-12-02",
@@ -59914,7 +60001,7 @@
  "the-lost-co:8899375661254": {
   "first": "2026-11-16",
   "last": "2026-12-14",
-  "low": 98.0,
+  "low": 84.0,
   "seed": true
  },
  "the-lost-co:8899375726790": {
