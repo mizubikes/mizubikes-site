@@ -7,8 +7,8 @@ categories: ["Road"]
 tags: ["Ultegra Di2", "SRAM Force E1", "road groupsets", "electronic shifting"]
 cover:
   image: "/images/shimano-ultegra-di2-vs-sram-force-e1-cover.webp"
-  alt: "Group of road cyclists riding together on a paved country road"
-  caption: "Photo: KIMDAEJEUNG / Pixabay"
+  alt: "SRAM Force AXS drivetrain on a Cannondale next to a Shimano Ultegra Di2 drivetrain on a Specialized"
+  caption: "Photos: Mizubikes"
   relative: false
 draft: false
 ---
