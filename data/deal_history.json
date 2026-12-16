@@ -16776,6 +16776,19 @@
  },
  "competitive-cyclist:SNZK1NX": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.251,
+   "price": 6999.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Blur CC X0 AXS Transmission Carbon Wheel Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-blur-cc-x0-axs-transmission-carbon-wheel-mountain-bike",
+   "variant": "",
+   "was": 9349.0
+  },
   "last": "2026-12-15",
   "low": 6999.0
  },
@@ -16919,6 +16932,19 @@
  },
  "competitive-cyclist:SNZK1OP": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.201,
+   "price": 6949.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Megatower CC X0 AXS Transmission Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-megatower-cc-x0-axs-transmission-mountain-bike",
+   "variant": "",
+   "was": 8699.0
+  },
   "last": "2026-12-15",
   "low": 6949.0
  },
@@ -20348,7 +20374,7 @@
  },
  "contender:8184161108213": {
   "first": "2026-11-16",
-  "last": "2026-12-14",
+  "last": "2026-12-15",
   "low": 3107.16
  },
  "contender:8184243224821": {
@@ -25284,6 +25310,24 @@
   "low": 119.99,
   "seed": true
  },
+ "fanatik:7166934974510": {
+  "first": "2026-12-15",
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.167,
+   "price": 99.95,
+   "sponsored": false,
+   "store": "fanatik",
+   "store_name": "Fanatik Bike Co",
+   "title": "AXS Extension Cord - Eagle Transmission",
+   "url": "https://www.fanatikbike.com/products/sram-axs-extension-cord-eagle-transmission-powertrain?variant=42662246613038",
+   "variant": "580mm (Avinox M2/M2S Motor/Higo Z405)",
+   "was": 120.0
+  },
+  "last": "2026-12-15",
+  "low": 99.95
+ },
  "fanatik:7172090069038": {
   "first": "2026-12-09",
   "info": {
@@ -28148,6 +28192,11 @@
   "last": "2026-12-12",
   "low": 34.97
  },
+ "incycle:7906992095363": {
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "low": 349.97
+ },
  "incycle:7906992488579": {
   "first": "2026-11-16",
   "last": "2026-12-15",
@@ -30171,6 +30220,19 @@
  },
  "incycle:8633448169603": {
   "first": "2026-12-14",
+  "info": {
+   "brand": "Specialized",
+   "category": "bikes",
+   "pct": 0.2,
+   "price": 5599.99,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "Tarmac SL8 Expert - SRAM Force AXS (2026)",
+   "url": "https://www.incycle.com/products/2026-specialized-tarmac-sl8-expert-sram-force-axs?variant=45421239468163",
+   "variant": "Gloss Obsidian Metallic / 25% Cqv Reflex Super Red Pearl Over White / 52",
+   "was": 6999.99
+  },
   "last": "2026-12-15",
   "low": 5599.99
  },
@@ -32849,7 +32911,7 @@
    "variant": "Silver / XX-Large",
    "was": 11699.99
   },
-  "last": "2026-12-10",
+  "last": "2026-12-15",
   "low": 4499.77
  },
  "mikes-bikes:6906676838469": {
@@ -35844,7 +35906,7 @@
  },
  "pearl-izumi:7227316502699": {
   "first": "2026-11-16",
-  "last": "2026-12-11",
+  "last": "2026-12-15",
   "low": 85.0
  },
  "pearl-izumi:7227317715115": {
@@ -38424,7 +38486,7 @@
  },
  "planet-cyclery:8043277287596": {
   "first": "2026-11-16",
-  "last": "2026-11-22",
+  "last": "2026-12-15",
   "low": 39.99
  },
  "planet-cyclery:8043277451436": {
@@ -53067,8 +53129,8 @@
    "store": "sierra-bicycle-supply",
    "store_name": "Sierra Bicycle Supply",
    "title": "Turbo Levo 4 Comp",
-   "url": "https://shopbikesupply.com/products/2026-specialized-turbo-levo-4-comp-deep-gloss-orange?variant=47729888854264",
-   "variant": "Satin Champagne / Metallic Obsidian / S3",
+   "url": "https://shopbikesupply.com/products/2026-specialized-turbo-levo-4-comp-deep-gloss-orange?variant=47729888755960",
+   "variant": "Satin Champagne / Metallic Obsidian / S4",
    "was": 8000.0
   },
   "last": "2026-12-15",
@@ -54702,6 +54764,11 @@
   "first": "2026-11-16",
   "last": "2026-12-15",
   "low": 44.99
+ },
+ "sierra-bicycle-supply:9239604363512": {
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "low": 34.99
  },
  "sierra-bicycle-supply:9239605182712": {
   "first": "2026-11-16",
