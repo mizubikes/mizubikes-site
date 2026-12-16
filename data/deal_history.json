@@ -3766,7 +3766,7 @@
  },
  "btd:mimpa": {
   "first": "2026-11-18",
-  "last": "2026-12-14",
+  "last": "2026-12-16",
   "low": 58.45
  },
  "btd:mimpp": {
@@ -43397,7 +43397,7 @@
  },
  "planet-cyclery:8044206063788": {
   "first": "2026-11-16",
-  "last": "2026-12-10",
+  "last": "2026-12-16",
   "low": 349.0,
   "seed": true
  },
@@ -54647,8 +54647,8 @@
    "store": "sierra-bicycle-supply",
    "store_name": "Sierra Bicycle Supply",
    "title": "Stumpjumper 15 Alloy Frameset",
-   "url": "https://shopbikesupply.com/products/stumpjumper-15-alloy-frameset?variant=46744929632504",
-   "variant": "Satin Obsidian / Silver Dust / S1",
+   "url": "https://shopbikesupply.com/products/stumpjumper-15-alloy-frameset?variant=46744929960184",
+   "variant": "Satin Obsidian / Silver Dust / S6",
    "was": 2100.0
   },
   "last": "2026-12-16",
@@ -55514,6 +55514,24 @@
    "store_name": "Sierra Bicycle Supply",
    "title": "Rally RK210 Power Meter Pedals - Single Sided Clipless, Composite, 9/16\", Black, Pair, Dual-Sensing, LOOK KEO",
    "url": "https://shopbikesupply.com/products/garmin-rally-rk210-power-meter-pedals-single-sided-clipless-composite-9-16-black-pair-dual-sensing-look-keo?variant=47702717235448",
+   "variant": "",
+   "was": 899.99
+  },
+  "last": "2026-12-16",
+  "low": 799.99
+ },
+ "sierra-bicycle-supply:9350112837880": {
+  "first": "2026-12-16",
+  "info": {
+   "brand": "Garmin",
+   "category": "electronics",
+   "pct": 0.111,
+   "price": 799.99,
+   "sponsored": false,
+   "store": "sierra-bicycle-supply",
+   "store_name": "Sierra Bicycle Supply",
+   "title": "Rally RS210 Power Meter Pedals - Single Sided Clipless, Composite, 9/16\", Black, Pair, Dual-Sensing, Shimano SPD-SL",
+   "url": "https://shopbikesupply.com/products/garmin-rally-rs210-power-meter-pedals-single-sided-clipless-composite-9-16-black-pair-dual-sensing-shimano-spd-sl?variant=47702717268216",
    "variant": "",
    "was": 899.99
   },
