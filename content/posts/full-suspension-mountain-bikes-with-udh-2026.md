@@ -7,8 +7,8 @@ categories: ["Mountain"]
 tags: ["UDH", "SRAM Transmission", "full suspension", "compatibility", "MTB"]
 cover:
   image: "/images/full-suspension-mountain-bikes-with-udh-2026-cover.webp"
-  alt: "Mountain biker riding a full suspension bike down a forest trail"
-  caption: "Photo: moerschy / Pixabay"
+  alt: "Specialized full suspension mountain bike leaning on a stone wall beside a palm tree at a hilltop overlook"
+  caption: ""
   relative: false
 draft: false
 ---
