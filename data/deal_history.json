@@ -1880,7 +1880,7 @@
  },
  "btd:dbqsr": {
   "first": "2026-11-18",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "low": 39.2
  },
  "btd:erear": {
@@ -2105,7 +2105,7 @@
  },
  "btd:fskfa": {
   "first": "2026-12-05",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "low": 301.5
  },
  "btd:fskfr": {
@@ -14473,6 +14473,19 @@
  },
  "competitive-cyclist:RVV003Q": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Reserve",
+   "category": "wheels",
+   "pct": 0.38,
+   "price": 495.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "30 HD Alloy 29in OneUp Wheelset - Exclusive Silver",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Freserve-30-hd-alloy-29in-oneup-boost-wheelset-exclusive",
+   "variant": "",
+   "was": 799.0
+  },
   "last": "2026-12-17",
   "low": 479.4
  },
@@ -17179,6 +17192,19 @@
  },
  "competitive-cyclist:SNZK1OM": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Santa Cruz Bicycles",
+   "category": "bikes",
+   "pct": 0.2,
+   "price": 5799.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Megatower C GX AXS Transmission Mountain Bike",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsanta-cruz-bicycles-megatower-c-gx-axs-transmission-mountain-bike",
+   "variant": "",
+   "was": 7249.0
+  },
   "last": "2026-12-17",
   "low": 5799.0
  },
@@ -18198,8 +18224,8 @@
   "info": {
    "brand": "SRAM",
    "category": "drivetrain",
-   "pct": 0.3,
-   "price": 21.0,
+   "pct": 0.306,
+   "price": 20.81,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -22302,6 +22328,11 @@
   "last": "2026-12-17",
   "low": 2999.99
  },
+ "contender:9369697222901": {
+  "first": "2026-12-17",
+  "last": "2026-12-17",
+  "low": 5535.95
+ },
  "contender:9369918439669": {
   "first": "2026-11-16",
   "info": {
@@ -22431,7 +22462,7 @@
  "contender:9424750706933": {
   "first": "2026-11-16",
   "last": "2026-12-17",
-  "low": 3149.25,
+  "low": 3141.75,
   "seed": true
  },
  "contender:9424752050421": {
@@ -23813,7 +23844,7 @@
  },
  "fanatik:3252751107": {
   "first": "2026-11-16",
-  "last": "2026-11-29",
+  "last": "2026-12-17",
   "low": 34.0,
   "seed": true
  },
@@ -26592,6 +26623,11 @@
   "last": "2026-12-12",
   "low": 24.95
  },
+ "fanatik:7722225696814": {
+  "first": "2026-12-17",
+  "last": "2026-12-17",
+  "low": 125.0
+ },
  "fanatik:7801762243": {
   "first": "2026-11-16",
   "info": {
@@ -27553,6 +27589,11 @@
   "last": "2026-12-17",
   "low": 299.97
  },
+ "incycle:6743947182211": {
+  "first": "2026-12-17",
+  "last": "2026-12-17",
+  "low": 569.99
+ },
  "incycle:6743947346051": {
   "first": "2026-11-16",
   "last": "2026-12-17",
@@ -27921,7 +27962,7 @@
  },
  "incycle:7734131589251": {
   "first": "2026-11-16",
-  "last": "2026-11-23",
+  "last": "2026-12-17",
   "low": 65.97
  },
  "incycle:7737815695491": {
@@ -28809,6 +28850,11 @@
   "first": "2026-12-08",
   "last": "2026-12-17",
   "low": 21.97
+ },
+ "incycle:7924937359491": {
+  "first": "2026-12-17",
+  "last": "2026-12-17",
+  "low": 301.97
  },
  "incycle:7964835119235": {
   "first": "2026-11-16",
@@ -30671,6 +30717,11 @@
   "last": "2026-12-17",
   "low": 8199.99
  },
+ "incycle:8633448038531": {
+  "first": "2026-12-17",
+  "last": "2026-12-17",
+  "low": 4299.99
+ },
  "incycle:8633448104067": {
   "first": "2026-11-16",
   "last": "2026-12-17",
@@ -30724,8 +30775,8 @@
    "store": "incycle",
    "store_name": "inCycle",
    "title": "Stumpjumper 15 EVO Expert  - Shimano XT Di2, FOX Performance Elite (2026)",
-   "url": "https://www.incycle.com/products/2026-specialized-stumpjumper-15-evo-expert-di2?variant=45421241860227",
-   "variant": "Gloss Pistachio / Dark Moss Green / S2",
+   "url": "https://www.incycle.com/products/2026-specialized-stumpjumper-15-evo-expert-di2?variant=45421241696387",
+   "variant": "Gloss Pistachio / Dark Moss Green / S1",
    "was": 6199.99
   },
   "last": "2026-12-17",
@@ -30733,7 +30784,20 @@
  },
  "incycle:8633448759427": {
   "first": "2026-11-16",
-  "last": "2026-11-17",
+  "info": {
+   "brand": "Specialized",
+   "category": "bikes",
+   "pct": 0.256,
+   "price": 5949.99,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "Crux Pro - SRAM Force XPLR AXS (2026)",
+   "url": "https://www.incycle.com/products/2026-specialized-crux-pro-sram-force-xplr-axs?variant=45421242122371",
+   "variant": "Nebula Metallic / Shadow Silver / Laurel Green / Smoke / 52",
+   "was": 7999.99
+  },
+  "last": "2026-12-17",
   "low": 5949.99,
   "seed": true
  },
@@ -30745,7 +30809,7 @@
  },
  "incycle:8654111506563": {
   "first": "2026-11-24",
-  "last": "2026-11-25",
+  "last": "2026-12-17",
   "low": 740.97
  },
  "incycle:8657586061443": {
@@ -45965,7 +46029,7 @@
  },
  "planet-cyclery:8044456149164": {
   "first": "2026-11-16",
-  "last": "2026-12-10",
+  "last": "2026-12-17",
   "low": 89.99,
   "seed": true
  },
@@ -58586,6 +58650,24 @@
   "low": 48.0,
   "seed": true
  },
+ "the-lost-co:6244554145990": {
+  "first": "2026-12-17",
+  "info": {
+   "brand": "RockShox",
+   "category": "suspension",
+   "pct": 0.2,
+   "price": 39.99,
+   "sponsored": false,
+   "store": "the-lost-co",
+   "store_name": "The Lost Co",
+   "title": "Seal Head Upgrade Kit - ZEB A1+, DebonAir C1",
+   "url": "https://www.thelostco.com/products/rockshox-seal-head-upgrade-kit-zeb-a1-debonair-c1?variant=38266211369158",
+   "variant": "",
+   "was": 50.0
+  },
+  "last": "2026-12-17",
+  "low": 39.99
+ },
  "the-lost-co:6617221955782": {
   "first": "2026-11-27",
   "last": "2026-12-17",
@@ -59171,7 +59253,7 @@
  },
  "the-lost-co:7821876363462": {
   "first": "2026-12-16",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "low": 173.99
  },
  "the-lost-co:7821876428998": {
