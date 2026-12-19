@@ -55,7 +55,7 @@
  },
  "bikes-online:10028660424996": {
   "first": "2026-12-09",
-  "last": "2026-12-13",
+  "last": "2026-12-18",
   "low": 69.99
  },
  "bikes-online:10028660752676": {
@@ -83,7 +83,7 @@
    "variant": "203mm",
    "was": 59.99
   },
-  "last": "2026-12-13",
+  "last": "2026-12-18",
   "low": 49.99
  },
  "bikes-online:10035489177892": {
@@ -590,12 +590,12 @@
  },
  "bikes-online:10389819588900": {
   "first": "2026-12-08",
-  "last": "2026-12-15",
+  "last": "2026-12-18",
   "low": 1199.99
  },
  "bikes-online:10389819621668": {
   "first": "2026-12-08",
-  "last": "2026-12-15",
+  "last": "2026-12-18",
   "low": 62.99
  },
  "bikes-online:10397050470692": {
@@ -1245,7 +1245,7 @@
  },
  "bikes-online:9621122515236": {
   "first": "2026-12-08",
-  "last": "2026-12-15",
+  "last": "2026-12-18",
   "low": 139.99
  },
  "bikes-online:9648973840676": {
@@ -1665,7 +1665,7 @@
  },
  "btd:cojuy": {
   "first": "2026-11-24",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 86.36
  },
  "btd:comae": {
@@ -2221,7 +2221,7 @@
  "btd:g4nhg": {
   "first": "2026-12-11",
   "last": "2026-12-18",
-  "low": 78.0
+  "low": 77.0
  },
  "btd:g4oep": {
   "first": "2026-12-11",
@@ -2425,7 +2425,7 @@
    "variant": "",
    "was": 749.99
   },
-  "last": "2026-12-17",
+  "last": "2026-12-18",
   "low": 649.99
  },
  "btd:gbrly": {
@@ -2547,6 +2547,11 @@
   "first": "2026-12-11",
   "last": "2026-12-18",
   "low": 180.0
+ },
+ "btd:gjone": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 62.99
  },
  "btd:huhot": {
   "first": "2026-11-20",
@@ -3601,7 +3606,7 @@
  },
  "btd:mbnnj": {
   "first": "2026-11-20",
-  "last": "2026-12-05",
+  "last": "2026-12-18",
   "low": 50.4
  },
  "btd:mbnnm": {
@@ -3726,7 +3731,7 @@
  },
  "btd:mim4l": {
   "first": "2026-11-18",
-  "last": "2026-12-11",
+  "last": "2026-12-18",
   "low": 35.24
  },
  "btd:mimc5": {
@@ -3796,7 +3801,7 @@
  },
  "btd:mimtt": {
   "first": "2026-11-18",
-  "last": "2026-12-11",
+  "last": "2026-12-18",
   "low": 47.24
  },
  "btd:mip26": {
@@ -4121,7 +4126,7 @@
  },
  "btd:pc000": {
   "first": "2026-11-27",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 29.99
  },
  "btd:pc21m": {
@@ -5567,7 +5572,7 @@
  },
  "btd:saaiu": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 78.0
  },
  "btd:saapl": {
@@ -5647,7 +5652,7 @@
  },
  "btd:sabys": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 40.0
  },
  "btd:sacce": {
@@ -5682,7 +5687,7 @@
  },
  "btd:sacrt": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 98.0
  },
  "btd:sactq": {
@@ -5702,7 +5707,7 @@
  },
  "btd:sadju": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 188.5
  },
  "btd:sadul": {
@@ -5712,8 +5717,21 @@
  },
  "btd:saeas": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
-  "low": 112.0
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.25,
+   "price": 105.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Eagle 70 Transmission Rear Derailleur",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fsram-eagle-70-transmission-rear-derailleur",
+   "variant": "",
+   "was": 140.0
+  },
+  "last": "2026-12-18",
+  "low": 105.0
  },
  "btd:saefb": {
   "first": "2026-11-20",
@@ -5722,8 +5740,8 @@
  },
  "btd:saemc": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
-  "low": 105.0
+  "last": "2026-12-18",
+  "low": 98.0
  },
  "btd:saeom": {
   "first": "2026-11-20",
@@ -5732,7 +5750,7 @@
  },
  "btd:saerg": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 123.75
  },
  "btd:saetb": {
@@ -5767,7 +5785,7 @@
  },
  "btd:sagxp": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 31.5
  },
  "btd:sagxt": {
@@ -5830,7 +5848,7 @@
  },
  "btd:sapf3": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 39.0
  },
  "btd:sapg8": {
@@ -5905,7 +5923,7 @@
  },
  "btd:sasxc": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 115.5
  },
  "btd:sasxo": {
@@ -5940,7 +5958,7 @@
  },
  "btd:saxsr": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 176.25
  },
  "btd:saxvw": {
@@ -6110,7 +6128,7 @@
  },
  "btd:scllo": {
   "first": "2026-11-17",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 68.25
  },
  "btd:scmar": {
@@ -6155,7 +6173,7 @@
  },
  "btd:scnnj": {
   "first": "2026-11-17",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 60.75
  },
  "btd:scnnk": {
@@ -6330,7 +6348,7 @@
  },
  "btd:scsg3": {
   "first": "2026-11-17",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 48.75
  },
  "btd:scsg4": {
@@ -6440,7 +6458,7 @@
  },
  "btd:scsop": {
   "first": "2026-11-17",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 51.75
  },
  "btd:scsov": {
@@ -6450,7 +6468,7 @@
  },
  "btd:scsp2": {
   "first": "2026-11-17",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 68.25
  },
  "btd:scspa": {
@@ -6841,7 +6859,7 @@
  },
  "btd:sh56f": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 44.8
  },
  "btd:sh601": {
@@ -6876,7 +6894,7 @@
  },
  "btd:sh912": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 248.49
  },
  "btd:sh91c": {
@@ -6916,7 +6934,7 @@
  },
  "btd:shavb": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 86.25
  },
  "btd:shaxz": {
@@ -6966,7 +6984,7 @@
  },
  "btd:shbod": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 27.95
  },
  "btd:shbsq": {
@@ -7078,8 +7096,8 @@
  },
  "btd:shcuc": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
-  "low": 128.0
+  "last": "2026-12-18",
+  "low": 120.0
  },
  "btd:shd02": {
   "first": "2026-11-20",
@@ -7093,7 +7111,7 @@
  },
  "btd:shd9p": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 20.15
  },
  "btd:shdaw": {
@@ -7193,12 +7211,12 @@
  },
  "btd:shfcc": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
-  "low": 120.0
+  "last": "2026-12-18",
+  "low": 112.0
  },
  "btd:shfcu": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 52.0
  },
  "btd:shfcz": {
@@ -7378,7 +7396,7 @@
  },
  "btd:shjso": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 84.0
  },
  "btd:shkeu": {
@@ -7403,18 +7421,31 @@
  },
  "btd:shlf6": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 30.55
  },
  "btd:shlkj": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "info": {
+   "brand": "Shimano",
+   "category": "accessories",
+   "pct": 0.2,
+   "price": 60.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "XT SL-M8100 Shift Lever 12 Spd",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fshimano-xt-sl-m8100-shift-lever-12-spd",
+   "variant": "",
+   "was": 75.0
+  },
+  "last": "2026-12-18",
   "low": 56.25
  },
  "btd:shlok": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
-  "low": 138.75
+  "last": "2026-12-18",
+  "low": 129.5
  },
  "btd:shlwn": {
   "first": "2026-11-20",
@@ -7443,7 +7474,7 @@
  },
  "btd:shm9c": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 333.75
  },
  "btd:shmal": {
@@ -7453,7 +7484,7 @@
  },
  "btd:shmjf": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 39.0
  },
  "btd:shmjn": {
@@ -7496,6 +7527,11 @@
   "last": "2026-12-02",
   "low": 348.75
  },
+ "btd:shoex": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 196.0
+ },
  "btd:shoke": {
   "first": "2026-11-20",
   "last": "2026-12-18",
@@ -7503,7 +7539,7 @@
  },
  "btd:sholi": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 73.5
  },
  "btd:shone": {
@@ -7598,7 +7634,7 @@
  },
  "btd:shrdi": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 189.0
  },
  "btd:shrdn": {
@@ -7608,7 +7644,7 @@
  },
  "btd:shrdu": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 248.0
  },
  "btd:shreq": {
@@ -7623,7 +7659,7 @@
  },
  "btd:shrsl": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 59.8
  },
  "btd:shrsp": {
@@ -7839,12 +7875,12 @@
  },
  "btd:shu85": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 217.5
  },
  "btd:shu8p": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 150.5
  },
  "btd:shulc": {
@@ -7854,8 +7890,21 @@
  },
  "btd:shuly": {
   "first": "2026-11-27",
-  "last": "2026-12-02",
-  "low": 1177.5
+  "info": {
+   "brand": "Shimano",
+   "category": "wheels",
+   "pct": 0.3,
+   "price": 1099.0,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "WH-R8170 C36-TL Ultegra Carbon Disc Wheelset",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fshimano-wh-r8170-c36-tl-ultegra-carbon-disc-wheelset",
+   "variant": "",
+   "was": 1570.0
+  },
+  "last": "2026-12-18",
+  "low": 1099.0
  },
  "btd:shupd": {
   "first": "2026-11-27",
@@ -8694,7 +8743,7 @@
    "variant": "",
    "was": 154.95
   },
-  "last": "2026-12-14",
+  "last": "2026-12-18",
   "low": 123.96
  },
  "btd:tp15p": {
@@ -9157,7 +9206,7 @@
  },
  "btd:viegt": {
   "first": "2026-11-20",
-  "last": "2026-12-11",
+  "last": "2026-12-18",
   "low": 42.34
  },
  "btd:vihue": {
@@ -9607,7 +9656,7 @@
  },
  "btd:vizpv": {
   "first": "2026-11-20",
-  "last": "2026-12-11",
+  "last": "2026-12-18",
   "low": 29.39
  },
  "btd:vzsbs": {
@@ -9886,7 +9935,7 @@
  },
  "btd:zpabb": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 56.25
  },
  "btd:zpava": {
@@ -9939,7 +9988,7 @@
  },
  "btd:zpsc7": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 50.15
  },
  "btd:zpsts": {
@@ -9977,7 +10026,7 @@
  },
  "btd:zpzfp": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 732.0
  },
  "btd:zpziw": {
@@ -9987,7 +10036,7 @@
  },
  "btd:zpzoe": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 236.8
  },
  "btd:zpzse": {
@@ -9997,7 +10046,7 @@
  },
  "btd:zpzss": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 45.0
  },
  "btd:zpzst": {
@@ -10025,12 +10074,38 @@
  },
  "btd:zpzvk": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "info": {
+   "brand": "Zipp",
+   "category": "accessories",
+   "pct": 0.2,
+   "price": 137.6,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Vuka Evo Carbon Extensions",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fzipp-vuka-evo-carbon-extensions",
+   "variant": "",
+   "was": 172.0
+  },
+  "last": "2026-12-18",
   "low": 129.0
  },
  "btd:zpzvr": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "info": {
+   "brand": "Zipp",
+   "category": "accessories",
+   "pct": 0.2,
+   "price": 137.6,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Vuka Race Carbon Extension",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fzipp-vuka-race-carbon-extension",
+   "variant": "",
+   "was": 172.0
+  },
+  "last": "2026-12-18",
   "low": 137.6
  },
  "btd:zpzwo": {
@@ -10040,12 +10115,12 @@
  },
  "btd:zpzze": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 88.5
  },
  "btd:zpzzw": {
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-18",
   "low": 88.5
  },
  "chris-king:9156258529398": {
@@ -19948,6 +20023,11 @@
   "last": "2026-12-18",
   "low": 4674.0
  },
+ "contender:15396697637109": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 8924.11
+ },
  "contender:15399759216885": {
   "first": "2026-11-16",
   "last": "2026-11-16",
@@ -20022,6 +20102,19 @@
  },
  "contender:15549021880565": {
   "first": "2026-11-17",
+  "info": {
+   "brand": "OneUp",
+   "category": "cockpit",
+   "pct": 0.2,
+   "price": 21.59,
+   "sponsored": false,
+   "store": "contender",
+   "store_name": "Contender Bicycles",
+   "title": "Thick Grips",
+   "url": "https://contenderbicycles.com/products/oneup-thick-grips?variant=68051471433973",
+   "variant": "Purple",
+   "was": 26.99
+  },
   "last": "2026-12-18",
   "low": 21.59
  },
@@ -20029,6 +20122,11 @@
   "first": "2026-12-03",
   "last": "2026-12-06",
   "low": 5545.0
+ },
+ "contender:15946612113653": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 10352.11
  },
  "contender:6082038694056": {
   "first": "2026-11-27",
@@ -21672,6 +21770,11 @@
   "low": 273.0,
   "seed": true
  },
+ "contender:9056468467957": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 4031.16
+ },
  "contender:9057418281205": {
   "first": "2026-11-27",
   "last": "2026-12-06",
@@ -21999,6 +22102,16 @@
   "low": 6693.74,
   "seed": true
  },
+ "contender:9278139039989": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 5039.16
+ },
+ "contender:9278259560693": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 4787.16
+ },
  "contender:9278561747189": {
   "first": "2026-11-16",
   "last": "2026-12-18",
@@ -22014,19 +22127,19 @@
  "contender:9281838973173": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 4409.25,
+  "low": 4409.21,
   "seed": true
  },
  "contender:9281916829941": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 3149.25,
+  "low": 3149.21,
   "seed": true
  },
  "contender:9281963524341": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 3700.5,
+  "low": 3700.46,
   "seed": true
  },
  "contender:9282004549877": {
@@ -22045,7 +22158,7 @@
    "was": 6298.95
   },
   "last": "2026-12-18",
-  "low": 4724.25,
+  "low": 4724.21,
   "seed": true
  },
  "contender:9282031452405": {
@@ -22064,13 +22177,13 @@
    "was": 7663.95
   },
   "last": "2026-12-18",
-  "low": 5748.0,
+  "low": 5747.96,
   "seed": true
  },
  "contender:9282128609525": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 8268.0,
+  "low": 8267.96,
   "seed": true
  },
  "contender:9297445454069": {
@@ -22078,6 +22191,11 @@
   "last": "2026-12-18",
   "low": 4999.0,
   "seed": true
+ },
+ "contender:9297448632565": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 5354.11
  },
  "contender:9297451614453": {
   "first": "2026-11-16",
@@ -22090,6 +22208,11 @@
   "last": "2026-12-18",
   "low": 2829.75,
   "seed": true
+ },
+ "contender:9300613693685": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 2498.11
  },
  "contender:9305105367285": {
   "first": "2026-11-27",
@@ -22171,6 +22294,16 @@
   "first": "2026-11-16",
   "last": "2026-12-18",
   "low": 9599.0
+ },
+ "contender:9329138794741": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 5543.16
+ },
+ "contender:9329142661365": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 5800.36
  },
  "contender:9340518858997": {
   "first": "2026-11-16",
@@ -22302,10 +22435,30 @@
   "last": "2026-12-18",
   "low": 11498.78
  },
+ "contender:9365494268149": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 6047.16
+ },
  "contender:9366467281141": {
   "first": "2026-11-27",
   "last": "2026-12-07",
   "low": 360.0
+ },
+ "contender:9368142119157": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 2855.11
+ },
+ "contender:9368146542837": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 3122.86
+ },
+ "contender:9368282890485": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 3569.11
  },
  "contender:9369108644085": {
   "first": "2026-11-16",
@@ -22367,7 +22520,7 @@
  "contender:9369697222901": {
   "first": "2026-12-17",
   "last": "2026-12-18",
-  "low": 5535.95
+  "low": 5532.61
  },
  "contender:9369918439669": {
   "first": "2026-11-16",
@@ -22492,7 +22645,7 @@
  "contender:9422817689845": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 4724.25,
+  "low": 4724.21,
   "seed": true
  },
  "contender:9424750706933": {
@@ -22504,20 +22657,60 @@
  "contender:9424752050421": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 3779.25,
+  "low": 3779.21,
   "seed": true
  },
  "contender:9425143267573": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 5433.0,
+  "low": 5432.96,
   "seed": true
+ },
+ "contender:9425159684341": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 6514.36
+ },
+ "contender:9425168466165": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 4997.11
+ },
+ "contender:9425168826613": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 10352.11
  },
  "contender:9425172070645": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 5275.5,
+  "low": 5275.46,
   "seed": true
+ },
+ "contender:9425184784629": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 5264.86
+ },
+ "contender:9425191403765": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 3569.11
+ },
+ "contender:9426425086197": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 6246.61
+ },
+ "contender:9426473713909": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 4193.86
+ },
+ "contender:9426474533109": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 4461.61
  },
  "contender:9429884109045": {
   "first": "2026-11-16",
@@ -22621,6 +22814,16 @@
   "low": 9500.0,
   "seed": true
  },
+ "contender:9462680944885": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 5711.11
+ },
+ "contender:9462680977653": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 4015.36
+ },
  "contender:9462681010421": {
   "first": "2026-11-16",
   "last": "2026-12-18",
@@ -22630,7 +22833,7 @@
  "contender:9462681370869": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 5511.75,
+  "low": 5511.71,
   "seed": true
  },
  "contender:9480092549365": {
@@ -22663,6 +22866,16 @@
   "low": 4874.99,
   "seed": true
  },
+ "contender:9505294909685": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 8924.11
+ },
+ "contender:9505305133301": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 5879.16
+ },
  "contender:9507558031605": {
   "first": "2026-11-16",
   "last": "2026-12-14",
@@ -22674,10 +22887,15 @@
   "last": "2026-12-04",
   "low": 3524.99
  },
+ "contender:9507666067701": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 7391.16
+ },
  "contender:9507685400821": {
   "first": "2026-11-16",
   "last": "2026-12-18",
-  "low": 11601.65
+  "low": 11601.61
  },
  "contender:9508016849141": {
   "first": "2026-11-16",
@@ -22876,6 +23094,16 @@
   "first": "2026-11-16",
   "last": "2026-12-18",
   "low": 5499.99
+ },
+ "contender:9562919633141": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 7055.16
+ },
+ "contender:9563148517621": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 7317.61
  },
  "contender:9563226538229": {
   "first": "2026-11-16",
@@ -24626,6 +24854,11 @@
   "low": 72.0,
   "seed": true
  },
+ "fanatik:6606676787246": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 77.4
+ },
  "fanatik:6624052936750": {
   "first": "2026-11-16",
   "last": "2026-12-01",
@@ -25964,7 +26197,7 @@
  },
  "fanatik:7179708203054": {
   "first": "2026-11-16",
-  "last": "2026-12-15",
+  "last": "2026-12-18",
   "low": 79.99
  },
  "fanatik:7179776098350": {
@@ -26337,6 +26570,29 @@
   "first": "2026-11-16",
   "last": "2026-12-06",
   "low": 1439.2
+ },
+ "fanatik:7567780905006": {
+  "first": "2026-12-18",
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.182,
+   "price": 225.0,
+   "sponsored": false,
+   "store": "fanatik",
+   "store_name": "Fanatik Bike Co",
+   "title": "GX Eagle Transmission T-Type XS-1275 12-Speed Cassette - 10-52T - Fanatik Outlet",
+   "url": "https://www.fanatikbike.com/products/sram-gx-eagle-transmission-t-type-xs-1275-12-speed-cassette-10-52t-fanatik-outlet?variant=42310145310766",
+   "variant": "",
+   "was": 275.0
+  },
+  "last": "2026-12-18",
+  "low": 225.0
+ },
+ "fanatik:7567792996398": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 35.0
  },
  "fanatik:7579492057134": {
   "first": "2026-11-16",
@@ -26790,8 +27046,8 @@
   "info": {
    "brand": "Hunt",
    "category": "wheels",
-   "pct": 0.25,
-   "price": 561.75,
+   "pct": 0.2,
+   "price": 599.2,
    "sponsored": false,
    "store": "hunt",
    "store_name": "Hunt Bike Wheels",
@@ -27625,6 +27881,24 @@
   "last": "2026-12-18",
   "low": 299.97
  },
+ "incycle:6743942758531": {
+  "first": "2026-12-18",
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.2,
+   "price": 2000.97,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "RED eTap AXS Electronic Groupset",
+   "url": "https://www.incycle.com/products/sram-red-etap-axs-electronic-groupset?variant=39682513895555",
+   "variant": "Road - 2x 12-Speed HRD Brake/Shift Levers Flat Mount Disc Front/Rear Derailleurs 6-Bolt D1",
+   "was": 2500.0
+  },
+  "last": "2026-12-18",
+  "low": 2000.97
+ },
  "incycle:6743947182211": {
   "first": "2026-12-17",
   "last": "2026-12-18",
@@ -27644,6 +27918,24 @@
   "first": "2026-11-16",
   "last": "2026-12-18",
   "low": 612.97
+ },
+ "incycle:6746655490179": {
+  "first": "2026-12-18",
+  "info": {
+   "brand": "SRAM",
+   "category": "brakes",
+   "pct": 0.25,
+   "price": 179.97,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "SRAM, Brake Lever Assembly for Force AXS, Right, 11.7018.082.001",
+   "url": "https://www.incycle.com/products/ed-brake-lever-assy-force-etap-axs-right?variant=39686134890627",
+   "variant": "",
+   "was": 240.0
+  },
+  "last": "2026-12-18",
+  "low": 179.97
  },
  "incycle:6747080786051": {
   "first": "2026-12-08",
@@ -28892,6 +29184,11 @@
   "last": "2026-12-18",
   "low": 301.97
  },
+ "incycle:7945112158339": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 699.95
+ },
  "incycle:7964835119235": {
   "first": "2026-11-16",
   "last": "2026-11-16",
@@ -29274,6 +29571,19 @@
  },
  "incycle:8198787137667": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "OneUp",
+   "category": "cockpit",
+   "pct": 0.2,
+   "price": 127.97,
+   "sponsored": false,
+   "store": "incycle",
+   "store_name": "inCycle",
+   "title": "Handlebar - 35D 800L 20R",
+   "url": "https://www.incycle.com/products/oneup-carbon-handlebar-20mm?variant=44113827037315",
+   "variant": "",
+   "was": 159.99
+  },
   "last": "2026-12-18",
   "low": 127.97,
   "seed": true
@@ -32842,6 +33152,19 @@
  },
  "mikes-bikes:6740784676933": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "One-Up Components",
+   "category": "cockpit",
+   "pct": 0.2,
+   "price": 127.95,
+   "sponsored": false,
+   "store": "mikes-bikes",
+   "store_name": "Mike's Bikes",
+   "title": "Carbon Handlebar",
+   "url": "https://mikesbikes.com/products/oneup-carbon-handlebar?variant=40017701732421",
+   "variant": "20mm, / 800mm",
+   "was": 159.99
+  },
   "last": "2026-12-18",
   "low": 127.95
  },
@@ -32875,7 +33198,7 @@
  },
  "mikes-bikes:6775704518725": {
   "first": "2026-12-05",
-  "last": "2026-12-13",
+  "last": "2026-12-18",
   "low": 99.95
  },
  "mikes-bikes:6777158172741": {
@@ -35686,7 +36009,7 @@
  },
  "oneup:6994282741857": {
   "first": "2026-11-16",
-  "last": "2026-12-02",
+  "last": "2026-12-18",
   "low": 90.99
  },
  "oneup:6994282774625": {
@@ -35714,7 +36037,7 @@
  },
  "oneup:7031400497249": {
   "first": "2026-11-16",
-  "last": "2026-12-02",
+  "last": "2026-12-18",
   "low": 151.99
  },
  "oneup:7031408918625": {
@@ -35749,12 +36072,38 @@
  },
  "oneup:7148448612449": {
   "first": "2026-11-16",
-  "last": "2026-12-02",
+  "info": {
+   "brand": "OneUp Components",
+   "category": "tools",
+   "pct": 0.1,
+   "price": 148.47,
+   "sponsored": false,
+   "store": "oneup",
+   "store_name": "OneUp Components",
+   "title": "100cc EDC Pump Bundle",
+   "url": "https://www.oneupcomponents.com/products/100cc-edc-pump-bundle?variant=41613253279841",
+   "variant": "",
+   "was": 164.97
+  },
+  "last": "2026-12-18",
   "low": 115.99
  },
  "oneup:7148448677985": {
   "first": "2026-11-16",
-  "last": "2026-12-02",
+  "info": {
+   "brand": "OneUp Components",
+   "category": "tools",
+   "pct": 0.1,
+   "price": 135.87,
+   "sponsored": false,
+   "store": "oneup",
+   "store_name": "OneUp Components",
+   "title": "70cc EDC Pump Bundle",
+   "url": "https://www.oneupcomponents.com/products/70cc-edc-pump-bundle?variant=41613253345377",
+   "variant": "",
+   "was": 150.97
+  },
+  "last": "2026-12-18",
   "low": 104.99
  },
  "oneup:7168291078241": {
@@ -35774,7 +36123,20 @@
  },
  "oneup:7276887179361": {
   "first": "2026-11-16",
-  "last": "2026-12-02",
+  "info": {
+   "brand": "OneUp Components",
+   "category": "suspension",
+   "pct": 0.1,
+   "price": 296.97,
+   "sponsored": false,
+   "store": "oneup",
+   "store_name": "OneUp Components",
+   "title": "V3 Dropper Bundle",
+   "url": "https://www.oneupcomponents.com/products/v3-dropper-bundle?variant=42068539146337",
+   "variant": "",
+   "was": 329.97
+  },
+  "last": "2026-12-18",
   "low": 227.99
  },
  "oneup:7285959262305": {
@@ -40968,7 +41330,7 @@
  },
  "planet-cyclery:8043753472172": {
   "first": "2026-11-16",
-  "last": "2026-12-06",
+  "last": "2026-12-18",
   "low": 64.0,
   "seed": true
  },
@@ -41112,7 +41474,7 @@
  },
  "planet-cyclery:8043765006508": {
   "first": "2026-11-16",
-  "last": "2026-12-10",
+  "last": "2026-12-18",
   "low": 64.0,
   "seed": true
  },
@@ -42886,6 +43248,11 @@
   "first": "2026-11-16",
   "last": "2026-12-18",
   "low": 49.99
+ },
+ "planet-cyclery:8044102811820": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 54.99
  },
  "planet-cyclery:8044103696556": {
   "first": "2026-11-16",
@@ -45627,7 +45994,7 @@
  },
  "planet-cyclery:8044400246956": {
   "first": "2026-11-16",
-  "last": "2026-12-13",
+  "last": "2026-12-18",
   "low": 494.99
  },
  "planet-cyclery:8044401918124": {
@@ -45883,6 +46250,11 @@
   "last": "2026-12-18",
   "low": 263.99,
   "seed": true
+ },
+ "planet-cyclery:8044442124460": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 44.99
  },
  "planet-cyclery:8044444090540": {
   "first": "2026-11-16",
@@ -46218,7 +46590,7 @@
  },
  "planet-cyclery:8044479316140": {
   "first": "2026-12-09",
-  "last": "2026-12-13",
+  "last": "2026-12-18",
   "low": 44.99
  },
  "planet-cyclery:8044483346604": {
@@ -51746,6 +52118,47 @@
   "last": "2026-12-01",
   "low": 70.99
  },
+ "planet-cyclery:8374685204652": {
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "low": 5000.0
+ },
+ "planet-cyclery:8374685270188": {
+  "first": "2026-12-18",
+  "info": {
+   "brand": "Yeti",
+   "category": "bikes",
+   "pct": 0.194,
+   "price": 5000.0,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "SB140 C2 29 - Eagle 90 - Raw Carbon",
+   "url": "https://www.planetcyclery.com/products/yeti-sb140-c2-29-eagle-90-raw-carbon?variant=44900192878764",
+   "variant": "Raw Carbon / Small",
+   "was": 6200.0
+  },
+  "last": "2026-12-18",
+  "low": 5000.0
+ },
+ "planet-cyclery:8374685434028": {
+  "first": "2026-12-18",
+  "info": {
+   "brand": "Yeti",
+   "category": "bikes",
+   "pct": 0.188,
+   "price": 5200.0,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "SB160 C2 29 - Eagle 90 - Turquoise",
+   "url": "https://www.planetcyclery.com/products/yeti-sb160-c2-29-eagle-90-turquoise?variant=44900193534124",
+   "variant": "Turquoise / Small",
+   "was": 6400.0
+  },
+  "last": "2026-12-18",
+  "low": 5200.0
+ },
  "planet-cyclery:8374685466796": {
   "first": "2026-11-16",
   "info": {
@@ -54981,7 +55394,7 @@
  },
  "sierra-bicycle-supply:9206901604600": {
   "first": "2026-11-23",
-  "last": "2026-11-29",
+  "last": "2026-12-18",
   "low": 3499.99
  },
  "sierra-bicycle-supply:9206901702904": {
@@ -55557,8 +55970,8 @@
    "store": "sierra-bicycle-supply",
    "store_name": "Sierra Bicycle Supply",
    "title": "Torch 2.0 Road Shoes",
-   "url": "https://shopbikesupply.com/products/torch-2-0-road-shoes?variant=48789147549944",
-   "variant": "37 / Medium Clay / Pearl",
+   "url": "https://shopbikesupply.com/products/torch-2-0-road-shoes?variant=48789147517176",
+   "variant": "36 / Medium Clay / Pearl",
    "was": 200.0
   },
   "last": "2026-12-18",
@@ -57706,7 +58119,7 @@
  },
  "specialized:4223513": {
   "first": "2026-11-16",
-  "last": "2026-12-15",
+  "last": "2026-12-18",
   "low": 3499.99
  },
  "specialized:4223514": {
@@ -58613,7 +59026,20 @@
  },
  "the-lost-co:4688057139281": {
   "first": "2026-11-16",
-  "last": "2026-12-03",
+  "info": {
+   "brand": "OneUp Components",
+   "category": "tools",
+   "pct": 0.15,
+   "price": 33.99,
+   "sponsored": false,
+   "store": "the-lost-co",
+   "store_name": "The Lost Co",
+   "title": "EDC Threadless Carrier",
+   "url": "https://www.thelostco.com/products/oneup-components-edc-threadless-carrier?variant=32604050751569",
+   "variant": "Black",
+   "was": 39.99
+  },
+  "last": "2026-12-18",
   "low": 27.99,
   "seed": true
  },
