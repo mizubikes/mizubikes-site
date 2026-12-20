@@ -1665,6 +1665,19 @@
  },
  "btd:cojuy": {
   "first": "2026-11-24",
+  "info": {
+   "brand": "Continental",
+   "category": "tires",
+   "pct": 0.13,
+   "price": 99.95,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Grand Prix 5000 S TR Road Tire",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcontinental-grand-prix-5000-s-tr-road-tire",
+   "variant": "",
+   "was": 114.95
+  },
   "last": "2026-12-19",
   "low": 86.36
  },
@@ -7129,6 +7142,19 @@
  },
  "btd:shdaw": {
   "first": "2026-11-20",
+  "info": {
+   "brand": "Shimano",
+   "category": "wheels",
+   "pct": 0.25,
+   "price": 1713.75,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "WH-R9270 C36-TL Dura-Ace Carbon Disc Wheelset",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fshimano-wh-r9270-c36-tl-dura-ace-carbon-disc-wheelset",
+   "variant": "",
+   "was": 2285.0
+  },
   "last": "2026-12-19",
   "low": 1485.25
  },
@@ -8973,7 +8999,7 @@
  },
  "btd:tptst": {
   "first": "2026-11-25",
-  "last": "2026-12-02",
+  "last": "2026-12-19",
   "low": 115.96
  },
  "btd:tptts": {
@@ -9905,8 +9931,8 @@
   "info": {
    "brand": "Zipp",
    "category": "cockpit",
-   "pct": 0.25,
-   "price": 90.0,
+   "pct": 0.15,
+   "price": 102.0,
    "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
@@ -9935,6 +9961,19 @@
  },
  "btd:zpzfp": {
   "first": "2026-11-20",
+  "info": {
+   "brand": "Zipp",
+   "category": "wheels",
+   "pct": 0.2,
+   "price": 823.2,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "404 Firecrest Tubeless Disc Brake Wheels",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fzipp-404-firecrest-tubeless-disc-brake-wheels",
+   "variant": "",
+   "was": 1029.0
+  },
   "last": "2026-12-19",
   "low": 732.0
  },
@@ -9945,6 +9984,19 @@
  },
  "btd:zpzoe": {
   "first": "2026-11-20",
+  "info": {
+   "brand": "Zipp",
+   "category": "cockpit",
+   "pct": 0.2,
+   "price": 236.8,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Carbon SL-70 Ergo Handlebar",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fzipp-carbon-sl-70-ergo-handlebar",
+   "variant": "",
+   "was": 296.0
+  },
   "last": "2026-12-19",
   "low": 236.8
  },
@@ -14947,8 +14999,8 @@
   "info": {
    "brand": "Selle Italia",
    "category": "cockpit",
-   "pct": 0.35,
-   "price": 246.94,
+   "pct": 0.358,
+   "price": 243.73,
    "sponsored": true,
    "store": "competitive-cyclist",
    "store_name": "Competitive Cyclist",
@@ -19871,6 +19923,19 @@
  },
  "competitive-cyclist:ZIPZ07S": {
   "first": "2026-12-05",
+  "info": {
+   "brand": "Zipp",
+   "category": "tires",
+   "pct": 0.2,
+   "price": 64.0,
+   "sponsored": true,
+   "store": "competitive-cyclist",
+   "store_name": "Competitive Cyclist",
+   "title": "Goodyear Eagle F1 R Z29 Aero Tubeless Tire",
+   "url": "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fzipp-goodyear-eagle-f1-r-z29-aero-tubeless-tire",
+   "variant": "",
+   "was": 80.0
+  },
   "last": "2026-12-19",
   "low": 64.0
  },
@@ -59642,8 +59707,8 @@
  },
  "the-lost-co:7821876330694": {
   "first": "2026-12-12",
-  "last": "2026-12-12",
-  "low": 173.99
+  "last": "2026-12-19",
+  "low": 155.19
  },
  "the-lost-co:7821876363462": {
   "first": "2026-12-16",
@@ -60368,6 +60433,19 @@
  },
  "the-lost-co:8499732644038": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "OneUp Components",
+   "category": "drivetrain",
+   "pct": 0.25,
+   "price": 119.99,
+   "sponsored": false,
+   "store": "the-lost-co",
+   "store_name": "The Lost Co",
+   "title": "Wave Pedals",
+   "url": "https://www.thelostco.com/products/oneup-components-aluminum-pedals?variant=44585888907462",
+   "variant": "Grey",
+   "was": 159.99
+  },
   "last": "2026-12-19",
   "low": 119.99,
   "seed": true
