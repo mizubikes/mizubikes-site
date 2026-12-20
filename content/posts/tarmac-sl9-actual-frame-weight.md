@@ -1,5 +1,5 @@
 ---
-title: 'S-Works Tarmac SL9 Actual Frame Weight vs Claimed (RTP)'
+title: 'Tarmac SL9 Frame Weight: Actual vs Claimed (S-Works RTP, Size 54)'
 date: 2026-11-27
 videoDate: 2026-11-27
 description: 'I weighed an S-Works Tarmac SL9 Ready To Paint frame out of the box and fully stripped. Here is how 739 g and 694 g compare with the 687 g claim.'
@@ -76,4 +76,4 @@ Specialized isn't alone here. There's no industry standard for how frame weights
 
 If you're deciding between models, start with [which Tarmac SL9 to buy](/posts/tarmac-sl9-which-model-to-buy/). If you already own an SL8, here's whether [upgrading to the SL9 is worth it](/posts/tarmac-sl8-vs-sl9-worth-upgrading/). If you're weighing an aero bike instead, see the [Canyon Aeroad CFR vs Tarmac SL9](/posts/canyon-aeroad-cfr-vs-tarmac-sl9/) comparison. For what actually changed at launch, see the [SL9 launch breakdown](/posts/specialized-tarmac-sl9-launch/). Every frame, fork and complete bike I've weighed is collected on [Real Bike Weights](/posts/real-bike-weights/).
 
-This frame is getting built up next, and I'll post the complete bike weight when it's done.
+This frame is getting built up next, and I'll post the complete bike weight when it's done. The wheels going on it are a set of [BTLOS WRS52 carbon spoke wheels at 1,036 g](/posts/chinese-carbon-wheels-btlos-wrs52-actual-weight/).
