@@ -7,6 +7,28 @@
 /posts/specialized-crux-5-opinion/   /posts/specialized-crux-5-2026/   301!
 /posts/new-specialized-crux-2027/    /posts/specialized-crux-5-2026/   301!
 /posts/specialized-tarmac-sl9-leak/  /posts/specialized-tarmac-sl9-launch/   301!
+# 404s found in Netlify logs (Dec 20 2026)
+/posts/5-road-bike-saddle-bag-essentials-for-tubeless-road-bikes/   /5-road-bike-saddle-bag-essentials-for-tubeless-road-bikes/   301!
+/posts/5-road-bike-saddle-bag-essentials-for-tubeless-road-bikes    /5-road-bike-saddle-bag-essentials-for-tubeless-road-bikes/   301!
+/https-mizubikes-com-specialized-aethos-review/   /specialized-aethos-review/   301!
+/https-mizubikes-com-specialized-aethos-review    /specialized-aethos-review/   301!
+/the-full-build-list-2023-cannondale-supersix-evo-hi-mod/   /cannondale-caad-13-is-aluminum-still-a-good-value-vs-the-carbon-2023-supersix-evo-hi-mod/   301!
+/the-full-build-list-2023-cannondale-supersix-evo-hi-mod    /cannondale-caad-13-is-aluminum-still-a-good-value-vs-the-carbon-2023-supersix-evo-hi-mod/   301!
+# Old WordPress categories that no longer exist
+/categories/kids/*                          /categories/guides/       301!
+/categories/buying-and-selling/*            /categories/guides/       301!
+/categories/how-tos-repairs-maintenance/*   /categories/bike-repair/  301!
+/category/kids/*                            /categories/guides/       301!
+/category/buying-and-selling/*              /categories/guides/       301!
+/category/how-tos-repairs-maintenance/*     /categories/bike-repair/  301!
+/balance-bike-vs-training-wheels-2-year-old/feed/   /balance-bike-vs-training-wheels-2-year-old/   301!
+# Old image URLs (images were converted to .webp; WP resized variants no longer exist)
+/images/epic8-evo.png               /images/epic8-evo.webp               301!
+/images/avinox-m2s-motor.png        /images/avinox-m2s-motor.webp        301!
+/images/avinox-m2s-motor-2.png      /images/avinox-m2s-motor-2.webp      301!
+/wp-content/uploads/2025/02/Screenshot-2025-02-17-215023-3.png   /wp-content/uploads/2025/02/Screenshot-2025-02-17-215023-3.webp   301!
+/wp-content/uploads/2025/03/Screenshot-2025-03-29-222108-1024x768.png   /wp-content/uploads/2025/03/Screenshot-2025-03-29-222108.webp   301!
+/wp-content/uploads/2025/03/Screenshot-2025-03-29-222108.png   /wp-content/uploads/2025/03/Screenshot-2025-03-29-222108.webp   301!
 # Old WordPress ?p= and ?page_id= links (from the WP export)
 /  p=3319  /buy-this-not-that-budget-friendly-tools-for-beginner-bike-mechanics/  301!
 /  p=3420  /diy-bike-maintenance/  301!
