@@ -13,6 +13,11 @@ tags:
 - Wheels
 - Weights
 - Weigh-In
+cover:
+  image: /images/btlos-wrs52-carbon-wheels.webp
+  alt: BTLOS Aerix Pro WRS52 carbon spoke wheelset hanging in a home workshop
+  caption: 'Photo: Mizubikes'
+  relative: false
 draft: false
 ---
 
@@ -72,6 +77,8 @@ You can have BTLOS tape the rims as an add-on option. I taped them myself. They'
 ## Riding them
 
 The light wheels are what really stand out on the SL9. Riding on the street, every stop sign and every light means getting back up to speed, and that's where you notice how much easier light wheels accelerate.
+
+![BTLOS GravelXpert20 Pro carbon spoke hubs with Shimano HG freehub and straight-pull carbon spokes](/images/btlos-gravelxpert20-pro-hub.webp)
 
 The hubs were the one part I wasn't sure about. I've always liked DT Swiss hubs for their reliability, and that's what the stock Rovals use. The BTLOS hubs use a system similar to DT Swiss, and so far they engage well when I accelerate quickly and spin smoothly. They're pretty loud, a little louder than I'd like on a road bike. That might change as they break in.
 
