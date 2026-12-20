@@ -1,0 +1,7 @@
+# Build command, publish directory and Hugo version are set in the Netlify UI.
+# This file only adds the build-skip rule.
+[build]
+  # Skip the (paid) production build when a commit changes nothing visitors see,
+  # e.g. only .github/, scripts/, scripts/topics.txt, README or CLAUDE.md.
+  # Exit 0 = skip, 1 = build. If the last deployed commit is unknown, git errors and the build runs.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- content layouts static data assets themes i18n archetypes hugo.toml hugo.yaml config netlify netlify.toml package.json .gitmodules"
