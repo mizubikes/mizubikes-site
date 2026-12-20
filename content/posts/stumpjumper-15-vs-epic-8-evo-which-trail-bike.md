@@ -15,7 +15,7 @@ draft: false
 
 **Quick answer:** Buy the Stumpjumper 15 if your trails are steep, rough, and you want one bike for everything. Buy the Epic 8 Evo if your rides are long and climb-heavy, and you want a light bike that still handles techy descents. The two are about 25mm apart in rear travel and roughly 5 to 6 lb apart on the scale, and that gap decides most of this.
 
-I'm going off published specs and reviewer reporting here, not my own test rides. I do own an Epic 8 Evo, so I'm not neutral. I'll lay out what the numbers say and where each bike falls short.
+I own and ride both: an Epic 8 Evo and a [Stumpjumper 15 Alloy I built up myself](/posts/stumpjumper-15-alloy-build/). Having ridden both, they're very different bikes, and for me it was never really a comparison. Each one has its own kind of ride. Below I'll lay out the published numbers, then how I actually use the two.
 
 ## Stumpjumper 15 vs Epic 8 Evo: the naming wrinkle
 
@@ -61,6 +61,12 @@ The Epic isn't flawless either. Summaries of reviews on 99spokes mention a firm-
 Here the Stumpjumper has an edge the Epic Evo can't match. The 2025 Stumpjumper 15 Alloy with Shimano Deore was listed at $2,999.99 and 16.57 kg (about 36.5 lb) on Specialized's US site. Mountain Bike Action says there are three alloy builds from $2,999 to $5,499, and its Comp tester came in at $3,999.
 
 It's heavy, but if you care more about descending than climbing speed, an alloy Stumpy is a lot of bike for the money. I wrote up [why I picked the Stumpjumper 15 alloy for my own trail build](/posts/stumpjumper-15-alloy-build/) and covered the [alloy frameset's value](/unboxing-the-2025-specialized-stumpjumper-15-alloy-is-this-the-best-trail-frame-deal-right-now/) separately. The Epic 8 EVO has no equivalent budget alloy option.
+
+## How I use mine
+
+My Epic 8 Evo weighs around 26 lb. My Stumpjumper 15 Alloy, with a Cascade Components mullet link that takes it to 156mm of rear travel, came in at 33 lb 12 oz (15.3 kg).
+
+I grab the Epic Evo for longer rides with fewer steeps and drops. The Stumpjumper comes out for trail and enduro-style rides, where I want more bike under me at speed.
 
 ## Which one to pick
 
