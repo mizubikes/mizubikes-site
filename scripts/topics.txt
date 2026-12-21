@@ -5,7 +5,6 @@
 # When this list is empty, Claude picks a topic from recent launches the same way.
 # Search Console, Dec 2026: "eagle 70/90 vs xt" is the top query (750+ impressions in 90 days); "1x road bike" and "enve melee frameset" rank 12-20 with no dedicated post.
 # Dec 14, 2026: "gravel bike size chart" ranks ~12 from the /gravel-bikes/ category page and "drop bar mountain bike" ranks ~37 from a roundup; neither has a dedicated post.
-Shimano XTR M9200 Di2 vs XT M8200 Di2: worth the upgrade
 Road bike tire clearance chart 2026: max tire size by frame
 SRAM Rival AXS vs Shimano 105 Di2: which to buy
 Orange Seal vs Stan's tubeless sealant
