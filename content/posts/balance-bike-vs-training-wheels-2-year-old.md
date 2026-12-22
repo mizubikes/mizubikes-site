@@ -123,6 +123,6 @@ When it comes to choosing a first bike for a 2-year-old, **balance bike vs train
 
 When I wrote this, I was sure the balance bike was the right call for us: safety, skill-building, and a whole lot of fun.
 
-**Update: how it actually went.** My oldest didn't really like the balance bike, so we switched to a bike with training wheels instead. So my advice is to start with whichever one you think fits, but don't force it. If your kid isn't into it, switch. The best first bike is the one they actually want to ride.
+**Update: how it actually went.** My oldest didn't really like the balance bike, so we switched to a bike with training wheels instead.
 
 If your child is younger and you just want to ride together, see [bike trailer vs bike seat for a 1-year-old](/best-options-for-a-1-year-old-baby-a-bike-trailer-or-a-bike-baby-seat/).
