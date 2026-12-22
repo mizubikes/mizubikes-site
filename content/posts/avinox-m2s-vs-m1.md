@@ -100,6 +100,12 @@ For a deeper breakdown of each bike and which one fits your budget and riding st
 
 ---
 
+## My take
+
+I haven't ridden either Avinox motor. On power, I think 1,500W is overkill for most riders. The catch is the group you ride with. If all your friends are on Avinox bikes, you might feel left behind on a weaker motor, and that's a real reason to buy one even if you don't strictly need the power.
+
+For me, weight matters more than peak watts. I've ridden a full-power Levo and it still felt heavy, so a bigger motor isn't what I'd be shopping for.
+
 ## The Honest Verdict
 
 The Avinox M2S is a genuinely impressive piece of engineering. Fitting 50% more peak power into basically the same weight and form factor as the M1, while also improving efficiency and thermal performance, is not easy. The flat wire windings and updated cooling design are meaningful advances, not just spec inflation.

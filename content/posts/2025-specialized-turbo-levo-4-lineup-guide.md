@@ -104,6 +104,8 @@ I don't currently own an e-bike—but now, with **two young kids at home**, I've
 
 With limited ride windows, having an e-MTB like the Levo 4 means I could **cover more ground in less time**—and still be back before nap time ends. For parents, busy professionals, or anyone managing a full schedule, an e-bike isn't just about going faster. It's about making your ride time count.
 
+I've since ridden a Levo, and it still felt heavy to me. I want an e-MTB that feels as close as possible to a regular trail bike, so if I buy one, I'd lean toward the lighter [Levo SL](https://www.specialized.com/us/en/turbo-levo-sl-2-comp-alloy/p/4277415) rather than the full-power Levo 4.
+
 * * *
 
 ## Levo 4 vs Avinox: The 2026 Context
