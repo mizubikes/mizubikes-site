@@ -71,7 +71,7 @@ You can also mix brands. On my [Specialized Crux build](/posts/specialized-crux-
 
 ## How 13-speed XPLR worked on my bikes
 
-On my Scalpel HT gravel conversion, SRAM XPLR shifted great with both the SRAM 10-46 and the Garbaruk 10-52 13-speed cassettes. On my SuperSix road bike, with a 46T ring and a 10-46 cassette, it wasn't as good. It rubbed slightly when cross-chaining, which I believe is down to the road bike's short chainstays. It's not that bad: when you're climbing you hear a little rub. That rub is the only reason I miss a front derailleur, and I think it'll get better once there's a 1x groupset designed around road bikes.
+On my Scalpel HT gravel conversion, SRAM XPLR shifted great with both the SRAM 10-46 and the Garbaruk 10-52 13-speed cassettes. On my SuperSix road bike, with a 46T ring and a 10-46 cassette, it wasn't as good. It rubbed slightly when cross-chaining, which I believe is down to the road bike's short chainstays. The numbers back that up: SRAM only endorses its XPLR cranks (47.5mm chainline) on chainstays of 415mm or longer, and the SuperSix Evo's are 410mm. For frames between 405 and 415mm, SRAM says to use its narrower road crank with a 45mm chainline instead. It's not that bad: when you're climbing you hear a little rub. That rub is the only reason I miss a front derailleur, and I think it'll get better once there's a 1x groupset designed around road bikes.
 
 ## FAQ
 

@@ -117,7 +117,7 @@ I ride a Crux, and I built mine with [Shimano XTR Di2 and 105 Di2](/posts/specia
 
 I've ridden the Crux 5 on a few short rides, and it feels great. On the road it reminds me of an older Tarmac, and it has the clearance for the big tires I want.
 
-My own gravel bike is a Crux DSW, the alloy one, and the only thing that keeps me from loving it is tire clearance. I can fit a 2.1" tire up front and a 50mm in the rear. For the kind of riding I like to do, a 2.2" front and 2.1" rear would be ideal, and I'd really like to try the 2.2" Pathfinder front and rear setup that's becoming popular. I made a [video of how tight the clearance gets](https://youtu.be/Kh6dhfXV9ZI) with my current setup.
+My own gravel bike is a Crux DSW, the alloy one, and the only thing that keeps me from loving it is tire clearance. I can fit a 2.1" tire up front and a 50mm in the rear. For the kind of riding I like to do, a 2.2" front and 2.1" rear would be ideal, and I'd really like to try the 2.2" Pathfinder front and rear setup that's becoming popular. Specialized made the Pathfinder in 29x2.2 this year after its off-road team asked for a bigger size for races like Unbound and Big Sugar. I made a [video of how tight the clearance gets](https://youtu.be/Kh6dhfXV9ZI) with my current setup.
 
 ## FAQ
 

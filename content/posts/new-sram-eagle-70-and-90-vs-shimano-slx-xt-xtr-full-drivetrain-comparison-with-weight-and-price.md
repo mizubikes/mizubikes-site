@@ -99,7 +99,7 @@ So the real 2026 decision is no longer just SRAM vs Shimano. It's cable vs wirel
 
 ## What I run
 
-My Epic 8 Evo and Stumpjumper 15 both run a Shimano XT wireless rear derailleur with XT throughout. To me, Shimano shifts quicker and smoother than SRAM, though I haven't tried SRAM since its firmware update that made shifting faster. Where SRAM Transmission wins is the clutch: it's better than the clutch on Shimano's new wireless derailleurs. And for what it's worth, XT and XTR shift the same to me.
+My Epic 8 Evo and Stumpjumper 15 both run a Shimano XT wireless rear derailleur with XT throughout. To me, Shimano shifts quicker and smoother than SRAM, though I haven't tried SRAM since its firmware update that made shifting faster. That update (2.53.8, from September 2025) shortens the gap between shifts when you move three or more gears at once, so it mostly helps big multi-gear dumps rather than single clicks. Where SRAM Transmission wins is the clutch: it's better than the clutch on Shimano's new wireless derailleurs. And for what it's worth, XT and XTR shift the same to me.
 
 ## FAQ
 

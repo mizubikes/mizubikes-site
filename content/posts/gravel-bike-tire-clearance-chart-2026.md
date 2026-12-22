@@ -94,7 +94,7 @@ Want comfort beyond tire width? See [gravel bikes with front suspension, and add
 
 ## What clearance means on my own bike
 
-My Crux DSW fits a 2.1" Schwalbe Thunder Burt up front and a 50mm Specialized Tracer in the rear, and that's the limit. I filmed [how tight it gets](https://youtu.be/Kh6dhfXV9ZI). For the riding I like to do, a 2.2" front and 2.1" rear would be ideal, which is why clearance is the first number I look at on any new gravel frame.
+My Crux DSW fits a [2.1" Schwalbe Thunder Burt](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fschwalbe-thunder-burt-super-race-29-inch-mtb-tire) up front and a [50mm Specialized Tracer](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-tracer-tlr-tire) in the rear, and that's the limit. I also tested the same 2.1" front and 50mm rear on the carbon Crux 4 and filmed [how tight it gets](https://youtu.be/Kh6dhfXV9ZI). For the riding I like to do, a 2.2" front and 2.1" rear would be ideal, which is why clearance is the first number I look at on any new gravel frame.
 
 ## Sources
 

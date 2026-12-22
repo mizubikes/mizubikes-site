@@ -106,4 +106,4 @@ The Endurace CFR's aero shaping carried straight over to gravel: [the Grail CFR 
 
 ## My take
 
-This is another bike I think looks great, and it might be perfect for me. My Aeroad has aggressive geometry and a low front end. I'd rather have an aero bike with slightly less aggressive geometry, and I think the Endurace CFR is that bike. I haven't ridden one yet, but I hope I get the chance.
+This is another bike I think looks great, and it might be perfect for me. My Aeroad has aggressive geometry and a low front end. I'd rather have an aero bike with slightly less aggressive geometry, and I was hoping the Endurace CFR would be that bike. The numbers above say it's closer to an Aeroad than I expected: in size Small it has the same reach and only 3mm more stack. So it's really an Aeroad with room for bigger tires, which still appeals to me. I haven't ridden one yet, but I hope I get the chance.

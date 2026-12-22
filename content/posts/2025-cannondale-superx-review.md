@@ -122,6 +122,6 @@ If you're planning a 1x setup, check whether your frame has a UDH dropout first.
 
 ## My take
 
-I haven't ridden the SuperX. The thing that always sways me away from it is tire clearance compared with the other gravel bikes out right now. The Classified hub would be fun to try, especially now that, as I understand it, it works with Shimano or SRAM shifting without adding extra buttons.
+I haven't ridden the SuperX. The thing that always sways me away from it is tire clearance compared with the other gravel bikes out right now. The Classified hub would be fun to try. I'd heard it now links to your shifters without an extra button, and that's half right: with Shimano Di2 it works through your existing Di2 buttons after a free firmware update, and the SuperX LTD Classified ships with GRX Di2 and no Classified button at all. With SRAM you still need Classified's own shift button.
 
 *Mizubikes may earn a commission from links in this post.*

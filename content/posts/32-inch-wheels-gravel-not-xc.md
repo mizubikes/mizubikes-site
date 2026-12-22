@@ -64,4 +64,4 @@ The bigger-wheel argument is really a tire argument. I tested the opposite appro
 
 ## My take
 
-I think 32-inch wheels are the future, and they'll arrive fast. I'd like to try a 32" XC bike, but I'm not sure the first-generation geometry will be right, just like when 29ers first came out. I don't think I'd want a 32" gravel bike, though I can see why it makes sense. I also wonder whether toe overlap gets weird on a gravel bike with 32" wheels.
+I think 32-inch wheels are the future, and they'll arrive fast. I'd like to try a 32" XC bike, but I'm not sure the first-generation geometry will be right, just like when 29ers first came out. I don't think I'd want a 32" gravel bike, though I can see why it makes sense. I also wonder whether toe overlap gets weird on a gravel bike with 32" wheels. That worry is shared by people who design frames: the bigger wheel leaves less room between your foot and the tire, and smaller frame sizes will feel it first.

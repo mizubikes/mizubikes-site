@@ -83,7 +83,7 @@ Not sure tubeless is worth the hassle? I compared [tubeless vs TPU and butyl tub
 
 ## What I run
 
-On my Crux DSW I've run Maxxis Reaver 45s front and rear, and a 2.1" Schwalbe Thunder Burt up front with a 50mm Specialized Tracer in the rear. I usually run about 30 psi with either setup, tubeless, like every bike I own. The 2.1"/50mm combination is as big as that frame takes, and you can see [how little room is left in my clearance video](https://youtu.be/Kh6dhfXV9ZI).
+On my Crux DSW I've run [Maxxis Reaver 45s](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fmaxxis-reaver-700c-gravel-tire) front and rear, and a [2.1" Schwalbe Thunder Burt](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fschwalbe-thunder-burt-super-race-29-inch-mtb-tire) up front with a [50mm Specialized Tracer](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fspecialized-tracer-tlr-tire) in the rear. I usually run about 30 psi with either setup, tubeless, like every bike I own. The 2.1"/50mm combination is as big as that frame takes, and you can see [how little room is left in my clearance video](https://youtu.be/Kh6dhfXV9ZI).
 
 ## Sources
 

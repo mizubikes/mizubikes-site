@@ -75,7 +75,7 @@ If you're still building the bike around the computer, our [gravel bike buying g
 
 ## What I use
 
-I ride with a Wahoo ELEMNT (I believe it's the v2). I picked it because it was the first computer that let you set up your data pages in a phone app, and I still like that it's simple and clean without a lot of fluff. I haven't used Garmin's newer setup, so it may be just as easy now.
+I ride with a Wahoo ELEMNT (I believe it's the v2). I picked it because it was the first computer that let you set up your data pages in a phone app, and I still like that it's simple and clean without a lot of fluff. I haven't used Garmin's newer setup, and it does look easier now: on the Edge 1050 you can set up data screens and fields from your phone too.
 
 ## FAQ
 

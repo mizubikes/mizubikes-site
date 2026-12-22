@@ -6,9 +6,9 @@ slug: fox-32-taper-cast-vs-rockshox-rudy-gravel-fork
 categories: ["Gravel"]
 tags: ["gravel suspension", "Fox 32 Taper-Cast", "RockShox Rudy", "gravel forks"]
 cover:
-  image: "/images/fox-32-taper-cast-vs-rockshox-rudy-gravel-fork-cover.webp"
-  alt: "Cyclist riding a drop-bar gravel bike over a rough dirt road"
-  caption: "Photo: ArminEP / Pixabay"
+  image: "/images/fox-32-taper-cast.webp"
+  alt: "Fox 32 Taper-Cast Factory gravel suspension fork in black with Kashima stanchions"
+  caption: "Fox 32 Taper-Cast. Photo: Fox"
   relative: false
 draft: false
 ---
