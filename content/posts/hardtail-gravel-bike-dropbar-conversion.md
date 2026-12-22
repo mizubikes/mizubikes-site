@@ -19,6 +19,8 @@ Upgrading a hardtail mountain bike into a gravel beast with a drop bar setup is 
 *Mizubikes may earn a commission from links in this post.*
 
 
+{{< youtube ltHzsFQgsJs >}}
+
 ### Essential Parts Needed for a Hardtail Gravel Bike Drop Bar Conversion
 
 {{< figure src="/wp-content/uploads/2025/04/Screenshot-2025-04-25-230958.png" alt="SRAM AXS drop bar conversion parts for a hardtail mountain bike" >}}

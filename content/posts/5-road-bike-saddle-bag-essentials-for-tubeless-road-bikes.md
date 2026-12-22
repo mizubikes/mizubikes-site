@@ -14,6 +14,8 @@ cover:
 
 {{< figure src="/wp-content/uploads/2023/12/Screenshot-2023-12-14-at-12.13.31 AM.png" alt="Saddle bag essentials for a tubeless road bike" >}}
 
+{{< youtube wtgIq1hObTc >}}
+
 ## Here is the list of 5 items I have in my tubeless road bike saddle bag
 
 1. [Specialized SWAT Mini CO2 head](https://www.specialized.com/us/en/swat-mini-co2-head/p/155763?searchText=53216-9180&color=228718-155763) with a CO2 cartridge

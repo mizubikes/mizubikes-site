@@ -22,6 +22,8 @@ draft: false
 
 If you've been watching professional racing over the last few years, you've probably noticed more riders lining up to flat stages with a single chainring up front. Jonas Vingegaard has made it almost a signature — swapping to a 1x setup on stages where the terrain doesn't demand the range of a full 2x drivetrain. The question worth asking is what those setups actually look like, why pros can get away with them, and whether any of that translates to the rest of us.
 
+{{< youtube qauqcUmMGio >}}
+
 ## What Vingegaard is actually running
 
 When Vingegaard goes 1x on a flat stage, he's not running an off-the-shelf XPLR gravel group. The typical setup is a large aero chainring — somewhere in the 52-to-56 tooth range depending on the stage profile — paired with a standard road rear derailleur and a 10-36T cassette. The goal is a straighter chainline, marginally better aerodynamics from eliminating the front derailleur, and slightly less weight.

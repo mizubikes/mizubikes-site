@@ -17,6 +17,8 @@ Building a bike yourself feels like it should be cheaper. You skip the bits you 
 
 **Quick answer:** If a complete bike exists with the parts you want, buy it complete. It's usually a few hundred dollars cheaper and comes with a warranty on the whole bike. Build it yourself when the frameset is on a big sale, when you're reusing parts from another bike, when you're buying a used frame, or when the build you want simply isn't sold complete.
 
+{{< youtube UawFwhHHGXA >}}
+
 ## The same bike, both ways
 
 I priced a Specialized Tarmac SL8 Pro Ultegra Di2 both ways: the complete bike, and the identical parts list at MSRP. That's the frameset, Roval Rapide CLII wheels, Ultegra Di2 with a 4iii power meter, the Rapide bar, Di2 battery, wires and charger, down to the bottom bracket and bar tape. The full breakdown is in [the SL8 complete vs custom post](/posts/specialized-sl8-complete-vs-custom-build-cost/).

@@ -19,6 +19,8 @@ These two get compared a lot because they're both Specialized 29ers with about 1
 
 I own and ride both: an Epic 8 Evo and a [Stumpjumper 15 Alloy I built up myself](/posts/stumpjumper-15-alloy-build/). They do different jobs, which is why I have both.
 
+{{< youtube f8Gv-y4kS3k >}}
+
 ## What downcountry means
 
 Downcountry sits between XC and trail. You start with an XC frame and its efficient, light suspension, then add a longer fork, a slacker head angle and grippier tires. You end up with a bike that still climbs like an XC bike but doesn't scare you on the way down. The Epic 8 Evo is exactly that: the Epic 8 XC frame with a 130mm fork instead of 110mm, the same 120mm of rear travel, and a slacker front end.

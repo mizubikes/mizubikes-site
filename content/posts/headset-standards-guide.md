@@ -17,6 +17,8 @@ The headset is the part nobody thinks about until the frameset shows up without 
 
 **Quick answer:** Look up your frame's headset code (it looks like `ZS44/28.6 | ZS56/40`). The upper half is the top of the head tube and the lower half is the bottom. The two letters are the type (ZS, IS or EC), the next number is the bore or bearing seat in the frame, and the number after the slash is the steerer or crown race size of the fork. Buy a headset with the same code. If your frame routes cables through the headset, you'll probably need the frame maker's own headset or a specific integrated-routing one.
 
+{{< youtube i6ymCQREbs8 >}}
+
 ## The three types
 
 **EC, external cup.** The cups press into the head tube and sit outside it, so you can see them above and below the frame. This is the classic headset, common on older frames and some steel and titanium bikes.

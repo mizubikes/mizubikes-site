@@ -22,6 +22,8 @@ If you're considering a similar upgrade, this post will help you avoid surprises
 
 *Mizubikes may earn a commission from links in this post.*
 
+{{< youtube S8KWkx-EvjI >}}
+
 ### Why I’m Doing a Frame Swap
 
 My EVO build has been dialed for trail riding, but the Stumpjumper 15 Alloy offers a lighter frame, more efficient suspension, and modern geometry. Instead of starting from scratch, I’m swapping the frame and keeping most of my current setup—making this a budget-friendly upgrade path for anyone with solid components already in place.

@@ -19,6 +19,8 @@ https://youtu.be/Fh0zcVl-7WA
 **Is your bike in need of some repairs, but you’re shocked by the high price tag from the bike shop?**  
 I recently came across a $940 repair quote to fix my friend’s bike, and I knew we could do it ourselves for a fraction of the cost. In this post, I’ll walk you through the steps we took to complete the necessary bike maintenance, save hundreds of dollars, and keep the bike running smoothly. Doing bike repairs yourself isn’t just about saving money—it's also a satisfying way to learn more about your bike and make sure everything is in top shape.
 
+{{< youtube Fh0zcVl-7WA >}}
+
 #### The Original Repair Quote Breakdown
 
 Looking at the original repair quote, here’s what the bike shop suggested and their estimated costs:
