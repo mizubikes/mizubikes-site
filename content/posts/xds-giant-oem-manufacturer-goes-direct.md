@@ -14,9 +14,9 @@ tags:
 - OEM
 - Bike tech
 cover:
-  image: /images/xds-x-lab-ad9.webp
-  alt: XDS X-Lab AD9 aero road bike — the bike that started the conversation
-  caption: 'Photo: XDS / X-Lab'
+  image: /images/xds-st5-plus-own.webp
+  alt: 'My wife's XDS-built X-Lab ST5 Plus e-bike with rear rack and fenders, in our garage'
+  caption: 'My wife''s X-Lab ST5 Plus, built by XDS. Photo: Mizubikes'
   relative: false
 draft: false
 ---
