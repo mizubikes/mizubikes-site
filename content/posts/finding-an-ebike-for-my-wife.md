@@ -16,7 +16,7 @@ tags:
 - Ebike Buying Guide
 cover:
   image: /images/xds-st5-plus-own.webp
-  alt: 'My wife's XDS-built X-Lab ST5 Plus e-bike with rear rack and fenders, in our garage'
+  alt: 'My wife''s XDS-built X-Lab ST5 Plus e-bike with rear rack and fenders, in our garage'
   caption: 'My wife''s X-Lab ST5 Plus, built by XDS. Photo: Mizubikes'
   relative: false
 draft: false
