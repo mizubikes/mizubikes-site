@@ -742,3 +742,25 @@ p.mb-author-text a:hover { color: #1B8FAB; }
 .mb-vcard a.mb-card-title:hover { color: #1B8FAB; }
 .mb-vpost { color: #1B8FAB; text-decoration: none; box-shadow: none; font-weight: 600; }
 .mb-vcard .mb-vid img, .mb-hero-main.mb-vid img { aspect-ratio: 16/9; }
+
+/* ---------- Phones: menu behind a ☰ button instead of a sideways-scrolling bar ---------- */
+.mb-menu-btn { display: none; }
+@media (max-width: 768px) {
+  .nav { flex-wrap: wrap; align-items: center; }
+  .nav .logo { flex: 1 1 auto; }
+  .mb-menu-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -8px; background: none; border: 0; color: var(--primary); cursor: pointer; }
+  .mb-menu-btn .mb-ico-close { display: none; }
+  .nav.mb-open .mb-menu-btn .mb-ico-open { display: none; }
+  .nav.mb-open .mb-menu-btn .mb-ico-close { display: block; }
+  .nav #menu { display: none; width: 100%; flex-direction: column; align-items: stretch; overflow: visible; white-space: normal; margin: 4px 0 10px; padding: 6px 0; border-top: 1px solid var(--border); }
+  .nav.mb-open #menu { display: flex; }
+  .nav #menu li { margin: 0; }
+  .nav #menu li + li { margin-inline-start: 0; }
+  .nav #menu a { display: block; padding: 10px 2px; font-size: 17px; line-height: 1.3; }
+  .nav #menu li a span { border: 0; }
+  .nav #menu a.mb-nav-cta { display: inline-block; margin: 6px 0 4px; padding: 6px 16px; }
+}
+@media (max-width: 768px) {
+  .nav #menu a[aria-label="Search"] { display: inline-flex; align-items: center; gap: 8px; }
+  .nav #menu a[aria-label="Search"]::after { content: "Search"; }
+}

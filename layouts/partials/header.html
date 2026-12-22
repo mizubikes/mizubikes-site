@@ -7,6 +7,11 @@
                 <span style="font-family: 'Sora', system-ui, sans-serif; font-size: 30px; line-height: 1; letter-spacing: -1px;"><span style="font-weight: 800; color: var(--primary);">mizu</span><span style="font-weight: 400; color: #1B8FAB;">bikes</span></span>
             </a>
         </div>
+        <button class="mb-menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"
+                onclick="var n=this.closest('.nav'),o=n.classList.toggle('mb-open');this.setAttribute('aria-expanded',o)">
+            <svg class="mb-ico-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <svg class="mb-ico-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+        </button>
         <ul id="menu">
             {{- range .Site.Menus.main }}
             <li>
