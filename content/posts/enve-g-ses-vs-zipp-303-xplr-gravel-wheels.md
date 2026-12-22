@@ -99,3 +99,7 @@ Wider rims make every tire measure wider, so check your frame first. The [2026 g
 *Prices are US launch pricing. Both brands' wheels are often discounted at retailers, so check current prices before you buy.*
 
 Not sure you need wheels at this price? I picked the best gravel wheels at every budget, from $480 alloy to $3,100 carbon, in [Best Gravel Wheels at Every Price](/posts/best-gravel-wheels-every-budget-2026/).
+
+## From my own wheels
+
+I've run both hookless and hooked rims and haven't had issues with either. Between my Zipp 303 XPLR SW and ENVE SES 3.4, the Zipps feel better at speed, which I put down to the deeper rim. I don't feel much difference from the super-wide rim itself. Maybe with 2.2" tires it would matter more.

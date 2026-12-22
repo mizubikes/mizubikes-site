@@ -71,6 +71,10 @@ That means a true 43mm tire can be wider than a 40mm in the real world. Compare 
 
 Choose 40mm if you ride mostly pavement and hardpack, or your frame clears 42mm at best. Choose 45mm if you want one tire for a typical mix of dirt roads, pavement and the occasional rough section. Choose 50mm if you ride rough terrain, carry bags, or prioritize comfort over the last few watts. If you're stuck between two, go with the wider one and spend your effort on pressure and tread.
 
+## What I run
+
+On my Crux DSW I've run Maxxis Reaver 45s front and rear, and a 2.1" Schwalbe Thunder Burt up front with a 50mm Specialized Tracer in the rear. I usually run about 30 psi with either setup, tubeless, like every bike I own. The 2.1"/50mm combination is as big as that frame takes, and you can see [how little room is left in my clearance video](https://youtu.be/Kh6dhfXV9ZI).
+
 ## FAQ
 
 ### Is 45mm the best gravel tire width?

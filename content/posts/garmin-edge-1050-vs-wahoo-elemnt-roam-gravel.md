@@ -73,6 +73,10 @@ Buy the **Edge 1050** if the screen size matters to you, you want training analy
 
 If you're still building the bike around the computer, our [gravel bike buying guide](/posts/gravel-bike-buying-guide/) covers the rest of the decisions.
 
+## What I use
+
+I ride with a Wahoo ELEMNT (I believe it's the v2). I picked it because it was the first computer that let you set up your data pages in a phone app, and I still like that it's simple and clean without a lot of fluff. I haven't used Garmin's newer setup, so it may be just as easy now.
+
 ## FAQ
 
 **Is the Edge 1050 still worth buying now that the Edge 1060 exists?** Cyclingnews says it is arguably still worth buying over the more expensive 1060, and it's now on sale. DC Rainmaker notes it's getting most of the new software features.

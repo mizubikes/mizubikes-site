@@ -101,6 +101,10 @@ If you mostly ride smooth gravel and don't care about road speed, a normal 1x li
 
 For the full breakdown of why 1x struggles on the road, see [the 1x gearing problem](/posts/gravel-bike-for-road-1x-gearing-problem/). For SRAM vs Shimano on gravel, see [SRAM 13-speed vs GRX 12-speed](/posts/sram-13-speed-vs-shimano-grx-12-speed-gravel-2026/).
 
+## My take
+
+I haven't ridden the SuperX. The thing that always sways me away from it is tire clearance compared with the other gravel bikes out right now. The Classified hub would be fun to try, especially now that, as I understand it, it works with Shimano or SRAM shifting without adding extra buttons.
+
 ## FAQ
 
 **How much is the Cannondale SuperX LTD Classified?** $6,999 in the US and €6,999 in Europe. It isn't sold in the UK.

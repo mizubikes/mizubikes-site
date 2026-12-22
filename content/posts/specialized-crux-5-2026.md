@@ -133,6 +133,12 @@ But it's also worth watching how the dropper post conversation evolves over the 
 
 The evolution was inevitable. The tradeoffs are real. And 55mm is the new 40mm.
 
+## What it's like to ride
+
+I've ridden the Crux 5 on a few short rides, and it feels great. On the road it reminds me of an older Tarmac, and it has the clearance for the big tires I want.
+
+My own gravel bike is a Crux DSW, the alloy one, and the only thing that keeps me from loving it is tire clearance. I can fit a 2.1" tire up front and a 50mm in the rear. For the kind of riding I like to do, a 2.2" front and 2.1" rear would be ideal, and I'd really like to try the 2.2" Pathfinder front and rear setup that's becoming popular. I made a [video of how tight the clearance gets](https://youtu.be/Kh6dhfXV9ZI) with my current setup.
+
 ## More on the Crux 5
 
 Torn between this and Specialized's all-rounder? Here's [Crux 5 vs Diverge 4](/posts/specialized-crux-5-vs-diverge-4/). Whether it can replace a road bike: [Crux 5 vs Road Bike](/posts/crux-5-quiver-killer-road-bike/). How it stacks up against the Grail, Kanzo Fast and Kaius: [Crux 5 vs the gravel race bikes](/posts/crux-5-vs-gravel-race-bikes-2026/). How its 55mm clearance compares: the [2026 gravel bike tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/). Canyon answered in September with [a third-generation Grail that clears 57mm](/posts/canyon-grail-2027-launch/), and I wrote about whether all this speed is actually good for gravel in [Gravel Bikes Keep Getting Faster](/posts/gravel-bikes-do-we-need-more-speed/).

@@ -70,6 +70,10 @@ If you're buying used, a frame that predates UDH can't be retrofitted easily. Sp
 
 I also keep a separate list of [UDH gravel frames](/posts/udh-compatible-gravel-bikes-2026/), since that category is much patchier.
 
+## What I run
+
+My Epic 8 Evo and Stumpjumper 15 both run a Shimano XT wireless rear derailleur with XT throughout. To me, Shimano shifts quicker and smoother than SRAM, though I haven't tried SRAM since its firmware update that made shifting faster. Where SRAM Transmission wins is the clutch: it's better than the clutch on Shimano's new wireless derailleurs. And for what it's worth, XT and XTR shift the same to me.
+
 ## FAQ
 
 **Can I run Shimano on a UDH full suspension bike?** Yes. [BikeRadar notes](https://www.bikeradar.com/advice/workshop/sram-udh) that UDH is compatible with other groupset makers such as Shimano. Only SRAM Transmission requires UDH.

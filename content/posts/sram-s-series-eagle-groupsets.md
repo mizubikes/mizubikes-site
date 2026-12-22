@@ -93,3 +93,7 @@ More hands-on impressions to come once we see these in the wild. But on paper, S
 *Product images courtesy of [SRAM](https://www.sram.com/en/sram/mountain/series/eagle-drivetrain/collection)*
 
 How the mechanical options compare: [SRAM Eagle 70 and 90 vs Shimano SLX, XT and XTR](/new-sram-eagle-70-and-90-vs-shimano-slx-xt-xtr-full-drivetrain-comparison-with-weight-and-price/). For a real-world Eagle-range build on drop bars, see my [Garbaruk 10-52 gravel conversion](/posts/mtb-to-gravel-garbaruk-10-52/).
+
+## What I run
+
+My Epic 8 Evo and Stumpjumper 15 both run a Shimano XT wireless rear derailleur with XT throughout. To me, Shimano shifts quicker and smoother than SRAM, though I haven't tried SRAM since its firmware update that made shifting faster. Where SRAM Transmission wins is the clutch: it's better than the clutch on Shimano's new wireless derailleurs. And for what it's worth, XT and XTR shift the same to me.

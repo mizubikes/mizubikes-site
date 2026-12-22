@@ -92,6 +92,10 @@ I'll update this chart as brands publish more official numbers, especially 650b 
 
 Want comfort beyond tire width? See [gravel bikes with front suspension, and adding a fork](/posts/gravel-bikes-with-front-suspension-2026/).
 
+## What clearance means on my own bike
+
+My Crux DSW fits a 2.1" Schwalbe Thunder Burt up front and a 50mm Specialized Tracer in the rear, and that's the limit. I filmed [how tight it gets](https://youtu.be/Kh6dhfXV9ZI). For the riding I like to do, a 2.2" front and 2.1" rear would be ideal, which is why clearance is the first number I look at on any new gravel frame.
+
 ## Sources
 
 - [Cyclingnews: New Specialized Crux](https://www.cyclingnews.com/bikes/gravel/new-specialized-crux-goes-all-in-on-aero-gravel-with-a-15-watt-improvement-new-geometry-and-lighter-builds/)

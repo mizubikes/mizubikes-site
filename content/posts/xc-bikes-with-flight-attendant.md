@@ -105,6 +105,10 @@ For most riders shopping for Flight Attendant, the **Scott Spark RC World Cup** 
 
 And if Flight Attendant isn't a must, every bike here also comes in a cheaper non-Flight Attendant version. If you're curious where XC bikes are headed next, [32-inch XC bikes](/posts/32-inch-xc-bikes-racing-coming/) are coming fast, and Scott's own 32-inch Spark prototype is already racing World Cups.
 
+## My take after riding it
+
+I've ridden a bike with Flight Attendant briefly, and it works incredibly well. But I think the real gains are small unless you're XC racing, or doing a long race where you'll be tired and might forget to lock out at the right time. Where I ride, it's usually one long climb and then a descent. For that, a twist lockout on the bar for the rear shock would be fine. And I don't think the fork usually needs locking out unless you're racing and standing, or you know you're about to do a long road climb. Seated, the loss from an open fork feels very small to me.
+
 ## FAQ
 
 **Which XC bikes come with Flight Attendant?** For 2026-2027, the Scott Spark RC Team Issue, World Cup, World Cup EVO and SL, the Specialized Epic 9 Pro and S-Works Epic 9, and the Pivot Mach 4 SL Team XX Flight Attendant. Yeti offered a Flight Attendant ASR in 2025, and the S-Works Epic 8 came with it from 2024.

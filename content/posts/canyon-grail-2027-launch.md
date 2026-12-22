@@ -52,3 +52,7 @@ Frame weights actually went up compared to the outgoing Grail — 989g claimed f
 Where this lands for most people reading this: if you already own a 40mm-tire Grail and aren't racing at the pointy end, I wouldn't rush to upgrade on the aero numbers alone. But if you've been eyeing a Crux or an Aspero with real tire clearance and wanted Canyon's fit and price point instead, this is finally the bike that competes on the same terms. I'll have more once I've actually got tires on gravel with one — for now, this is what changed and why.
 
 Where this came from: the [Grail CFR prototype spotted at The Traka](/posts/canyon-grail-cfr-2026/) and the [Endurace CFR](/posts/canyon-endurace-cfr-2026/) it borrows from. Its closest rival is the [Specialized Crux 5](/posts/specialized-crux-5-2026/), and the [2026 gravel bike tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/) shows how 57mm stacks up. Planning a 1x build? [Check the UDH list](/posts/udh-compatible-gravel-bikes-2026/).
+
+## My take
+
+I think the new Grail is an incredibly good looking bike. It's like an Aeroad with real tire clearance. I haven't ridden one yet, but it's one of my top bikes to try, and I'd buy one over my Crux. I like its sharp lines and styling.

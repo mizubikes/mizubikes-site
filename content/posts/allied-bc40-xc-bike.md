@@ -76,6 +76,10 @@ I'd want to ride one first. It's the small-bump question more than anything. But
 
 If you've ridden a BC40, I'd like to hear how it compares, especially on rough, chattery trails.
 
+## From my own XC bikes
+
+I haven't ridden the bikes in this comparison back to back, but I own a Scalpel HT and an Epic 8 Evo, and they show how much rear suspension matters. The Scalpel HT was a fun bike, and being light it climbs really well. But it doesn't compare to the Epic 8 Evo on descents. The hardtail's rear end bounces around on rough ground and keeps you from going fast, and on rough climbs you lose traction more easily than on the Epic. I'd take the Epic for almost everything, unless I knew I was doing a long day on fairly smooth fire road.
+
 ## FAQ
 
 **Is the Allied BC40 made in the USA?** Partly. It's designed, tested, painted and assembled in Bentonville, Arkansas, and Allied makes the suspension link, brake mount and stem there. The carbon front and rear triangles are molded in Asia.

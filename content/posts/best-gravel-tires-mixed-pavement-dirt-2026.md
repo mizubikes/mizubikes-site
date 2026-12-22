@@ -81,6 +81,10 @@ If my dirt were rougher, I'd move to the Rambler or Overland and accept the extr
 
 Not sure tubeless is worth the hassle? I compared [tubeless vs TPU and butyl tubes](/posts/is-tubeless-worth-it-road-gravel-mtb-vs-tpu/) with rolling resistance numbers.
 
+## What I run
+
+On my Crux DSW I've run Maxxis Reaver 45s front and rear, and a 2.1" Schwalbe Thunder Burt up front with a 50mm Specialized Tracer in the rear. I usually run about 30 psi with either setup, tubeless, like every bike I own. The 2.1"/50mm combination is as big as that frame takes, and you can see [how little room is left in my clearance video](https://youtu.be/Kh6dhfXV9ZI).
+
 ## Sources
 
 - [Granfondo: Best gravel tire review](https://granfondo-cycling.com/best-gravel-tire-review/)

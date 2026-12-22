@@ -55,3 +55,9 @@ If you're weighing the SL9 against the outgoing model, see [the SL8 complete vs 
 *Deciding between models? Here's [Tarmac SL9 Comp vs Expert vs S-Level vs S-Works](/posts/tarmac-sl9-which-model-to-buy/), with what each step up costs per gram.*
 
 *Already own an SL8? Here's [whether it's worth upgrading to the SL9](/posts/tarmac-sl8-vs-sl9-worth-upgrading/).*
+
+## How my SL8 and Aeroad compare
+
+I ride a Tarmac SL8 and a Canyon Aeroad with Dura-Ace. The SL8 is a great all-rounder: it feels light on climbs, holds speed well on the flats, and corners in a steady, sure way. The Aeroad just feels fast. Maybe it's the sound of the frame and wheels cutting through the wind, but it feels like it holds speed better than the SL8 on the flats. It's still good on climbs, but a bit more sluggish, and it feels harsher over bumps.
+
+I got an SL9 frame because I was hoping it would finally be the bike that had everything: the feeling of riding an Aeroad at the weight of an SL8.

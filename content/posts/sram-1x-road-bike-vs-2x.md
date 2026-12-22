@@ -75,4 +75,8 @@ If your frame has UDH, the two parts that make the XPLR setup work are the [SRAM
 
 I ended up building one: my [SuperSix Evo with 13-speed Force XPLR 1x](/posts/cannondale-supersix-evo-2026-xplr-1x-build/). The cog-by-cog comparison is in [1x vs 2x Road Gearing: What You Actually Give Up](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/), and [check your dropout](/posts/udh-sram-1x13-gravel-frame-compatibility/) before you buy a Full Mount derailleur.
 
+## How 13-speed XPLR worked on my bikes
+
+On my Scalpel HT gravel conversion, SRAM XPLR shifted great with both the SRAM 10-46 and the Garbaruk 10-52 13-speed cassettes. On my SuperSix road bike, with a 46T ring and a 10-46 cassette, it wasn't as good. It rubbed slightly when cross-chaining, which I believe is down to the road bike's short chainstays. It's not that bad: when you're climbing you hear a little rub. That rub is the only reason I miss a front derailleur, and I think it'll get better once there's a 1x groupset designed around road bikes.
+
 *Mizubikes may earn a commission from links in this post.*

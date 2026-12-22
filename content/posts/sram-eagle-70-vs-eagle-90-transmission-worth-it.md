@@ -78,6 +78,10 @@ Pick Eagle 90 if you're building an XC or light trail bike on XD wheels, and you
 
 Don't pay for the 90 expecting better shifting. The reviews point to the same shift quality, and the difference is in weight and some hardware details.
 
+## What I run
+
+My Epic 8 Evo and Stumpjumper 15 both run a Shimano XT wireless rear derailleur with XT throughout. To me, Shimano shifts quicker and smoother than SRAM, though I haven't tried SRAM since its firmware update that made shifting faster. Where SRAM Transmission wins is the clutch: it's better than the clutch on Shimano's new wireless derailleurs. And for what it's worth, XT and XTR shift the same to me.
+
 ## FAQ
 
 **Is Eagle 70 Transmission compatible with Eagle 90?** Mostly, yes. Blister says the 70 shifter works with the 90 derailleur, and the 70 cassette is cross-compatible with other T-Type groups. The one limit is that T-Type chains and Transmission derailleurs are required.

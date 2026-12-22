@@ -107,3 +107,9 @@ I ended up going 1x. The [SuperSix Evo](https://cannondalebicycles.onepath.io/c/
 Before you order a Full Mount XPLR derailleur, make sure your frame is UDH. Here's [how to check the dropout](/posts/udh-sram-1x13-gravel-frame-compatibility/), and here's [SRAM's list of UDH gravel frames](/posts/udh-compatible-gravel-bikes-2026/).
 
 Still on the fence about 1x for the road? I laid out who it suits in [SRAM 1x on a Road Bike: Is It Finally Worth It?](/posts/sram-1x-road-bike-vs-2x/)
+
+## What I noticed riding Force E1
+
+Force E1 feels long. Set up the same way as my Ultegra bike, it stretches me out more, and it makes me want a stem one size shorter. I still prefer the grip of Shimano's hoods, but I can see how SRAM puts you in a more aggressive, race-like position. In the drops I like SRAM's levers better, and the reach adjustment is better too.
+
+Shifting is where Shimano still wins for me. SRAM shifts clunkier and louder, and Shimano is quiet and precise. That said, E1 is an improvement over the older D1 groups, especially the front shifting, and it drops the chain less often.

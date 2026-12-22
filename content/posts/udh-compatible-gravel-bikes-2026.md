@@ -129,6 +129,10 @@ If your frame is on the list and you're going 13-speed, the two parts that make 
 
 If you've already built one of these up, here's mine for reference: a [13-speed Force XPLR 1x road build](/posts/cannondale-supersix-evo-2026-xplr-1x-build/) and a [hardtail gravel conversion with Garbaruk's 10-52](/posts/mtb-to-gravel-garbaruk-10-52/).
 
+## How 13-speed XPLR worked on my bikes
+
+On my Scalpel HT gravel conversion, SRAM XPLR shifted great with both the SRAM 10-46 and the Garbaruk 10-52 13-speed cassettes. On my SuperSix road bike, with a 46T ring and a 10-46 cassette, it wasn't as good. It rubbed slightly when cross-chaining, which I believe is down to the road bike's short chainstays. It's not that bad: when you're climbing you hear a little rub. That rub is the only reason I miss a front derailleur, and I think it'll get better once there's a 1x groupset designed around road bikes.
+
 ## FAQ
 
 **Is the Specialized Crux UDH?** The 2025 Crux is. The Crux Expert AXS, Crux Pro, S-Works Crux and S-Works Crux LTD are all on SRAM's list as XPLR-ready. Earlier Crux frames switched to UDH mid-generation, so check the model year on a used one; I cover that in [Will SRAM 1x13 XPLR Fit Your Gravel Bike?](/posts/udh-sram-1x13-gravel-frame-compatibility/). The newer Crux 5 came out after this list was pulled, so confirm it on SRAM's Bike Finder.

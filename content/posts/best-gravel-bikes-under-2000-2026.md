@@ -75,6 +75,10 @@ If budget matters most, the Revolt 2 gets you a frame with 53mm clearance for $1
 
 Whatever you pick, check your tire clearance numbers against what you actually plan to run. Our [tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/) lists max sizes for 2026 bikes, and the [gravel bike buying guide](/posts/gravel-bike-buying-guide/) covers frames, gearing and wheels in more depth.
 
+## My own budget pick
+
+My gravel bike is an alloy Specialized Crux DSW. It's a great bike, and the only thing that keeps me from loving it is tire clearance: it fits a 2.1" front and a 50mm rear, and I'd rather run a 2.2" front and 2.1" rear. If you're buying on a budget, check clearance before anything else.
+
 ## FAQ
 
 **Can you get a good gravel bike for under $2,000?** Yes. At this price you get an aluminum frame, a carbon fork, 45mm or more of tire clearance and tubeless-ready wheels. The savings come from weight, wheels and drivetrain refinement, which you can upgrade later.

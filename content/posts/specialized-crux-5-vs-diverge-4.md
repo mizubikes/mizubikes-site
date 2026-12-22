@@ -113,6 +113,12 @@ For most people who ride gravel for fun, the Diverge 4 is the better bike. It's 
 
 I ride a Crux, and I built mine with [Shimano XTR Di2 and 105 Di2](/posts/specialized-crux-shimano-xtr-di2-105-gravel-build/) because I wanted a light, fast bike. If you're still deciding between the Crux and bikes from other brands, see [Crux 5 vs Grail, Kanzo Fast and Kaius](/posts/crux-5-vs-gravel-race-bikes-2026/). And if you're new to gravel, start with the [gravel bike buying guide](/posts/gravel-bike-buying-guide/).
 
+## What it's like to ride
+
+I've ridden the Crux 5 on a few short rides, and it feels great. On the road it reminds me of an older Tarmac, and it has the clearance for the big tires I want.
+
+My own gravel bike is a Crux DSW, the alloy one, and the only thing that keeps me from loving it is tire clearance. I can fit a 2.1" tire up front and a 50mm in the rear. For the kind of riding I like to do, a 2.2" front and 2.1" rear would be ideal, and I'd really like to try the 2.2" Pathfinder front and rear setup that's becoming popular. I made a [video of how tight the clearance gets](https://youtu.be/Kh6dhfXV9ZI) with my current setup.
+
 ## FAQ
 
 **Is the Crux 5 or Diverge 4 better for long rides?** The Diverge 4. It has a taller stack, Future Shock front suspension and frame storage, which all help on long days.

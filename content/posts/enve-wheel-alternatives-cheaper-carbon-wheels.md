@@ -77,6 +77,10 @@ If you want an ENVE and your budget stops at $1,400, buy the Foundation 45. If y
 
 You can also look at the [Zipp 454 NSW](/posts/zipp-454-nsw-still-worth-it/) if you're chasing a deeper, higher-end Zipp instead.
 
+## From my own wheels
+
+I've run both hookless and hooked rims and haven't had issues with either. Between my Zipp 303 XPLR SW and ENVE SES 3.4, the Zipps feel better at speed, which I put down to the deeper rim. I don't feel much difference from the super-wide rim itself. Maybe with 2.2" tires it would matter more.
+
 ## FAQ
 
 **What is the cheapest ENVE carbon wheelset?**

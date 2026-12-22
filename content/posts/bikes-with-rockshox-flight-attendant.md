@@ -89,6 +89,10 @@ The fork works on a wide range of bikes, and 2023-and-newer Pike, Lyrik, and ZEB
 
 For the full system you also need an AXS pedal sensor or power meter, and ideally an AXS derailleur. A fork and shock alone run about $2,500 before those, so on a lot of bikes it's cheaper to buy an XC bike that already has it. If you're upgrading an XC bike instead, the [XC Flight Attendant guide](/posts/xc-bikes-with-flight-attendant/) lists aftermarket fitment for the SID and SIDLuxe.
 
+## My take after riding it
+
+I've ridden a bike with Flight Attendant briefly, and it works incredibly well. But I think the real gains are small unless you're XC racing, or doing a long race where you'll be tired and might forget to lock out at the right time. Where I ride, it's usually one long climb and then a descent. For that, a twist lockout on the bar for the rear shock would be fine. And I don't think the fork usually needs locking out unless you're racing and standing, or you know you're about to do a long road climb. Seated, the loss from an open fork feels very small to me.
+
 ## FAQ
 
 **What's the cheapest bike with Flight Attendant?** For 2026 in the US, the Orbea Oiz M10 AXS Flight Attendant at $7,499. In Europe, the Canyon Lux World Cup CFR LTD at €6,999.

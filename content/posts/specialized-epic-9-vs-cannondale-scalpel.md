@@ -75,6 +75,10 @@ Buy the Scalpel if your budget is tight and you want carbon wheels and a dropper
 
 If you're deciding between the old and new Epic, read [Epic 8 vs Epic 9](/posts/specialized-epic-8-vs-epic-9-should-you-upgrade/). If other brands are in your search, [Epic 9 vs Scott Spark RC](/posts/specialized-epic-9-vs-scott-spark-rc/) covers another rival.
 
+## From my own XC bikes
+
+I haven't ridden the bikes in this comparison back to back, but I own a Scalpel HT and an Epic 8 Evo, and they show how much rear suspension matters. The Scalpel HT was a fun bike, and being light it climbs really well. But it doesn't compare to the Epic 8 Evo on descents. The hardtail's rear end bounces around on rough ground and keeps you from going fast, and on rough climbs you lose traction more easily than on the Epic. I'd take the Epic for almost everything, unless I knew I was doing a long day on fairly smooth fire road.
+
 ## FAQ
 
 **Is the Epic 9 lighter than the Scalpel?**

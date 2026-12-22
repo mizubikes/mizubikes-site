@@ -97,4 +97,10 @@ Specialized has since launched the [Tarmac SL9](/posts/specialized-tarmac-sl9-la
 
 If you go the one-bike route, the 1x gearing is the real tradeoff, and I break down what you give up in [1x vs 2x road gearing with 13-speed SRAM XPLR](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/). For the full Crux 5 spec and build breakdown, see [Specialized Crux 5: The Gravel Race Bike Goes Full Aero](/posts/specialized-crux-5-2026/). And if the second wheelset is the plan, [ENVE G SES vs Zipp 303 XPLR](/posts/enve-g-ses-vs-zipp-303-xplr-gravel-wheels/) covers the gravel side, and [whether the Zipp 454 NSW is still worth it](/posts/zipp-454-nsw-still-worth-it/) covers road wheels.
 
+## What it's like to ride
+
+I've ridden the Crux 5 on a few short rides, and it feels great. On the road it reminds me of an older Tarmac, and it has the clearance for the big tires I want.
+
+My own gravel bike is a Crux DSW, the alloy one, and the only thing that keeps me from loving it is tire clearance. I can fit a 2.1" tire up front and a 50mm in the rear. For the kind of riding I like to do, a 2.2" front and 2.1" rear would be ideal, and I'd really like to try the 2.2" Pathfinder front and rear setup that's becoming popular. I made a [video of how tight the clearance gets](https://youtu.be/Kh6dhfXV9ZI) with my current setup.
+
 *Mizubikes may earn a commission from links in this post.*

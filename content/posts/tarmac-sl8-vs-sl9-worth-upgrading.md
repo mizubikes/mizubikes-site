@@ -85,6 +85,12 @@ If the goal is speed, there's more to gain for less money:
 
 **Buying new and don't own either?** A discounted SL8 is the value pick this winter. With S-Works SL8 framesets this cheap, you get 99% of an SL9 for a lot less. If you'd rather have the newest, see [Tarmac SL9 Comp vs Expert vs S-Level vs S-Works](/posts/tarmac-sl9-which-model-to-buy/) or how the SL9 frameset stacks up against the [Canyon Aeroad CFR](/posts/canyon-aeroad-cfr-vs-tarmac-sl9/). For the full launch details, see [Specialized Tarmac SL9: price, weight and what's new](/posts/specialized-tarmac-sl9-launch/).
 
+## How my SL8 and Aeroad compare
+
+I ride a Tarmac SL8 and a Canyon Aeroad with Dura-Ace. The SL8 is a great all-rounder: it feels light on climbs, holds speed well on the flats, and corners in a steady, sure way. The Aeroad just feels fast. Maybe it's the sound of the frame and wheels cutting through the wind, but it feels like it holds speed better than the SL8 on the flats. It's still good on climbs, but a bit more sluggish, and it feels harsher over bumps.
+
+I got an SL9 frame because I was hoping it would finally be the bike that had everything: the feeling of riding an Aeroad at the weight of an SL8.
+
 ## FAQ
 
 **Is the Tarmac SL9 faster than the SL8?** Slightly. Specialized claims 4 watts less drag at 45 km/h, about 15 seconds per hour of riding. The frames weigh about the same.

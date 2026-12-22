@@ -94,6 +94,10 @@ If you're still weighing single versus double chainrings, [1x vs 2x Road Gearing
 
 Waiting on Shimano to go 13-speed? Here's what's actually known about [Shimano GRX 13-speed](/posts/shimano-grx-13-speed/), and whether it's worth holding off.
 
+## How 13-speed XPLR worked on my bikes
+
+On my Scalpel HT gravel conversion, SRAM XPLR shifted great with both the SRAM 10-46 and the Garbaruk 10-52 13-speed cassettes. On my SuperSix road bike, with a 46T ring and a 10-46 cassette, it wasn't as good. It rubbed slightly when cross-chaining, which I believe is down to the road bike's short chainstays. It's not that bad: when you're climbing you hear a little rub. That rub is the only reason I miss a front derailleur, and I think it'll get better once there's a 1x groupset designed around road bikes.
+
 ## Sources
 
 - [BikeRadar: SRAM Force and Rival AXS XPLR](https://www.bikeradar.com/news/sram-force-and-rival-axs-xplr)

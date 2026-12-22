@@ -69,6 +69,10 @@ The big practical difference from SRAM: RX827 bolts to a normal derailleur hange
 
 You can also mix brands. On my [Specialized Crux build](/posts/specialized-crux-shimano-xtr-di2-105-gravel-build/), I'm running a wireless XTR mountain bike derailleur off 105 Di2 road shifters with a 10-51T cassette. It works, and it's essentially what Shimano did when it made RX827. If you want more than 13-speed range on SRAM, my [Garbaruk 10-52 build](/posts/mtb-to-gravel-garbaruk-10-52/) puts a 52T cog on an XPLR derailleur.
 
+## How 13-speed XPLR worked on my bikes
+
+On my Scalpel HT gravel conversion, SRAM XPLR shifted great with both the SRAM 10-46 and the Garbaruk 10-52 13-speed cassettes. On my SuperSix road bike, with a 46T ring and a 10-46 cassette, it wasn't as good. It rubbed slightly when cross-chaining, which I believe is down to the road bike's short chainstays. It's not that bad: when you're climbing you hear a little rub. That rub is the only reason I miss a front derailleur, and I think it'll get better once there's a 1x groupset designed around road bikes.
+
 ## FAQ
 
 **Is there a Shimano GRX 13-speed?**

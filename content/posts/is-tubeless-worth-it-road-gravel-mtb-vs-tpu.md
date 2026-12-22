@@ -97,6 +97,10 @@ If you're picking tires at the same time, I compared [gravel tires for mixed pav
 
 For starting pressures, see my [road tire pressure chart](/posts/road-bike-tire-pressure-chart/) and [gravel tire pressure chart](/posts/gravel-tubeless-tire-pressure-rider-weight-tire-width/).
 
+## What I run
+
+I run tubeless on all my bikes: road, gravel and mountain. On the road that's 30c Continental GP5000 S TR at about 65 psi, and on my gravel bike about 30 psi.
+
 ## Sources
 
 - [Bicycle Rolling Resistance: Grand Prix 5000 S TR tubeless vs inner tubes](https://bicyclerollingresistance.com/specials/grand-prix-5000-s-tr-tubeless-vs-tubes)

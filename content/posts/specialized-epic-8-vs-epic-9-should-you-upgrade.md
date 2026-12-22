@@ -123,6 +123,10 @@ I'm on an Epic 8 Evo myself, and I wrote up why I'm keeping it in [Is There an E
 
 *Want automatic suspension? Here's [which XC bike with Flight Attendant to buy](/posts/xc-bikes-with-flight-attendant/).*
 
+## From my own XC bikes
+
+I haven't ridden the bikes in this comparison back to back, but I own a Scalpel HT and an Epic 8 Evo, and they show how much rear suspension matters. The Scalpel HT was a fun bike, and being light it climbs really well. But it doesn't compare to the Epic 8 Evo on descents. The hardtail's rear end bounces around on rough ground and keeps you from going fast, and on rough climbs you lose traction more easily than on the Epic. I'd take the Epic for almost everything, unless I knew I was doing a long day on fairly smooth fire road.
+
 ## FAQ
 
 **Is the Epic 9 lighter than the Epic 8?** Yes. A medium Epic 9 frame with shock and hardware weighs 1,589 g, 179 g less than the Epic 8. About 110 g of that comes out of the front triangle, where the in-frame SWAT storage used to be.

@@ -95,6 +95,10 @@ Swapping wheels to go from gravel to road is easy on a 2x bike. On a 1x bike, yo
 
 If you're going with SRAM 1x13, the [Force XPLR 10-46 cassette](https://amzn.to/4xO86iQ) and [Force AXS XPLR rear derailleur](https://amzn.to/4r7suZV) are what this all runs on. If you need to know whether your frame can run it, see [which gravel frames work with SRAM 1x13](/posts/udh-sram-1x13-gravel-frame-compatibility/). And for a direct comparison of the two main gravel groups, read [SRAM 13-speed vs Shimano GRX 12-speed](/posts/sram-13-speed-vs-shimano-grx-12-speed-gravel-2026/).
 
+## How 13-speed XPLR worked on my bikes
+
+On my Scalpel HT gravel conversion, SRAM XPLR shifted great with both the SRAM 10-46 and the Garbaruk 10-52 13-speed cassettes. On my SuperSix road bike, with a 46T ring and a 10-46 cassette, it wasn't as good. It rubbed slightly when cross-chaining, which I believe is down to the road bike's short chainstays. It's not that bad: when you're climbing you hear a little rub. That rub is the only reason I miss a front derailleur, and I think it'll get better once there's a 1x groupset designed around road bikes.
+
 ## FAQ
 
 **Can you use a gravel bike as a road bike?** Yes. With road tires, a modern gravel bike rides well on pavement. The main limit is 1x gearing, which runs out of top end on fast road rides if the chainring is sized for gravel.

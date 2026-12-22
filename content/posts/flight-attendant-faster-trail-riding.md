@@ -86,6 +86,10 @@ If the goal is actually going faster, these will do more for less money:
 
 My Epic 8 Evo runs Fox suspension and a Shimano wireless drivetrain, so going to Flight Attendant would mean a new fork, shock and drivetrain. For trail riding, I can't justify that on speed. If I were buying a new XC bike and racing, I'd want it. For everyday trail riding, I'd put the money into tires, a lighter wheelset or a power meter first, and treat Flight Attendant as a nice-to-have if it comes on the bike.
 
+## My take after riding it
+
+I've ridden a bike with Flight Attendant briefly, and it works incredibly well. But I think the real gains are small unless you're XC racing, or doing a long race where you'll be tired and might forget to lock out at the right time. Where I ride, it's usually one long climb and then a descent. For that, a twist lockout on the bar for the rear shock would be fine. And I don't think the fork usually needs locking out unless you're racing and standing, or you know you're about to do a long road climb. Seated, the loss from an open fork feels very small to me.
+
 ## FAQ
 
 **How much faster is Flight Attendant?** RockShox claims 1.8% faster on average from internal XC race testing. No independent test has confirmed that, and reviewers say regular riders won't notice a measurable gain.

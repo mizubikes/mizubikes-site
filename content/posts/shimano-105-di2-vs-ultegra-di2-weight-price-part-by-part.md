@@ -70,6 +70,10 @@ Choose Ultegra Di2 if the complete bike costs only a little more and you want th
 
 A new Dura-Ace is on the way, but it isn't official yet. [Cyclingnews spotted what is expected to be Dura-Ace R9300 at the Vuelta on August 22, 2026](https://www.cyclingnews.com/cycling-tech-components/groupsets/new-dura-ace-spotted/). It appeared to be 13-speed and still semi-wireless. I couldn't find an official Shimano announcement of a new Ultegra or 105, so today's R8100 and R7100 generations are what's on shelves. Any Ultegra successor would likely trickle down later, and a new groupset usually pushes prices on the old one down.
 
+## What I notice riding both
+
+My Aeroad has Dura-Ace and my Tarmac SL8 has Ultegra, and the shifting doesn't feel better on either one. That's why I tell most people to just go Ultegra.
+
 ## FAQ
 
 **Can I mix 105 Di2 and Ultegra Di2 parts?** Yes, to a degree. The 105 R7170 lever listing names the Ultegra R8150 front and rear derailleurs as compatible, along with Dura-Ace R9250.

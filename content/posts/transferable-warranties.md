@@ -73,3 +73,7 @@ Take the plunge into buying a used bike and enjoy significant savings—just be 
 *Policy check: Specialized's global warranty policy still gives subsequent owners two years from the original retail purchase date as of November 2026 ([source](https://support.specialized.com/home/warranty/warranty-policies/global-warranty-policy)). The other brands' terms are as of February 2025. Warranty policies change, so confirm with the brand before you buy.*
 
 If you're shopping used right now, the Epic 9 launch put a lot of Epic 8s on the market. Here's [what changed between the Epic 8 and Epic 9](/posts/specialized-epic-8-vs-epic-9-should-you-upgrade/). And if you have parts to sell to fund the purchase, here's [what eBay takes when you sell bike parts](/make-extra-money-selling-bike-parts-on-ebay-fees-tips-explained/).
+
+## My take
+
+Honestly, I don't take the warranty into account when I buy used. That's the risk you take to save some money. Manufacturing defects are much rarer with carbon these days, so most warranties never come into play.

@@ -69,6 +69,10 @@ Mix and match if you can. The sweet spot on paper is the [XT M8200 cassette](htt
 
 If you're deciding between Shimano and SRAM's newer lineup, our [SRAM Eagle S-Series overview](/posts/sram-s-series-eagle-groupsets/) covers the other side.
 
+## What I run
+
+My Epic 8 Evo and Stumpjumper 15 both run a Shimano XT wireless rear derailleur with XT throughout. To me, Shimano shifts quicker and smoother than SRAM, though I haven't tried SRAM since its firmware update that made shifting faster. Where SRAM Transmission wins is the clutch: it's better than the clutch on Shimano's new wireless derailleurs. And for what it's worth, XT and XTR shift the same to me.
+
 ## FAQ
 
 **Is Shimano SLX discontinued?**

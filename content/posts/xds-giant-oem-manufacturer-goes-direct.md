@@ -102,3 +102,7 @@ XDS and X-Lab are a new face on a very old story. The factory, as always, is doi
 *Read our breakdown of the full X-Lab lineup — including prices, specs, and what we don't know yet — in our [XDS X-Lab launch post](/posts/xds-x-lab-worldtour-chinese-bike/). If you're weighing the GT8 against the established direct-to-consumer option, see what Canyon did with [the new Grail](/posts/canyon-grail-2027-launch/), and check frame clearance across brands in the [2026 gravel tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/).*
 
 *Sources for the November 2026 update: [Escape Collective](https://escapecollective.com/x-lab-will-sell-framesets-in-the-us/), [Bicycle Retailer](https://bicycleretailer.com/industry-news/2026/08/18/retailer-popular-demand-x-lab-will-make-framesets-available), [Singletracks](https://www.singletracks.com/mtb-gear/first-x-lab-mountain-bike-is-full-suspension-but-you-cant-buy-it-yet/).*
+
+## We own one
+
+My wife rides an [XDS ST5 Plus](https://xds.co/products/st5-plus) e-bike, about $2,000 retail. The built-in rack made putting a child seat on it a breeze. More on how we picked it in [finding an e-bike for my wife](/posts/finding-an-ebike-for-my-wife/).

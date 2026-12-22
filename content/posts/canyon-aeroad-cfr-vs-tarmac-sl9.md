@@ -87,6 +87,12 @@ But at current prices, the Aeroad CFR frame kit is hard to argue with. You get a
 
 I'm watching both for deals. Canyon runs member pricing and outlet deals, and Specialized framesets show up on sale at dealers. I'm tracking those on my [Specialized deals page](/bike-deals/specialized/) and the main [bike deals page](/bike-deals/). If you're deciding which SL9 build to get instead of a frameset, see [Tarmac SL9 Comp vs Expert vs S-Level vs S-Works](/posts/tarmac-sl9-which-model-to-buy/), and for what changed from the last generation, [Tarmac SL9 vs SL8](/posts/specialized-tarmac-sl9-launch/).
 
+## How my SL8 and Aeroad compare
+
+I ride a Tarmac SL8 and a Canyon Aeroad with Dura-Ace. The SL8 is a great all-rounder: it feels light on climbs, holds speed well on the flats, and corners in a steady, sure way. The Aeroad just feels fast. Maybe it's the sound of the frame and wheels cutting through the wind, but it feels like it holds speed better than the SL8 on the flats. It's still good on climbs, but a bit more sluggish, and it feels harsher over bumps.
+
+I got an SL9 frame because I was hoping it would finally be the bike that had everything: the feeling of riding an Aeroad at the weight of an SL8.
+
 ## FAQ
 
 **Is the Canyon Aeroad CFR lighter than the Tarmac SL9?** No. The S-Works SL9 frame is a claimed 687g in a 56. The Aeroad CFR frame is about 960g in a medium.

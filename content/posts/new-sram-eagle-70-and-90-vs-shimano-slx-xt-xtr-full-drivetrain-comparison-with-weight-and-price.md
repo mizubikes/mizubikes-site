@@ -97,6 +97,10 @@ Since this post first went up, Shimano launched wireless Di2 for mountain bikes.
 
 So the real 2026 decision is no longer just SRAM vs Shimano. It's cable vs wireless. If you want wireless, compare Shimano's Di2 groups against SRAM's AXS Transmission, which I broke down in [SRAM Eagle S-Series: One Lineup to Replace Nine Drivetrains](/posts/sram-s-series-eagle-groupsets/). If you want cables, the table above still holds for weight and price, and SLX M7100 (or its Deore M7200 replacement) is still the value pick.
 
+## What I run
+
+My Epic 8 Evo and Stumpjumper 15 both run a Shimano XT wireless rear derailleur with XT throughout. To me, Shimano shifts quicker and smoother than SRAM, though I haven't tried SRAM since its firmware update that made shifting faster. Where SRAM Transmission wins is the clutch: it's better than the clutch on Shimano's new wireless derailleurs. And for what it's worth, XT and XTR shift the same to me.
+
 ## FAQ
 
 **What is the Shimano equivalent of SRAM Eagle 70?** On price, Eagle 70 ($490) sits between SLX M7100 ($396) and XT M8100 ($621). On weight it's heavier than both, at about 2,290 g. For the same money, the closest Shimano match is SLX, which is now Deore M7200.

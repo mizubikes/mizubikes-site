@@ -89,6 +89,10 @@ A pump gauge can easily be off by several psi, so a [digital pressure gauge](htt
 
 Riding gravel too? My [gravel tire pressure chart](/posts/gravel-tubeless-tire-pressure-rider-weight-tire-width/) covers 35 to 50mm tires.
 
+## What I run
+
+I run tubeless on every bike I own, road included. On the road I usually run 30c Continental GP5000 S TR tires at about 65 psi.
+
 ## Sources
 
 - [Silca: Pro Tire Pressure Calculator](https://silca.cc/pages/pro-tire-pressure-calculator)

@@ -87,3 +87,7 @@ The same cost-per-gram math applies to frames and complete bikes. See [CAAD13 vs
 *On SRAM? Here's the same breakdown for [SRAM Red vs Force E1](/posts/sram-red-vs-force-e1-weight/).*
 
 One tier down, the same part-by-part breakdown: [Shimano 105 Di2 vs Ultegra Di2](/posts/shimano-105-di2-vs-ultegra-di2-weight-price-part-by-part/).
+
+## What I notice riding both
+
+My Aeroad has Dura-Ace and my Tarmac SL8 has Ultegra, and the shifting doesn't feel better on either one. That's why I tell most people to just go Ultegra.

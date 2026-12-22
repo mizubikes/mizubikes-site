@@ -66,6 +66,10 @@ If you just want a great XC bike now, a 29er isn't going obsolete overnight. The
 
 I made the case earlier this year that [32-inch wheels made more sense for gravel than XC](/posts/32-inch-wheels-gravel-not-xc/). After this season, I'd revise that. Gravel was the easier place to start, but XC got there faster than I expected.
 
+## My take
+
+I think 32-inch wheels are the future, and they'll arrive fast. I'd like to try a 32" XC bike, but I'm not sure the first-generation geometry will be right, just like when 29ers first came out. I don't think I'd want a 32" gravel bike, though I can see why it makes sense. I also wonder whether toe overlap gets weird on a gravel bike with 32" wheels.
+
 ## FAQ
 
 **Are 32-inch wheels legal in XC World Cup racing?** Yes. The UCI confirmed in November 2025 that 32" wheels are allowed in World Cup XC racing starting in 2026.

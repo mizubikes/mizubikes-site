@@ -114,6 +114,10 @@ If you're buying new and you know you want suspension, the Canyon Grizl CF 8 Rif
 
 If you want to go further than a fork, I put together a list of [drop-bar mountain bikes, hardtail and full suspension](/posts/best-hardtail-drop-bar-gravel-bikes-2026/).
 
+## What I found with a suspension fork on drop bars
+
+I haven't ridden the gravel-specific forks, but I did try my Scalpel HT with drop bars and my 120mm RockShox SID. It takes a lot of the edge off, but you still can't ride downhill nearly as fast as you can with a wider mountain bike bar.
+
 ## Sources
 
 - [BikeRadar: RockShox Rudy XPLR Ultimate review](https://bikeradar.com/reviews/components/forks/suspension-forks/rockshox-rudy-xplr-ultimate-gravel-fork-review)

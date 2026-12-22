@@ -75,6 +75,12 @@ The Comp-to-Expert step is the best value in the lineup by a wide margin. You ge
 
 Maybe. The SL9 is an evolution, not a revolution. I went through what actually changed in [Tarmac SL9 vs SL8](/posts/specialized-tarmac-sl9-launch/). With the SL9 out, discounted SL8s are a strong buy this winter, and my [bike deals page](/bike-deals/) tracks current sales, updated every morning. Considering a frameset instead? I compared [the S-Works SL9 frameset with the Canyon Aeroad CFR](/posts/canyon-aeroad-cfr-vs-tarmac-sl9/). And if you'd rather build one from parts, I worked out [whether a custom SL8 build is cheaper than a complete](/posts/specialized-sl8-complete-vs-custom-build-cost/).
 
+## How my SL8 and Aeroad compare
+
+I ride a Tarmac SL8 and a Canyon Aeroad with Dura-Ace. The SL8 is a great all-rounder: it feels light on climbs, holds speed well on the flats, and corners in a steady, sure way. The Aeroad just feels fast. Maybe it's the sound of the frame and wheels cutting through the wind, but it feels like it holds speed better than the SL8 on the flats. It's still good on climbs, but a bit more sluggish, and it feels harsher over bumps.
+
+I got an SL9 frame because I was hoping it would finally be the bike that had everything: the feeling of riding an Aeroad at the weight of an SL8.
+
 ## FAQ
 
 **What's the difference between the Tarmac SL9 Expert and S-Works?** The S-Works uses a lighter FACT 12r frame, a Dura-Ace or Red groupset with a power meter, Rapide wheels and a one-piece cockpit. It's about 950g lighter than the Expert for $6,900 more. The frame shape and aero features are the same.

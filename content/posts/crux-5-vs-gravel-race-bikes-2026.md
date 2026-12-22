@@ -95,6 +95,12 @@ Whatever you pick, the frame matters less than the tires you put on it. My [pick
 
 *Shopping for a gravel bike? Start with the [Gravel Bike Buying Guide](/posts/gravel-bike-buying-guide/), which links everything on frames, drivetrains, wheels and tires in one place.*
 
+## What it's like to ride
+
+I've ridden the Crux 5 on a few short rides, and it feels great. On the road it reminds me of an older Tarmac, and it has the clearance for the big tires I want.
+
+My own gravel bike is a Crux DSW, the alloy one, and the only thing that keeps me from loving it is tire clearance. I can fit a 2.1" tire up front and a 50mm in the rear. For the kind of riding I like to do, a 2.2" front and 2.1" rear would be ideal, and I'd really like to try the 2.2" Pathfinder front and rear setup that's becoming popular. I made a [video of how tight the clearance gets](https://youtu.be/Kh6dhfXV9ZI) with my current setup.
+
 ## Sources
 
 - [BikeRadar: Specialized Crux 5 S-Level first ride](https://bikeradar.com/reviews/bikes/gravel-bikes/specialized-crux-5-s-level-first-ride-review)

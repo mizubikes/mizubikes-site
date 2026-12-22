@@ -123,4 +123,8 @@ If you're building up a gravel bike around SRAM's 13-speed XPLR ecosystem, the r
 
 Builds that put this into practice: my [SuperSix Evo 13-speed XPLR road build](/posts/cannondale-supersix-evo-2026-xplr-1x-build/) and [Garbaruk 10-52 hardtail gravel conversion](/posts/mtb-to-gravel-garbaruk-10-52/). The gear math is in [SRAM Force E1 2x vs 1x vs XPLR](/posts/sram-force-e1-gearing-gear-jumps/).
 
+## How 13-speed XPLR worked on my bikes
+
+On my Scalpel HT gravel conversion, SRAM XPLR shifted great with both the SRAM 10-46 and the Garbaruk 10-52 13-speed cassettes. On my SuperSix road bike, with a 46T ring and a 10-46 cassette, it wasn't as good. It rubbed slightly when cross-chaining, which I believe is down to the road bike's short chainstays. It's not that bad: when you're climbing you hear a little rub. That rub is the only reason I miss a front derailleur, and I think it'll get better once there's a 1x groupset designed around road bikes.
+
 *Mizubikes may earn a commission from links in this post.*

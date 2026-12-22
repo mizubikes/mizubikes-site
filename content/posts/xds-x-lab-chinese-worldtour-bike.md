@@ -106,3 +106,7 @@ For now, the bikes look real. The prices are genuinely competitive. And the AD9 
 *X-Lab bikes are available in the US through [Jenson USA](https://www.jensonusa.com) and directly at [xds.co](https://xds.co). The AD9 frameset starts at $3,751; complete AD9 with Dura-Ace Di2 is $7,999.*
 
 **Update (November 2026):** X-Lab has since started selling bare framesets in the US, with the AD9 at $3,500, RT9 at $3,000 and GT8 gravel at $2,000. It also showed its first mountain bike, an XC race prototype. The background on why a factory brand going direct isn't new is in [The Factory Always Wins: Why XDS Selling Its Own Bikes Is Just Giant's Playbook](/posts/xds-giant-oem-manufacturer-goes-direct/). If the GT8 is on your list, compare clearance in the [2026 gravel bike tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/).
+
+## We own one
+
+My wife rides an [XDS ST5 Plus](https://xds.co/products/st5-plus) e-bike, about $2,000 retail. The built-in rack made putting a child seat on it a breeze. More on how we picked it in [finding an e-bike for my wife](/posts/finding-an-ebike-for-my-wife/).

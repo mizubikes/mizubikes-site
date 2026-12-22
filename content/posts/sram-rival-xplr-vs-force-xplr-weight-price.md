@@ -71,6 +71,10 @@ If you'd rather price a full kit yourself, here are searches for the [SRAM Rival
 
 Both Force XPLR and Rival XPLR use SRAM's Full Mount design, which bolts the derailleur straight to the frame's UDH dropout. [They need a UDH frame](https://bikerumor.com/sram-force-rival-axs-12-xplr-13-groupsets-road-gravel/). Before you spend anything, read [Will SRAM 1x13 XPLR Fit Your Gravel Bike?](/posts/udh-sram-1x13-gravel-frame-compatibility/). If you're curious how the tiers compare higher up the range, [SRAM Red vs Force E1 Weight, Part by Part](/posts/sram-red-vs-force-e1-weight/) covers that.
 
+## How 13-speed XPLR worked on my bikes
+
+On my Scalpel HT gravel conversion, SRAM XPLR shifted great with both the SRAM 10-46 and the Garbaruk 10-52 13-speed cassettes. On my SuperSix road bike, with a 46T ring and a 10-46 cassette, it wasn't as good. It rubbed slightly when cross-chaining, which I believe is down to the road bike's short chainstays. It's not that bad: when you're climbing you hear a little rub. That rub is the only reason I miss a front derailleur, and I think it'll get better once there's a 1x groupset designed around road bikes.
+
 ## FAQ
 
 **Is Rival XPLR 13-speed?**

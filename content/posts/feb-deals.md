@@ -10,6 +10,7 @@ cover:
   alt: Road bike tires, mini pump and bike lights on sale
   image: /wp-content/uploads/2025/02/Screenshot-2025-02-09-234441-e1739173520587.webp
   relative: false
+draft: true
 ---
 
 This started as a February 2025 deals roundup. The specific deals are long gone, but these three items regularly go on sale, and they're still what I'd watch for. Prices change constantly, so check the current price before you buy.

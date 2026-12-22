@@ -1,6 +1,8 @@
 # Old WordPress URL patterns -> Hugo equivalents (301)
 # Specific rules first; Netlify uses the first match
 # Black Friday 2026 ended -> live sale page
+/feb-deals/   /bike-deals/   301!
+/feb-deals    /bike-deals/   301!
 /posts/black-friday-bike-deals-2026/   /bike-deals/   301!
 /posts/black-friday-bike-deals-2026   /bike-deals/   301!
 # Merged posts (Nov 2026)

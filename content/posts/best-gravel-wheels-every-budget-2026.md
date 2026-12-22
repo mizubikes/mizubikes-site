@@ -123,6 +123,10 @@ Whatever you buy, set your pressure for the new rim width. A wider rim changes t
 
 *Shopping for a whole bike instead? Start with the [Gravel Bike Buying Guide](/posts/gravel-bike-buying-guide/).*
 
+## From my own wheels
+
+I've run both hookless and hooked rims and haven't had issues with either. Between my Zipp 303 XPLR SW and ENVE SES 3.4, the Zipps feel better at speed, which I put down to the deeper rim. I don't feel much difference from the super-wide rim itself. Maybe with 2.2" tires it would matter more.
+
 ## Sources
 
 - [BikeRadar: Best gravel wheels 2026](https://www.bikeradar.com/advice/buyers-guides/best-gravel-wheels)

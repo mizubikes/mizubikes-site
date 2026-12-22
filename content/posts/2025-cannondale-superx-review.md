@@ -120,4 +120,8 @@ If you're planning a 1x setup, check whether your frame has a UDH dropout first.
 
 *New for late 2026: the [SuperX LTD Classified](/posts/cannondale-superx-ltd-classified-powershift/) adds a Classified two-speed hub for 2x range with a single chainring.*
 
+## My take
+
+I haven't ridden the SuperX. The thing that always sways me away from it is tire clearance compared with the other gravel bikes out right now. The Classified hub would be fun to try, especially now that, as I understand it, it works with Shimano or SRAM shifting without adding extra buttons.
+
 *Mizubikes may earn a commission from links in this post.*

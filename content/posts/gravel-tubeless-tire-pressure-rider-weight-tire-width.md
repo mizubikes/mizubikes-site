@@ -89,3 +89,7 @@ Not sure tubeless is worth the hassle? I compared [tubeless vs TPU and butyl tub
 Road bike too? Here's my [road bike tire pressure chart for hooked and hookless rims](/posts/road-bike-tire-pressure-chart/).
 
 How do Silca, Zipp, Rene Herse and Litespeed compare for the same rider? See [tire pressure calculators compared](/posts/tire-pressure-calculators-compared/).
+
+## What I run
+
+On my Crux DSW I've run Maxxis Reaver 45s front and rear, and a 2.1" Schwalbe Thunder Burt up front with a 50mm Specialized Tracer in the rear. I usually run about 30 psi with either setup, tubeless, like every bike I own. The 2.1"/50mm combination is as big as that frame takes, and you can see [how little room is left in my clearance video](https://youtu.be/Kh6dhfXV9ZI).

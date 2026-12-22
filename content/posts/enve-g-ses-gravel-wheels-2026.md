@@ -87,3 +87,7 @@ The broader trend this confirms is that gravel is bifurcating. There's fast grav
 For the head-to-head, see [ENVE G SES vs Zipp 303 XPLR](/posts/enve-g-ses-vs-zipp-303-xplr-gravel-wheels/). Before you buy wide rims, check your frame in the [2026 gravel bike tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/), and read [why measured tire width is bigger than the sidewall says](/posts/gravel-bike-tire-clearance/).
 
 If ENVE money is more than you want to spend, here are [the best gravel wheels at every price](/posts/best-gravel-wheels-every-budget-2026/), starting at $480.
+
+## From my own wheels
+
+I've run both hookless and hooked rims and haven't had issues with either. Between my Zipp 303 XPLR SW and ENVE SES 3.4, the Zipps feel better at speed, which I put down to the deeper rim. I don't feel much difference from the super-wide rim itself. Maybe with 2.2" tires it would matter more.

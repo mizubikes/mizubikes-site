@@ -52,3 +52,7 @@ No official announcement yet. No pricing, no geometry numbers, no release window
 What's clear is that Canyon has been deliberate about this. The Aeroad, the Endurace CFR, and now the Grail CFR aren't three separate product decisions — they're a coordinated lineup built around the same engineering and aesthetic philosophy. Road, endurance, gravel. Same bones. Different surfaces. If you've been holding out for Canyon to properly bring the Grail into the big-tire era, Traka 2026 is your signal that it's on the way.
 
 The road bike this design came from: [Canyon Endurace CFR 2026 Review](/posts/canyon-endurace-cfr-2026/). Its big gravel rival: the [Specialized Crux 5](/posts/specialized-crux-5-2026/).
+
+## My take
+
+I think the new Grail is an incredibly good looking bike. It's like an Aeroad with real tire clearance. I haven't ridden one yet, but it's one of my top bikes to try, and I'd buy one over my Crux. I like its sharp lines and styling.

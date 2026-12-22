@@ -75,3 +75,7 @@ New gravel race bikes keep getting more aero and more road-like, and I'm not sur
 I update this page whenever I publish something new on gravel, so it's a good one to bookmark.
 
 Upgrading the bike you already have? Start with [the best gravel wheels at every price](/posts/best-gravel-wheels-every-budget-2026/). For navigation, I compared the [Garmin Edge 1050 vs Wahoo Elemnt Roam for gravel](/posts/garmin-edge-1050-vs-wahoo-elemnt-roam-gravel/).
+
+## My own budget pick
+
+My gravel bike is an alloy Specialized Crux DSW. It's a great bike, and the only thing that keeps me from loving it is tire clearance: it fits a 2.1" front and a 50mm rear, and I'd rather run a 2.2" front and 2.1" rear. If you're buying on a budget, check clearance before anything else.

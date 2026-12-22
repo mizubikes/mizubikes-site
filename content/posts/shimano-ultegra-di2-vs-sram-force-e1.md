@@ -79,6 +79,12 @@ Choose **Ultegra Di2** if your wheels have a Shimano freehub, you can get a comp
 
 Not for either of these. Shimano's next Dura-Ace has shown up in prototype form, but Shimano has told the press that nothing major launches in 2026, with a formal release in 2027 at the earliest and Ultegra expected to follow later. Shimano hasn't confirmed names, gear ranges or dates. A 12-speed Ultegra bought today isn't going to be useless, and Force E1 road is 12-speed as well.
 
+## What I noticed riding Force E1
+
+Force E1 feels long. Set up the same way as my Ultegra bike, it stretches me out more, and it makes me want a stem one size shorter. I still prefer the grip of Shimano's hoods, but I can see how SRAM puts you in a more aggressive, race-like position. In the drops I like SRAM's levers better, and the reach adjustment is better too.
+
+Shifting is where Shimano still wins for me. SRAM shifts clunkier and louder, and Shimano is quiet and precise. That said, E1 is an improvement over the older D1 groups, especially the front shifting, and it drops the chain less often.
+
 ## FAQ
 
 **Is SRAM Force E1 lighter than Ultegra Di2?**

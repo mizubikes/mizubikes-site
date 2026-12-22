@@ -103,3 +103,7 @@ It's not really an endurance bike. The name is just what's left over from what i
 A focused, well-executed bike for a specific rider. Canyon didn't try to make the Endurace CFR everything to everyone — and that's exactly why it works.
 
 The Endurace CFR's aero shaping carried straight over to gravel: [the Grail CFR prototype](/posts/canyon-grail-cfr-2026/) looked like its dirt twin, and the [third-generation Grail](/posts/canyon-grail-2027-launch/) launched in September. If you're cross-shopping endurance road bikes, the [Specialized Aethos](/specialized-aethos-review/) is the light, non-aero alternative, and [Crux 5 vs road bike](/posts/crux-5-quiver-killer-road-bike/) makes the case for one bike that does both.
+
+## My take
+
+This is another bike I think looks great, and it might be perfect for me. My Aeroad has aggressive geometry and a low front end. I'd rather have an aero bike with slightly less aggressive geometry, and I think the Endurace CFR is that bike. I haven't ridden one yet, but I hope I get the chance.

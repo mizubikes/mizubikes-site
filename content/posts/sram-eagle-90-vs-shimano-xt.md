@@ -78,6 +78,10 @@ Buy SRAM Eagle 90 if your frame is UDH and you ride hard, ride an e-bike, or wan
 
 If you're a weight-focused rider who doesn't beat up derailleurs, XT is the easier call. Eagle 90's strengths show up mainly when the trail is hurting your drivetrain.
 
+## What I run
+
+My Epic 8 Evo and Stumpjumper 15 both run a Shimano XT wireless rear derailleur with XT throughout. To me, Shimano shifts quicker and smoother than SRAM, though I haven't tried SRAM since its firmware update that made shifting faster. Where SRAM Transmission wins is the clutch: it's better than the clutch on Shimano's new wireless derailleurs. And for what it's worth, XT and XTR shift the same to me.
+
 ## FAQ
 
 **Does SRAM Eagle 90 work on a frame without UDH?**

@@ -71,6 +71,10 @@ Buy the Spark RC if your "XC" riding is really fast trail riding, or you're on a
 
 If you're deciding on a hunch, find a shop that stocks both and ride them back to back on the same loop. The difference in how they feel will tell you more than any spec table.
 
+## From my own XC bikes
+
+I haven't ridden the bikes in this comparison back to back, but I own a Scalpel HT and an Epic 8 Evo, and they show how much rear suspension matters. The Scalpel HT was a fun bike, and being light it climbs really well. But it doesn't compare to the Epic 8 Evo on descents. The hardtail's rear end bounces around on rough ground and keeps you from going fast, and on rough climbs you lose traction more easily than on the Epic. I'd take the Epic for almost everything, unless I knew I was doing a long day on fairly smooth fire road.
+
 ## FAQ
 
 **Is the Epic 9 lighter than the Spark RC?**

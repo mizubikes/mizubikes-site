@@ -82,6 +82,10 @@ Pick the Fox 32 Taper-Cast if you ride chunkier gravel, bikepack on rough routes
 
 Neither fork is a necessity. Road Bike Action's reviewer said as much, and any suspension fork adds weight over rigid carbon. If your roads aren't truly rough, wider tires may do more for you than either fork.
 
+## What I found with a suspension fork on drop bars
+
+I haven't ridden the gravel-specific forks, but I did try my Scalpel HT with drop bars and my 120mm RockShox SID. It takes a lot of the edge off, but you still can't ride downhill nearly as fast as you can with a wider mountain bike bar.
+
 ## FAQ
 
 **Which is lighter, the Fox 32 Taper-Cast or the RockShox Rudy?**
