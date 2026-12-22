@@ -1,7 +1,7 @@
 ---
 title: About Mizubikes
 date: 2020-07-29
-lastmod: 2026-11-01
+lastmod: 2026-12-22
 description: 'Mizubikes is run by Jared, a Southern California engineer who builds, wrenches on and rides road, gravel and mountain bikes.'
 url: /about/
 hideMeta: true
@@ -13,7 +13,7 @@ I'm Jared, and Mizubikes is where I write about the bikes I build, ride and wren
 
 I'm an engineer by trade. My day job is hands-on work in embedded systems, motion control and medical device process development, so I'm used to reading spec sheets skeptically and measuring things myself. That habit carries over to bikes. When I write about a wheelset, a drivetrain or a frame, I want to know what the numbers actually mean on the road or trail, what it costs per gram, and what you give up to get it.
 
-I'm based in Southern California and ride road, gravel and mountain bikes. Lately that means a [2026 SuperSix Evo with a 13-speed 1x drivetrain](/posts/cannondale-supersix-evo-2026-xplr-1x-build/), a [Cannondale Scalpel HT I converted into a drop bar gravel bike](/posts/mtb-to-gravel-garbaruk-10-52/), and a [Stumpjumper 15 Alloy trail build](/posts/stumpjumper-15-alloy-build/). I do my own builds and maintenance, and a lot of what's on this site comes straight out of my garage.
+I'm based in Southern California and ride road, gravel and mountain bikes. Lately that means a [2026 SuperSix Evo with a 13-speed 1x drivetrain](/posts/cannondale-supersix-evo-2026-xplr-1x-build/), a [Cannondale Scalpel HT I converted into a drop bar gravel bike](/posts/mtb-to-gravel-garbaruk-10-52/), and a [Stumpjumper 15 Alloy trail build](/posts/stumpjumper-15-alloy-build/). I do my own builds and maintenance, and a lot of what's on this site comes straight out of my garage. Here's [every bike I own right now and how each is set up](/my-bikes/).
 
 ## What you'll find here
 
@@ -32,6 +32,6 @@ Most builds have a companion video on the [@mizubikes YouTube channel](https://w
 
 ## Affiliate disclosure
 
-Mizubikes is reader-supported. Some links to Amazon on this site are affiliate links. If you buy through them, I may earn a commission at no extra cost to you. Links to other stores, including the deals pages, are regular links. As an Amazon Associate I earn from qualifying purchases. Affiliate relationships never decide what I recommend, and when a brand provides a product or a discount, I say so in the post.
+Mizubikes is reader-supported. Some links on this site are affiliate links, including links to Amazon and to stores such as Competitive Cyclist, Bike Tires Direct, Cannondale and Canyon. If you buy through them, I may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Affiliate relationships never decide what I recommend, and when a brand provides a product or a discount, I say so in the post.
 
 Questions or corrections? [Get in touch](/contact/).

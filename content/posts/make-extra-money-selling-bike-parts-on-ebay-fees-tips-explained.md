@@ -18,6 +18,12 @@ cover:
 
 Got old bike parts collecting dust? Selling them on eBay can be a great way to make extra cash, hopefully to buy more bike parts. Here’s a breakdown of what you’ll pay and how to maximize your profits.
 
+## Why I still sell on eBay
+
+I've been selling parts on eBay for about 25 years. I use it when something isn't easy to sell locally and needs a bigger audience, especially parts with a specific size, like handlebars. The local buyer who needs exactly your width and clamp size might not exist, but on eBay someone usually does.
+
+It's also simpler. I list it, it sells, and I ship it out. With Facebook Marketplace I have to find a meeting time and place, and sometimes people just don't show up.
+
 ## **eBay Selling Fees: What to Expect**
 
 ### **1\. Listing Fees (Insertion Fees)**

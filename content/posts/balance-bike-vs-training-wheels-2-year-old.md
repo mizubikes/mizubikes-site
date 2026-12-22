@@ -121,6 +121,8 @@ If you’d rather start with pedals, here are some bikes that include removable 
 
 When it comes to choosing a first bike for a 2-year-old, **balance bike vs training wheels** is a real debate. Training wheels may seem like the “normal” choice, but balance bikes are often better at teaching real riding skills from the start.
 
-In our case, the balance bike offers everything we want for a first riding experience: safety, skill-building, and a whole lot of fun. We'll post an update soon once our daughter gets the hang of it!
+When I wrote this, I was sure the balance bike was the right call for us: safety, skill-building, and a whole lot of fun.
+
+**Update: how it actually went.** My oldest didn't really like the balance bike, so we switched to a bike with training wheels instead.
 
 If your child is younger and you just want to ride together, see [bike trailer vs bike seat for a 1-year-old](/best-options-for-a-1-year-old-baby-a-bike-trailer-or-a-bike-baby-seat/).

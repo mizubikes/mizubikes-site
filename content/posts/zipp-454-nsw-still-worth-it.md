@@ -55,6 +55,10 @@ If you're evaluating a used 454, the things that actually depreciate are the hub
 
 The original Cognition hub isn't a dealbreaker. It's a proprietary design, which means you're not swapping in DT Swiss 180 internals if something goes wrong, but Zipp's warranty and replacement support through SRAM is reasonable, and the Axial Clutch bearings are serviceable. Going in knowing you have first-generation hubs means you can budget for a bearing refresh if needed rather than being surprised by it.
 
+## How mine ride
+
+The 454 NSWs feel really fast and hold speed well, but they still feel light on the climbs. For a wheel that feels this deep, they don't give me as much trouble in crosswinds as I expected. That combination is why I think they make a really good all-around wheelset.
+
 ## The Verdict
 
 At $1,600 for a used pair of 454 NSW wheels, you're buying a current-spec rim with an older-gen hub in a market where the alternatives at that price are either a used CLX II (21mm internal, heavier, costs more), a used SES 4.5 (costs more still), or a new mid-tier wheel from a second-tier brand. None of those is obviously better.
