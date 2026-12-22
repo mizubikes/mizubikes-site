@@ -20,7 +20,9 @@ SITE = f"https://{HOST}"
 
 
 def git(*args):
-    return subprocess.run(["git", *args], capture_output=True, text=True, check=False).stdout
+    # errors="replace": a binary file (image, video) in a diff must never crash the run
+    return subprocess.run(["git", *args], capture_output=True, text=True,
+                          encoding="utf-8", errors="replace", check=False).stdout
 
 
 def front_matter_value(text, key):
@@ -56,6 +58,9 @@ def changed_urls(before, after):
         fields = line.split("\t")
         status, paths = fields[0], fields[1:]
         for path in paths:
+            # only Markdown pages have URLs; skip images and videos in page bundles
+            if not path.endswith(".md"):
+                continue
             # removed or renamed-away files: read them from the old commit
             text = git("show", f"{after}:{path}") or git("show", f"{before}:{path}")
             u = url_for(path, text)
