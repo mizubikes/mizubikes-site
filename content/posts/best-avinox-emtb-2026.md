@@ -147,6 +147,12 @@ As of this update, notable holdouts include Norco, Yeti, Trek, Specialized, Rock
 
 ---
 
+## My take
+
+I haven't ridden an Avinox bike. I've ridden a full-power Levo, and it still felt heavy to me. If I bought an e-MTB, I'd want it to feel as close to a normal bike as possible, so I'd lean toward a lighter one like the [Specialized Levo SL](https://www.specialized.com/us/en/turbo-levo-sl-2-comp-alloy/p/4277415).
+
+On power, I think 1,500W is overkill for most riders. The catch is the group you ride with. If all your friends are on Avinox bikes, you might feel left behind on a weaker motor, and that's a real reason to buy one even if you don't strictly need the power.
+
 ## The Bottom Line
 
 The M2/M2S launch has given eMTB buyers a genuinely wide range of options at every price point, from $5K carbon bikes up to $13K flagship builds. The motor itself is no longer the differentiator — they all have the power. What you're actually choosing between is chassis geometry, suspension quality, battery configuration, and brand support.

@@ -17,6 +17,8 @@ The headset is the part nobody thinks about until the frameset shows up without 
 
 **Quick answer:** Look up your frame's headset code (it looks like `ZS44/28.6 | ZS56/40`). The upper half is the top of the head tube and the lower half is the bottom. The two letters are the type (ZS, IS or EC), the next number is the bore or bearing seat in the frame, and the number after the slash is the steerer or crown race size of the fork. Buy a headset with the same code. If your frame routes cables through the headset, you'll probably need the frame maker's own headset or a specific integrated-routing one.
 
+{{< youtube i6ymCQREbs8 >}}
+
 ## The three types
 
 **EC, external cup.** The cups press into the head tube and sit outside it, so you can see them above and below the frame. This is the classic headset, common on older frames and some steel and titanium bikes.
@@ -66,6 +68,20 @@ Measure twice and cut once. You can't make a steerer longer.
 2. **Mark the cut.** Most forks want the top of the steerer 2 to 5mm below the top of the stem, so the top cap compresses the stack and doesn't bottom out on the steerer. Check your fork maker's number, along with their maximum spacer height.
 3. **Use a saw guide and a carbon blade.** A guide like the [Park Tool SG-6](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fpark-tool-threadless-fork-saw-guide-sg-6) keeps the cut square. Use a fine-tooth or carbide grit blade and wrap the cut line in tape so the fibers don't splinter.
 4. **Use the right plug.** Carbon steerers need an expanding compression plug, not a star nut, and a torque wrench on every bolt.
+
+## Headsets on my own builds
+
+Four bikes I've built recently show how much "integrated" can vary once a brand starts hiding cables in the front end.
+
+**[Specialized Tarmac SL9](/posts/tarmac-sl9-actual-frame-weight/).** No cups at all. The bearings sit straight in the frame, and Specialized uses the same custom bearing at both ends: 49.5mm outside, 40.5mm inside, 6.5mm thick, with 45x45° angles. It's the same bearing the SL8 and Aethos 2 use, so one part covers the top and bottom. You won't find that size in a generic headset catalog, so replacements come from [Specialized (part S162500005)](https://www.specialized.com/om/en/road-headset-bearing-495mm/p/4239805) or an aftermarket kit made for the SL8, like Cane Creek's Hellbender Lite.
+
+**[Cannondale SuperSix Evo Gen 5](/posts/cannondale-supersix-evo-2026-xplr-1x-build/).** Also integrated, with the crown race built into the fork, but the steerer isn't round. Cannondale's Delta steerer has a triangular profile, going from 1-1/8" at the top to 1-1/4" at the crown, and the flat side gives the cables room to pass without oversized bearings. The catch is the spacers. Delta uses Cannondale's own, and they don't line up with every third-party cockpit. On my build I had to 3D print an adapter to get the Delta spacers to work with a Vision Metron 5D EVO bar and stem.
+
+**[Stumpjumper 15 Alloy](/posts/stumpjumper-15-alloy-build/).** The mountain bike is the odd one out. The bearings sit in pressed-in cups, and the frame came with both a 0° cup and a ±1° cup. Swapping cups changes the head angle, which is part of how the frame gets its six-way geometry adjustment. When the bearings wear out, replace just the bearings and keep the cups, since the cups are what set the angle.
+
+**[Factor Ostro VAM V2](/posts/factor-ostro-vam-v2-build/).** Integrated, but in sizes you can actually look up: IS41/28.6 on top and IS49/37 on the bottom, so a 1-1/8" upper bearing and a 1-3/8" lower. Factor kept the top bearing small even with internal routing, which keeps the head tube narrow, and it has been fitting [CeramicSpeed SLT bearings](https://ceramicspeed.com/products/ceramicspeed-ohd-kit-for-factor-o2-ostro) to the Ostro. These bearings use 36/45° angles, not Specialized's 45/45°, so bearings from the two brands don't swap even when the diameters look close. On my build I designed an ASA 3D printed spacer to match the Tavelo Avro integrated bar and stem.
+
+The pattern across all four: once cables run through the headset, the bearing is only half the story. The spacers, top cover and steerer shape are what lock you into a brand's parts, so check those before you buy anything aftermarket.
 
 ## Which headset to buy
 

@@ -15,9 +15,9 @@ tags:
 - Aventon
 - Ebike Buying Guide
 cover:
-  image: /images/xds-st5-plus.webp
-  alt: XDS X-Lab ST5+ electric bike
-  caption: 'Photo: X-Lab / XDS'
+  image: /images/xds-st5-plus-own.webp
+  alt: 'My wife''s XDS-built X-Lab ST5 Plus e-bike with rear rack and fenders, in our garage'
+  caption: 'My wife''s X-Lab ST5 Plus, built by XDS. Photo: Mizubikes'
   relative: false
 draft: false
 ---
@@ -82,6 +82,14 @@ The ST5+ hit the balance point: mid-drive motor, complete feature set, real util
 There's a version of this where I spend $3,000 on a bike that is objectively better in ways the rider will never notice, because I'm the one doing the research and I know what "better" looks like on paper. That's a trap.
 
 The right bike for someone is the one they'll actually ride. For neighborhood loops with the kids, the ST5+ is more than enough bike. The mid-drive assist will feel smooth, the rack and fenders mean she doesn't have to think about setup, and at $1,999 it doesn't sting if the riding habit takes a few months to form.
+
+## How it's held up
+
+We bought the ST5+, and so far the quality has been great, with no issues at all. The battery has held its charge with no problems, and the finish looks great. The one thing I'd change is fit: my wife is 5'2", and the standover is a little high for her. XDS recently released a lower-standover version, the [ST5+ LS](https://xds.co/products/st5-plus-ls), that I would have gone with, but not enough to buy a new bike.
+
+{{< figure src="/images/xds-st5-plus-ls.webp" alt="X-Lab ST5+ LS e-bike with a lower step-over frame, rack and fenders, in light blue" caption="The lower-standover ST5+ LS. Photo: XDS / X-Lab" >}}
+
+For a bike that only gets used on weekends with the kids, we didn't want to spend $4,000 to $5,000 or more, and at about $2,000 it's been the right call.
 
 The ST5+ is available through Jenson USA and X-Lab dealers. If you're in the same situation — buying for someone who wants the benefit of an e-bike without the complexity — it's worth a serious look.
 

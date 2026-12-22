@@ -25,6 +25,8 @@ Here's what I found, and what it means if you're still figuring out how much cle
 
 ---
 
+{{< youtube Kh6dhfXV9ZI >}}
+
 ## Why Manufacturer Specs Are Intentionally Conservative
 
 Bike brands have to account for a lot of variables: different rim widths, different tire tolerances, and riding conditions — particularly mud, which demands much more clearance than dry hardpack. So when Specialized says 47mm, that number is designed to work reliably across the range of rims and tires a typical buyer might run, in worst-case conditions.

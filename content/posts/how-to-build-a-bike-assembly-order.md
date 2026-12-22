@@ -17,6 +17,8 @@ You've picked the frame and every part fits. Build day goes smoothest when you d
 
 **Quick answer:** Prep the frame, install the bottom bracket and headset, fit the fork and set your stem height, then install the crank, derailleurs, wheels and cassette. Size the chain, route and bleed the brakes, set up shifting, then the cockpit and bar tape. Finish with tubeless tires, a full torque check and a test ride, and recheck everything after the first real ride.
 
+{{< youtube P9eDOws98iM >}}
+
 ## Tools you'll need
 
 The core kit:

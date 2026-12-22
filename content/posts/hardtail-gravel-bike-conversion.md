@@ -22,6 +22,8 @@ Spoiler: with the right parts, it might be better than a dedicated gravel frameâ
 
 * * *
 
+{{< youtube ltHzsFQgsJs >}}
+
 ### **Why Convert a Hardtail to a Gravel Bike?**
 
 The [Cannondale Scalpel HT](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Fmountain%2Fcross-country%2Fscalpel-ht) is a lightweight, progressive XC race hardtail, and it turns out to be an ideal platform for a **hardtail gravel bike conversion**. Hereâ€™s why:

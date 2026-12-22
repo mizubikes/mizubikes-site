@@ -35,6 +35,8 @@ That number surprised me. This isn't a Red build or a weight-weenie parts list. 
 
 *Disclosure: Garbaruk provided the cassette and chainring for this build at a 50% discount. They had no input on this post or the video, and everything here is my own opinion. Some links below are affiliate links, and Mizu Bikes may earn a small commission if you buy through them, at no extra cost to you.*
 
+{{< youtube ltHzsFQgsJs >}}
+
 ## Why start with a hardtail?
 
 Hardtails have almost disappeared from XC racing. Full suspension won that fight, which means good carbon hardtail frames show up on the used market for not much money. If you've got one sitting around, or can find one, you're starting with a light, stiff frame that already clears bigger tires than most gravel bikes.

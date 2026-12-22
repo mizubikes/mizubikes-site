@@ -20,6 +20,8 @@ I recently had a chance to check out the Specialized SL8 Pro Ultegra Di2 complet
 
 {{< figure src="/wp-content/uploads/2020/01/Image-1-13-24-at-8.14 PM.jpeg" alt="Specialized Tarmac SL8 Pro Ultegra Di2 complete bike" >}}
 
+{{< youtube w_brVb3w4v8 >}}
+
 ## Specialized SL8 Pro Ultegra Di2 Parts list:
 
 - Frameset: Tarmac SL8 FACT 10r Carbon

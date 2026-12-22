@@ -72,6 +72,12 @@ Buy the Amflow PX Carbon if you ride steep, technical terrain, care about weight
 
 Buy the Turbo Levo 4 if you want a big removable battery, downtube storage, and a dealer you can walk into. It's also the better pick if the $5,999.99 sale price is live, or if you want a calmer, heavier ride on rough descents. For most riders on mellower terrain, the Levo is the lower-stress choice.
 
+## My take
+
+I've ridden a full-power Levo, and it still felt heavy to me. If I bought an e-MTB, I'd want it to feel as close to a normal bike as possible, so I'd lean toward a lighter one like the [Specialized Levo SL](https://www.specialized.com/us/en/turbo-levo-sl-2-comp-alloy/p/4277415). I haven't ridden the Amflow.
+
+On power, I think 1,500W is overkill for most riders. The catch is the group you ride with. If all your friends are on Avinox bikes, you might feel left behind on a weaker motor, and that's a real reason to buy one even if you don't strictly need the power.
+
 ## FAQ
 
 **Is the Amflow PX Carbon lighter than the Levo 4?**

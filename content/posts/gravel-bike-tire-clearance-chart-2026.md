@@ -24,6 +24,8 @@ Tire clearance is the spec that changed fastest this year. A frame that was "gen
 
 A warning before the table: these numbers are not measured the same way. Some brands quote a tire with 4mm of frame clearance, others use 6mm, and 3T avoids the whole question with its own measurement system. I'll cover that below. Treat the table as a starting point for shopping, not a guarantee that a specific tire fits.
 
+{{< youtube Kh6dhfXV9ZI >}}
+
 ## The clearance chart
 
 "Not stated" means I couldn't find a current manufacturer or reviewer figure for that wheel size, so I'm leaving it blank instead of guessing.

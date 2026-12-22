@@ -24,6 +24,8 @@ Let’s get into what you’re getting and why this might be the smart buy over 
 
 * * *
 
+{{< youtube UEGPGOks2rI >}}
+
 ## Clean New Look, Same Proven DNA
 
 The silhouette is instantly recognizable — classic Stumpjumper — but with one big visual change: **no more sidearm**.

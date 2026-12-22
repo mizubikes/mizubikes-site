@@ -16,6 +16,8 @@ Building your dream bike is one of the best parts of riding, and for me, that dr
 
 * * *
 
+{{< youtube S8KWkx-EvjI >}}
+
 ## **Frame & Geometry: Stumpjumper EVO Alloy Mullet**
 
 The foundation is the **Specialized Stumpjumper EVO Alloy frame**—a proven platform with adjustable geometry and internal SWAT storage. This frame can do it all: climb, descend, corner, and launch.

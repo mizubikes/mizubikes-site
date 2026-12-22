@@ -24,6 +24,8 @@ ENVE just dropped its new G SES gravel wheel lineup, and the headline spec is go
 
 The range has three wheels: the G SES 4.5, the G SES 4.5 Pro, and the G SES 6.7 Pro. Here's what separates them.
 
+{{< youtube LzFQso4fbtI >}}
+
 ## G SES 4.5
 
 {{< figure src="/images/enve-g-ses-45-front.webp" alt="ENVE G SES 4.5 gravel wheel, white" caption="Photo: ENVE Composites" >}}

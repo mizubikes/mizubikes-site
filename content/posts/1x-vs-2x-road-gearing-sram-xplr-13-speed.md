@@ -24,6 +24,8 @@ The knock on running 1x on a road bike is always the same two things: you lose r
 
 **Quick answer:** A 46T ring with SRAM's 13-speed 10-46 XPLR cassette gives 460% range, slightly more than the 452% of a common 48/35 crank with a 10-33. Eleven of its 13 cogs match a 12-speed 10-36 road cassette. What you give up is the size of the last two climbing steps, 32-38-46.
 
+{{< youtube 3_e3qdqZqb8 >}}
+
 ## The gaps: 11 of 13 gears are identical
 
 Start with spacing, since that's the complaint you hear most. I lined my 10-46 XPLR cassette up against a standard 12-speed 10-36 road cassette, cog for cog. Eleven of my thirteen cogs are the exact same tooth counts — 10, 11, 12, 13, 15, 17, 19, 21, 24, 28, 32 — in the same order, with the same jumps between them.

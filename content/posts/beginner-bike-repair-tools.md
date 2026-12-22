@@ -20,6 +20,8 @@ Whether you're a new cyclist or just want to be more self-sufficient on the road
 
 * * *
 
+{{< youtube x2jzipg7roQ >}}
+
 ## 1\. **Allen Wrench Set (Hex Keys)**
 
 Most bolts on your bike—like the ones on your **saddle**, **stem**, and **brakes**—use metric hex keys. A reliable Allen wrench set is one of the most used **bike maintenance tools**.

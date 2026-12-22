@@ -103,3 +103,7 @@ menu:
       name: Tire Prices
       url: /gravel-tire-prices/
       weight: 9
+    - identifier: menu-videos
+      name: Videos
+      url: /videos/
+      weight: 10

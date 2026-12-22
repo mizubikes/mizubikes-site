@@ -23,6 +23,8 @@ The Zipp 454 NSW has been around long enough that the internet has moved on to r
 
 The short answer: the rim hasn't aged. The hubs are a generation behind. And at that price, neither of those facts changes the conclusion much.
 
+{{< youtube HTDcB0-jHgg >}}
+
 ## What the 454 NSW Actually Is
 
 The 454 is Zipp's do-it-all flagship — not the deepest wheel in their lineup, but the one designed to be fast in the real world rather than just in a wind tunnel. The sawtooth rim profile, with its undulating depth between 53mm and 58mm, was engineered specifically to reduce side force in crosswinds. Zipp's claim isn't that it's faster than a 404 in a straight tunnel test — it's that the 454 carries more of that aero performance into conditions where deeper, flatter-sided wheels start to feel nervous.

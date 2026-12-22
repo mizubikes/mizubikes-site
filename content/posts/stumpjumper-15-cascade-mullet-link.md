@@ -23,6 +23,8 @@ draft: false
 
 This is part two of my Stumpjumper 15 Alloy build series. If you missed the setup — why I picked an alloy frame on sale over a carbon build, and why reliability has mattered more to me than ever since a Cannondale carbon frame broke on me — start with [part one](/posts/stumpjumper-15-alloy-build/). This post covers the single biggest change I made to how the bike actually rides: swapping the stock shock link for a Cascade Components 156mm mullet link.
 
+{{< youtube x97anj6drHU >}}
+
 ## Why touch the link at all
 
 The Stumpjumper 15 Alloy ships with 145mm of rear travel and a stock link tuned around that number. It's a good platform out of the box, and plenty of riders will never feel a need to change it. But I wanted two specific things the stock link doesn't give you: more rear travel to match the capability of the 160mm-travel Fox 36 up front, and a more progressive leverage curve to make the most of the GENIE shock's bottom-out resistance. A shock link is really just a lever — change its shape and you change how much the wheel moves for a given amount of shock stroke, and how that ratio shifts through the travel. Cascade's business is designing links that reshape that curve without touching the frame's geometry, which is exactly the kind of change I wanted: more capability, same bike underneath it.
