@@ -140,6 +140,12 @@ The trend is shorter across the board. But it's not a revolution — it's a grad
 
 ---
 
+## What I run
+
+I ran 172.5mm cranks on my road bike for years. I tried 165s, and I didn't like how they felt standing up in a sprint. I know the data says you can make just as much power on shorter cranks, but it didn't work for me.
+
+I'm on 170mm now. Part of that is practical: 170mm is much easier to find for mountain bikes, so going to 170 lets me run the same length on every bike I own.
+
 ## The bottom line
 
 Short cranks are a real trend. They're backed by legitimate biomechanics research and real-world results from the best riders in the world. But the narrative that the whole peloton is going shorter isn't quite accurate.
