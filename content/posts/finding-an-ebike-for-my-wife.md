@@ -83,6 +83,10 @@ There's a version of this where I spend $3,000 on a bike that is objectively bet
 
 The right bike for someone is the one they'll actually ride. For neighborhood loops with the kids, the ST5+ is more than enough bike. The mid-drive assist will feel smooth, the rack and fenders mean she doesn't have to think about setup, and at $1,999 it doesn't sting if the riding habit takes a few months to form.
 
+## How it's held up
+
+We bought the ST5+, and so far the quality has been great, with no issues at all. The battery has held its charge with no problems, and the finish looks great. The one thing I'd change is fit: my wife is 5'2", and the standover is a little high for her. XDS recently released a lower-standover version that I would have gone with, but not enough to buy a new bike.
+
 The ST5+ is available through Jenson USA and X-Lab dealers. If you're in the same situation — buying for someone who wants the benefit of an e-bike without the complexity — it's worth a serious look.
 
 ---
