@@ -63,6 +63,10 @@ DEFAULTS = {
     "per_category_page": 120,   # deals listed on each category's own page         # rows shown per category
     "per_store_per_category": 8,  # stop one store from filling a category
     "top_count": 10,            # rows in "Best deals today"
+    # stores with an `affiliate` template pay a commission (disclosed on the page)
+    "paying_price_slack": 0.02,   # same item: list the paying store if it's within 2% on price
+    "top_paying_target": 6,       # aim for this many paying-store deals in the top list
+    "top_paying_min_ratio": 0.85, # ...but only ones scoring 85%+ of the deal they replace
     "max_pages": 100,           # 100 x 250 = 25,000 products per store
     "delay_seconds": 1.0,       # pause between requests to the same store
     "site_brands_only": True,   # only brands the site's own articles mention
@@ -454,6 +458,83 @@ def fetch_cc_snapshot(store: dict, cfg: dict) -> list[dict]:
     print(f"      cc snapshot from {taken[:10]}: {len(out)} products on sale")
     if not out:
         raise RuntimeError("snapshot has no products on sale")
+    return out
+
+
+# ---------------------------------------------------------------- Cannondale
+
+LD_JSON = re.compile(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', re.S)
+
+
+def cannondale_variants(html: str) -> list[list]:
+    """[color, size, price, in_stock] per size from a product page's schema.org data."""
+    for block in LD_JSON.findall(html):
+        try:
+            data = json.loads(block)
+        except ValueError:
+            continue
+        for group in data if isinstance(data, list) else [data]:
+            if not isinstance(group, dict) or group.get("@type") != "ProductGroup":
+                continue
+            out = []
+            for v in group.get("hasVariant") or []:
+                offers = v.get("offers") or []
+                offer = offers[0] if isinstance(offers, list) and offers else offers
+                if isinstance(offer, dict) and offer.get("price"):
+                    out.append([v.get("color") or "", v.get("size") or "", money(str(offer["price"])),
+                                str(offer.get("availability", "")).endswith("/InStock")])
+            return out
+    return []
+
+
+def fetch_cannondale(store: dict, cfg: dict) -> list[dict]:
+    """Cannondale's sale list only renders in a browser, so the list of sale
+    bikes and their original prices is saved in data/snapshots/cannondale.json.
+    Today's price and stock come from each product page. If a page can't be
+    read, the saved price is used for `max_age_days`, then the bike is dropped."""
+    snap = load_json(ROOT / "data" / "snapshots" / f"{store['id']}.json", {})
+    if not snap.get("taken"):
+        raise RuntimeError("no snapshot of the sale list")
+    age = (dt.date.today() - dt.date.fromisoformat(snap["taken"][:10])).days
+    if age > int(store.get("max_list_age_days", 30)):
+        raise RuntimeError(f"sale list is {age} days old (taken {snap['taken'][:10]})")
+    base, wait = store["base"].rstrip("/"), max(1.0, float(cfg["delay_seconds"]))
+    out, live, misses = [], 0, 0
+    for row in snap.get("rows") or []:
+        variants = []
+        if misses < 3:                  # blocked? stop asking after three in a row
+            try:
+                variants = cannondale_variants(get_html(base + row["url"]))
+            except RuntimeError as e:
+                print(f"      cannondale: {row['name']}: {e}")
+            misses = 0 if variants else misses + 1
+            time.sleep(wait)
+        if variants:
+            live += 1
+        elif age <= int(store.get("max_age_days", 3)):
+            variants = row["variants"]
+        else:
+            continue
+        year = re.search(r"/(20[12]\d)$", row["url"])
+        sizes = list(dict.fromkeys(v[1] for v in variants if v[1]))
+        out.append({
+            "id": row["sku"],
+            "title": f"{year.group(1) + ' ' if year else ''}Cannondale {row['name']}",
+            "vendor": "Cannondale",
+            "product_type": "Bikes",
+            "tags": [],
+            "url_path": row["url"],
+            # city and fitness bikes stay in search; the main lists are road/gravel/MTB
+            "main": "/bikes/road/" in row["url"] or "/bikes/mountain/" in row["url"],
+            "images": [{"src": row["image"]}] if row.get("image") else [],
+            "options": [{"name": "Size", "position": 1, "values": sizes}],
+            "variants": [{"id": None, "title": f"{color} / {size}", "option1": size, "available": ok,
+                          "price": f"{price:.2f}", "compare_at_price": f"{row['was']:.2f}"}
+                         for color, size, price, ok in variants if price],
+        })
+    print(f"      cannondale: {len(out)} sale bikes, {live} rechecked today")
+    if not out:
+        raise RuntimeError("no sale bikes could be read")
     return out
 
 
@@ -961,6 +1042,7 @@ def scan_store(store: dict, cfg: dict, brands: "SiteBrands", seen: dict) -> tupl
     kind = store.get("type")
     products = fetch_specialized(store, cfg) if kind == "specialized" \
         else fetch_btd(store, cfg) if kind == "btd" \
+        else fetch_cannondale(store, cfg) if kind == "cannondale" \
         else fetch_cc(store, cfg) if kind == "cc" \
         else fetch_cc_snapshot(store, cfg) if kind == "cc_snapshot" \
         else fetch_catalog(store, cfg)
@@ -986,7 +1068,7 @@ def scan_store(store: dict, cfg: dict, brands: "SiteBrands", seen: dict) -> tupl
         # old standards, old model years and parts nobody shops for stay
         # searchable but never appear in the main lists
         years = [int(y) for y in MODEL_YEAR.findall(title)]
-        on_main = not (DATED.search(title) or NOBODY_WANTS.search(title) or RIM_ONLY(title) or HUB_ONLY(title)
+        on_main = p.get("main", True) and not (DATED.search(title) or NOBODY_WANTS.search(title) or RIM_ONLY(title) or HUB_ONLY(title)
                        or (years and max(years) < this_year - int(cfg["max_age_years"])))
         price, was, pct, v = hit
         n_avail = sum(1 for x in p.get("variants") or []
@@ -1059,6 +1141,56 @@ def pick(pool: list[dict], limit: int, per_store: int, per_category: int | None 
         if len(out) >= limit:
             break
     return out
+
+
+def same_item(it: dict) -> tuple:
+    """Category + brand + model name, so the same product matches across stores."""
+    name = re.sub(r"[^a-z0-9]+", " ", (it.get("name") or it.get("title") or "").lower()).strip()
+    return it["category"], brand_key(it), name
+
+
+def same_size(a: dict, b: dict) -> bool:
+    """False when both list a variant and the numbers in them differ (27.5 vs 29 tire)."""
+    va, vb = a.get("variant") or "", b.get("variant") or ""
+    return not va or not vb or re.findall(r"\d+(?:\.\d+)?", va) == re.findall(r"\d+(?:\.\d+)?", vb)
+
+
+def prefer_paying(items: list[dict], slack: float) -> list[dict]:
+    """Same item at a paying (affiliate) store and another store: list only the
+    paying one, but never when it costs more than `slack` extra. A cheaper
+    price elsewhere always stays. Dropped rows are still in the search box."""
+    paying: dict[tuple, list[dict]] = {}
+    for it in items:
+        if it.get("sponsored") and not it.get("stale"):
+            paying.setdefault(same_item(it), []).append(it)
+    return [it for it in items if it.get("sponsored") or not any(
+        p["price"] <= it["price"] * (1 + slack) and same_size(p, it)
+        for p in paying.get(same_item(it), []))]
+
+
+def lift_paying(top: list[dict], pool: list[dict], target: int, min_ratio: float,
+                per_store: int, per_category: int) -> list[dict]:
+    """Swap paying-store deals into the top list until it has `target` of them.
+    A swap only happens when the paying deal scores at least `min_ratio` of the
+    one it replaces, so a weak deal never gets in for the commission."""
+    out = list(top)
+    cands = sorted((it for it in pool if it.get("sponsored") and not it.get("stale")),
+                   key=score, reverse=True)
+    for c in cands:
+        if sum(1 for it in out if it.get("sponsored")) >= target:
+            break
+        if any(it["key"] == c["key"] or family(it) == family(c) for it in out):
+            continue
+        if sum(1 for it in out if it["store"] == c["store"]) >= per_store:
+            continue
+        for old in sorted((it for it in out if not it.get("sponsored")), key=score):
+            if score(c) < min_ratio * score(old):
+                break               # the rest score higher still
+            others = [it for it in out if it is not old]
+            if sum(1 for it in others if it["category"] == c["category"]) < per_category:
+                out = others + [c]
+                break
+    return sorted(out, key=lambda x: x.get("rot") or score(x), reverse=True)
 
 
 def brand_key(it: dict) -> str:
@@ -1192,7 +1324,8 @@ def main() -> int:
         else:
             it["lower"] = it["price"] < h["low"] - 0.005
             h["low"] = min(h["low"], it["price"])
-            h["last"] = today_s
+            if not it.get("stale"):     # carried-over rows must be able to expire
+                h["last"] = today_s
         it["new"] = h["first"] == today_s and not h.get("seed")
         it["since"] = history[it["key"]]["first"]
     cutoff = (today - dt.timedelta(days=HISTORY_KEEP_DAYS)).isoformat()
@@ -1206,7 +1339,8 @@ def main() -> int:
         r = int(hashlib.sha1(f"{run_id}:{it['key']}".encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
         it["rot"] = round(score(it) * (0.7 + 0.6 * r) * (1.35 if it.get("new") else 1.0), 4)
 
-    main_pool = [it for it in pool if it.get("main", True)]
+    main_pool = prefer_paying([it for it in pool if it.get("main", True)],
+                              float(cfg["paying_price_slack"]))
     categories = []
     for key, title in CATEGORIES:
         cand = [it for it in main_pool if it["category"] == key]
@@ -1250,7 +1384,9 @@ def main() -> int:
             ended.append({**info, "last_seen": h["last"], "since": h["first"]})
     ended.sort(key=lambda e: (e["last_seen"], e["pct"]), reverse=True)
     ended = ended[:ENDED_MAX]
-    top = mix_brands(pick(shown, int(cfg["top_count"]), per_store=3, per_category=2))
+    top = pick(shown, int(cfg["top_count"]), per_store=3, per_category=2)
+    top = mix_brands(lift_paying(top, shown, int(cfg["top_paying_target"]),
+                                 float(cfg["top_paying_min_ratio"]), per_store=3, per_category=2))
 
     # best deals for each riding discipline, for the Road / Gravel / Mountain
     # hub pages: from every main-list deal tagged with it, at most two per

@@ -38,6 +38,7 @@
 
   <div class="post-content">
 
+    {{ partial "deals/disclosure.html" . }}
     <div class="dp-search">
       <input type="search" id="dp-q" autocomplete="off" spellcheck="false"
              placeholder="Search {{ with $d.total_found }}all {{ lang.FormatNumber 0 . }} deals{{ else }}deals{{ end }}: try &ldquo;Fox 36&rdquo; or &ldquo;GX Eagle&rdquo;"

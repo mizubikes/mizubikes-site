@@ -441,6 +441,20 @@ stores:
     enabled: true
     affiliate: ""
 
+  # ---------------- Cannondale (not Shopify) ----------------
+  # The list of sale bikes (data/snapshots/cannondale.json) is read in a browser
+  # from https://www.cannondale.com/en-us/sale-bikes. Price and stock for each
+  # bike are rechecked on its product page every run.
+  - id: cannondale
+    name: Cannondale
+    type: cannondale
+    base: "https://www.cannondale.com"
+    max_age_days: 3          # how long saved prices are used if a page can't be read
+    max_list_age_days: 30    # refresh the sale list at least this often
+    enabled: true
+    # Impact deep link (program 59840, ad 4136252). partnerpropertyid = mizubikes.com
+    affiliate: "https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u={url_encoded}"
+
   # ---------------- BikeTiresDirect (not Shopify) ----------------
   # Reads BikeTiresDirect's public sale pages (search?sale=CODE). Sale codes
   # come from their emails and change often: add new ones to `listings`. The
