@@ -99,7 +99,7 @@ For starting pressures, see my [road tire pressure chart](/posts/road-bike-tire-
 
 ## What I run
 
-I run tubeless on all my bikes: road, gravel and mountain. On the road that's 30c Continental [GP5000 S TR](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcontinental-grand-prix-5000-s-tr-road-tire) at about 65 psi, and on my gravel bike about 30 psi.
+I run tubeless on all my bikes: road, gravel and mountain. On the road that's usually 30c Continental [GP5000 S TR](https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcontinental-grand-prix-5000-s-tr-road-tire) at about 65 psi, and on my gravel bike about 30 psi.
 
 ## Sources
 

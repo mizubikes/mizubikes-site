@@ -553,3 +553,5 @@ a.dp-amz-card:hover { border-color: #1B8FAB; }
 .post-content .dp-browse--compact a { display: inline-block; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; box-shadow: none; color: var(--primary); }
 .post-content .dp-browse--compact a:hover { border-color: #1B8FAB; color: #1B8FAB; }
 @media (max-width: 640px) { .dp-browse--compact ul { grid-template-columns: none; } }
+
+.dp-disclosure { margin: 0 0 12px; font-size: 13px; line-height: 1.45; color: var(--secondary); }
