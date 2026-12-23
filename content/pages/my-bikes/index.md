@@ -29,7 +29,7 @@ Full build: [Stumpjumper 15 Alloy build from the frame up](/posts/stumpjumper-15
 
 {{< figure src="/images/tarmac-sl9-rtp-actual-weight.webp" alt="S-Works Tarmac SL9 frame on a scale" caption="Weighing my SL9 frame. Photo: Mizubikes" >}}
 
-I got the SL9 hoping it would finally be the road bike that has everything: the fast feel of an aero bike at the weight of an SL8. My size 54 frame weighed 739 g out of the box and 694 g fully stripped, within about one percent of the claim. More in [Tarmac SL9 frame weight: actual vs claimed](/posts/tarmac-sl9-actual-frame-weight/).
+I got the SL9 hoping it would finally be the road bike that has everything: the fast feel of an aero bike at the weight of an SL8. It's built with [BTLOS WRS52 carbon spoke wheels](/posts/chinese-carbon-wheels-btlos-wrs52-actual-weight/) and 30c Archetype tires, set up tubeless. My size 54 frame weighed 739 g out of the box and 694 g fully stripped, within about one percent of the claim. More in [Tarmac SL9 frame weight: actual vs claimed](/posts/tarmac-sl9-actual-frame-weight/).
 
 ## Cannondale SuperSix Evo Gen 5, 13-speed 1x
 
@@ -47,4 +47,4 @@ The only thing that keeps me from loving it is tire clearance. That 2.1" front a
 
 ## How I set them up
 
-Every bike runs tubeless: about 65 psi in 30c Continental GP5000 S TR tires on the road, and about 30 psi on gravel. I run 170 mm cranks on everything, which I explain in the [crank length post](/posts/pro-crank-length-trend/). I do my own builds and maintenance, and most of the builds have a video on the [Videos page](/videos/).
+Every bike runs tubeless. On the road I usually run 30c Continental GP5000 S TR tires at about 65 psi, though I went with 30c Archetypes on the SL9. On gravel I run about 30 psi. I run 170 mm cranks on everything, which I explain in the [crank length post](/posts/pro-crank-length-trend/). I do my own builds and maintenance, and most of the builds have a video on the [Videos page](/videos/).
