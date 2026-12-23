@@ -69,6 +69,28 @@
 /feed/                    /feed.xml                  301
 /comments/feed/           /feed.xml                  301
 /page/*                   /                          301
+# Older posts live at the site root: catch links that used /posts/ (three YouTube descriptions do)
+/posts/2025-cannondale-superx-review   /2025-cannondale-superx-review/   301
+/posts/2025-specialized-turbo-levo-4-lineup-guide   /2025-specialized-turbo-levo-4-lineup-guide/   301
+/posts/balance-bike-vs-training-wheels-2-year-old   /balance-bike-vs-training-wheels-2-year-old/   301
+/posts/beginner-bike-repair-tools   /beginner-bike-repair-tools/   301
+/posts/best-options-for-a-1-year-old-baby-a-bike-trailer-or-a-bike-baby-seat   /best-options-for-a-1-year-old-baby-a-bike-trailer-or-a-bike-baby-seat/   301
+/posts/buy-this-not-that-budget-friendly-tools-for-beginner-bike-mechanics   /buy-this-not-that-budget-friendly-tools-for-beginner-bike-mechanics/   301
+/posts/cannondale-caad-13-is-aluminum-still-a-good-value-vs-the-carbon-2023-supersix-evo-hi-mod   /cannondale-caad-13-is-aluminum-still-a-good-value-vs-the-carbon-2023-supersix-evo-hi-mod/   301
+/posts/diy-bike-maintenance   /diy-bike-maintenance/   301
+/posts/freehub-sound-check   /freehub-sound-check/   301
+/posts/hardtail-gravel-bike-conversion   /hardtail-gravel-bike-conversion/   301
+/posts/hardtail-gravel-bike-dropbar-conversion   /hardtail-gravel-bike-dropbar-conversion/   301
+/posts/how-i-set-up-my-specialized-stumpjumper-evo-alloy-mullet-custom-trail-bike-build   /how-i-set-up-my-specialized-stumpjumper-evo-alloy-mullet-custom-trail-bike-build/   301
+/posts/how-to-plan-a-mountain-bike-frame-swap   /how-to-plan-a-mountain-bike-frame-swap/   301
+/posts/intermediate-bike-tools   /intermediate-bike-tools/   301
+/posts/make-extra-money-selling-bike-parts-on-ebay-fees-tips-explained   /make-extra-money-selling-bike-parts-on-ebay-fees-tips-explained/   301
+/posts/new-sram-eagle-70-and-90-vs-shimano-slx-xt-xtr-full-drivetrain-comparison-with-weight-and-price   /new-sram-eagle-70-and-90-vs-shimano-slx-xt-xtr-full-drivetrain-comparison-with-weight-and-price/   301
+/posts/shimano-dura-ace-vs-ultegra-r8100-is-the-weight-savings-worth-the-cost   /shimano-dura-ace-vs-ultegra-r8100-is-the-weight-savings-worth-the-cost/   301
+/posts/specialized-aethos-review   /specialized-aethos-review/   301
+/posts/transferable-warranties   /transferable-warranties/   301
+/posts/unboxing-the-2025-specialized-stumpjumper-15-alloy-is-this-the-best-trail-frame-deal-right-now   /unboxing-the-2025-specialized-stumpjumper-15-alloy-is-this-the-best-trail-frame-deal-right-now/   301
+
 /blog/*                   /posts/                    301
 /wp-admin/*               /                          301
 /wp-login.php             /                          301
