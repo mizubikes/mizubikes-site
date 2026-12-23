@@ -90,6 +90,11 @@ The same data as the chart above, as a table. Heights are listed heights, and cr
 | Mads Pedersen | Sprinter | 180 cm (5'11") | 172.5mm |
 | Jasper Philipsen | Sprinter | 176 cm (5'9") | 170mm |
 
+{{< shop title="Cranks to try a shorter length" >}}
+Shimano Ultegra R8100 crankset | sold in 165mm | https://www.competitivecyclist.com/shimano-ultegra-fc-r8100-crankset
+SRAM Force E1 2x crankset | sold in 165mm | https://www.competitivecyclist.com/sram-force-e1-dub-2x-crankset
+{{< /shop >}}
+
 ## Why GC riders are going shorter
 
 The biomechanics case for shorter cranks is well-established at this point:

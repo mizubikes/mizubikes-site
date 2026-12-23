@@ -25,6 +25,12 @@ The short answer is that the Epic 9 is a genuinely better race bike in almost ev
 
 **Quick answer:** The Epic 9 frame is 179 grams lighter than the Epic 8 (1,589 g vs about 1,768 g in medium), claims about 11% less suspension friction, and keeps the same 120 mm of travel. It loses the in-frame SWAT storage and only works with wireless drivetrains. If you race, upgrade. If you ride trail on an Epic 8, it's still a great bike.
 
+{{< shop title="Building from a frame?" >}}
+S-Works Epic 9 frameset | the new race frame | https://www.competitivecyclist.com/specialized-s-works-epic-9-frameset
+S-Works Epic 8 frame | keeps the in-frame SWAT storage | https://www.competitivecyclist.com/specialized-s-works-epic-8-frame
+Epic 8 Evo Pro frame | the trail version, 130mm fork | https://www.competitivecyclist.com/specialized-epic-8-evo-pro-frame
+{{< /shop >}}
+
 ## Epic 8 vs Epic 9 at a Glance
 
 | | Epic 8 | Epic 9 |

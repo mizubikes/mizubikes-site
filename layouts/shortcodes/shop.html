@@ -1,0 +1,44 @@
+{{- /*
+  "Shop" box: a short list of parts with buttons to stores.
+  Usage, one part per line:  Name | short note | product URL | optional second URL
+    {{< shop title="Shop the parts" >}}
+    SRAM Red E1 chain | 14 g lighter | https://www.competitivecyclist.com/sram-red-flattop-chain
+    {{< /shop >}}
+  Paste plain product URLs: Competitive Cyclist, BikeTiresDirect and Cannondale
+  links are turned into affiliate links here. Amazon links must carry the tag.
+  Don't put prices in it, they go stale.
+*/ -}}
+{{- $wrap := dict
+  "competitivecyclist.com" (dict "name" "Competitive Cyclist" "base" "https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=")
+  "biketiresdirect.com" (dict "name" "BikeTiresDirect" "base" "https://biketiresdirect.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=")
+  "cannondale.com" (dict "name" "Cannondale" "base" "https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=")
+  "amazon.com" (dict "name" "Amazon" "base" "")
+  "amzn.to" (dict "name" "Amazon" "base" "")
+-}}
+{{- $page := .Page -}}
+<div class="mb-shop">
+<p class="mb-shop-title">{{ .Get "title" | default "Shop the parts in this post" }}</p>
+<ul>
+{{- range split (trim .Inner "\n ") "\n" -}}
+{{- $line := trim . " \r" -}}
+{{- if $line -}}
+{{- $p := split $line "|" -}}
+{{- if lt (len $p) 3 }}{{ errorf "shop: need Name | note | URL, got %q in %s" $line $page.File.Path }}{{ end -}}
+<li><span class="mb-shop-item"><strong>{{ trim (index $p 0) " " }}</strong>{{ with trim (index $p 1) " " }} <span class="mb-shop-note">{{ . }}</span>{{ end }}</span>
+<span class="mb-shop-links">
+{{- range after 2 $p -}}
+{{- $url := trim . " " -}}
+{{- $host := replaceRE `^www\.` "" (urls.Parse $url).Host -}}
+{{- $s := index $wrap $host -}}
+{{- if not $s }}{{ errorf "shop: no affiliate program for %q in %s" $url $page.File.Path }}{{ end -}}
+{{- $href := $url -}}
+{{- with $s.base }}{{ $href = printf "%s%s" . (urlquery $url) }}{{ end -}}
+{{- if and (eq $host "amazon.com") (not (in $url "tag=mizubikes-web-20")) }}{{ errorf "shop: Amazon link without tag in %s" $page.File.Path }}{{ end -}}
+<a href="{{ $href | safeURL }}" target="_blank" rel="sponsored nofollow noopener">{{ $s.name }}</a>
+{{- end -}}
+</span></li>
+{{- end -}}
+{{- end -}}
+</ul>
+<p class="mb-shop-disc">Affiliate links: I may earn a commission if you buy.</p>
+</div>

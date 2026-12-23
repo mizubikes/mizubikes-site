@@ -33,8 +33,6 @@ If you missed the build, the full breakdown of the frame, the Garbaruk 10-52 cas
   <iframe src="https://www.youtube.com/embed/ltHzsFQgsJs" title="MTB to Gravel Conversion Build | Cannondale Scalpel HT + Garbaruk 10-52" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
 </div>
 
-{{< youtube ZZpGQ-BbDLI >}}
-
 ## The setup
 
 For anyone landing here without the backstory: this is a Cannondale Scalpel HT Hi-Mod hardtail running a rigid Niner RDO Boost fork in place of the suspension fork. Shifting is SRAM Rival XPLR AXS with drop bar levers, paired with a Garbaruk 10-52 cassette so the bike still has real climbing gears off-road. Wheels are BTLOS carbon rims with a 30 mm internal width, laced to DT Swiss 350 hubs.

@@ -58,6 +58,11 @@ The parts are catching up. Fox has a 32" XC fork that won a world title under Se
 
 For wheels, Reserve launched its 30|XC 32-inch carbon wheelset in October at $1,799, with a claimed 1,911g. For tires, Maxxis sells the Aspen in 32 x 2.4". Bikerumor weighed one at 812g, only about 44g more than the 29" version, at $96 a tire. Pirelli has 32" tires on Trek's race bikes but hasn't released them.
 
+{{< shop title="32-inch parts you can buy now" >}}
+Reserve 30 XC 32-inch wheelset | carbon, Boost, XD freehub | https://www.competitivecyclist.com/reserve-30-xc-dt-350-df-carbon-32in-boost-wheelset
+Maxxis Aspen 32 x 2.4" | XC race tire | https://www.biketiresdirect.com/product/maxxis-aspen-ms-exo-tr-32-inch-mtb-tire
+{{< /shop >}}
+
 ## Should you wait for a 32-inch XC bike?
 
 If you're buying a top-end XC race bike this winter and you plan to keep it a few seasons, I'd wait to see what Trek and Scott launch. The big brands are clearly committing, and the first production bikes look close. If you're tall, 32s will probably make even more sense for you, the same way 29ers did. If you're on the smaller end, I'd wait longer and see how brands handle small sizes, because a bigger wheel is harder to fit into a small frame.

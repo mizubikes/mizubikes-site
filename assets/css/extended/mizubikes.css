@@ -764,3 +764,17 @@ p.mb-author-text a:hover { color: #1B8FAB; }
   .nav #menu a[aria-label="Search"] { display: inline-flex; align-items: center; gap: 8px; }
   .nav #menu a[aria-label="Search"]::after { content: "Search"; }
 }
+
+/* Shop box (layouts/shortcodes/shop.html) */
+.mb-shop { margin: 1.5rem 0; padding: 14px 16px 10px; border: 1px solid var(--border); border-left: 3px solid #1B8FAB; border-radius: 6px; background: #f7fbfc; }
+.post-content .mb-shop p { margin: 0; }
+.post-content .mb-shop-title { font-weight: 700; font-size: 1rem; margin-bottom: 4px !important; }
+.post-content .mb-shop ul { list-style: none; margin: 0; padding: 0; }
+.post-content .mb-shop li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; margin: 0; padding: 9px 0; border-top: 1px solid var(--border); font-size: 0.95rem; line-height: 1.35; }
+.post-content .mb-shop li:first-child { border-top: 0; }
+.mb-shop-item { flex: 1 1 260px; }
+.mb-shop-note { color: var(--secondary); }
+.mb-shop-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.post-content .mb-shop-links a { display: inline-block; padding: 7px 12px; border-radius: 5px; background: #14728a; color: #fff; font-size: 0.85rem; font-weight: 600; text-decoration: none; box-shadow: none; }
+.post-content .mb-shop-links a:hover { background: #0f5a6d; color: #fff; }
+.post-content .mb-shop-disc { font-size: 0.78rem; color: var(--secondary); padding-top: 6px; }

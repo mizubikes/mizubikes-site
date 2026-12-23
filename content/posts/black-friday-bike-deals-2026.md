@@ -20,7 +20,7 @@ draft: true
 saleEnds: 2026-12-01T23:59:00-08:00
 saleEndedText: 'Black Friday and Cyber Monday 2026 are over, so most prices and codes below have expired.'
 saleEndedLink: /bike-deals/
-saleEndedLinkText: 'See today''s bike deals, updated twice a day'
+saleEndedLinkText: 'See today''s bike deals, updated daily'
 ---
 
 {{< sale-ended >}}
