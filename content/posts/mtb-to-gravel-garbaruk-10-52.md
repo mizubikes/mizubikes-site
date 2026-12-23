@@ -35,8 +35,6 @@ That number surprised me. This isn't a Red build or a weight-weenie parts list. 
 
 *Disclosure: Garbaruk provided the cassette and chainring for this build at a 50% discount. They had no input on this post or the video, and everything here is my own opinion. Some links below are affiliate links, and Mizu Bikes may earn a small commission if you buy through them, at no extra cost to you.*
 
-{{< youtube ltHzsFQgsJs >}}
-
 ## Why start with a hardtail?
 
 Hardtails have almost disappeared from XC racing. Full suspension won that fight, which means good carbon hardtail frames show up on the used market for not much money. If you've got one sitting around, or can find one, you're starting with a light, stiff frame that already clears bigger tires than most gravel bikes.
@@ -63,6 +61,13 @@ Turning any mountain bike into a drop bar bike comes down to three problems: bra
 | Stem | 70 mm |
 | Chain | SRAM Flattop 12/13-speed, 118 links |
 | **Complete weight** | **18 lb 7 oz (8.36 kg) with pedals** |
+
+{{< shop title="Shop the parts from this build" >}}
+SRAM Rival XPLR rear derailleur | 13-speed, works with the 10-52 | https://www.competitivecyclist.com/sram-rival-e1-xplr-axs-13-speed-rear-derailleur | https://www.biketiresdirect.com/product/sram-rival-axs-e1-xplr-13-speed-rear-derailleur
+SRAM Flattop chain | 118 links on my build | https://www.competitivecyclist.com/sram-force-e1-flattop-chain
+Schwalbe Thunder Burt 29 x 2.25" | about 57mm wide | https://www.biketiresdirect.com/product/schwalbe-thunder-burt-super-race-29-inch-mtb-tire
+Wolf Tooth post to flat mount adapter | bumps the rotor up 20mm | https://www.amazon.com/s?k=Wolf+Tooth+post+mount+to+flat+mount+adapter&tag=mizubikes-web-20
+{{< /shop >}}
 
 ## The front end: fork, brakes, cockpit
 

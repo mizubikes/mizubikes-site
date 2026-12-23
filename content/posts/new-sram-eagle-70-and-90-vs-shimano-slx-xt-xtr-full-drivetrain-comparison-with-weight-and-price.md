@@ -30,6 +30,13 @@ Comparing **Eagle 90** with Shimano's new XT M8200 instead? That one has its own
 
 *Mizubikes may earn a commission from links in this post.*
 
+{{< shop title="Check current prices" >}}
+SRAM Eagle 90 groupset | needs a UDH frame | https://www.competitivecyclist.com/sram-eagle-90-t-type-dub-groupset
+SRAM Eagle 70 rear derailleur | needs a UDH frame | https://www.biketiresdirect.com/product/sram-eagle-70-transmission-rear-derailleur | https://amzn.to/4laTcNJ
+Shimano XT M8100 parts | fits any derailleur hanger | https://www.amazon.com/s?k=Shimano+Deore+XT+M8100&tag=mizubikes-web-20
+Shimano SLX M7100 parts | best value while stock lasts | https://www.amazon.com/s?k=Shimano+SLX+M7100&tag=mizubikes-web-20
+{{< /shop >}}
+
 ## Drivetrain Comparison Table: Weight and MSRP
 
 | Groupset | Type | Weight (g) | MSRP (USD) |

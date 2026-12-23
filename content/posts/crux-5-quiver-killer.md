@@ -28,6 +28,12 @@ I think we're getting close.
 
 *Just want the Crux 5 tire clearance? It's 55mm front and rear, up from 47mm on the Crux 4. The full numbers are in [Specialized Crux 5 tire clearance, weight and specs](/posts/specialized-crux-5-2026/).*
 
+{{< shop title="Building a Crux 5 for the road" >}}
+S-Works Crux 5 frameset | 789 g claimed frame weight | https://www.competitivecyclist.com/specialized-s-works-crux-frameset
+Continental Grand Prix 5000 S TR | tubeless road tire in 28, 30 and 32mm | https://www.biketiresdirect.com/product/continental-grand-prix-5000-s-tr-road-tire
+Zipp 303 S wheelset | carbon road wheels for the second set | https://www.competitivecyclist.com/zipp-303-carbon-disc-brake-wheelset-tubeless
+{{< /shop >}}
+
 | | S-Works Crux 5 | S-Works Tarmac SL8 | S-Works Tarmac SL9 |
 |---|---|---|---|
 | Claimed frame weight | 789 g | 685 g | 687 g |

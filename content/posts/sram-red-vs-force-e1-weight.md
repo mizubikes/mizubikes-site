@@ -28,6 +28,13 @@ I did the same exercise for [Dura-Ace vs Ultegra](/shimano-dura-ace-vs-ultegra-r
 
 **Quick answer:** A full Red E1 group saves roughly 290 grams over Force E1 with power meters on both. Almost half of that comes from the crankset, and most of the crankset saving is the carbon crank arms alone (100g). The best value upgrades are the rotors, the chain and the power meter crankset. The shift-brake levers, front derailleur and rear derailleur save the least per dollar, at $13 to $18 for every gram.
 
+{{< shop title="The four Red parts worth buying" >}}
+Red E1 crank arms | saves about 100 g | https://www.competitivecyclist.com/sram-red-dub-crankset
+Red E1 cassette | saves about 41 g | https://www.competitivecyclist.com/sram-red-xg-1290-cassette
+Paceline X rotors | saves about 26 g a pair, cheapest per gram | https://www.competitivecyclist.com/sram-paceline-x-rotor-centerlock
+Red E1 chain | saves about 14 g | https://www.competitivecyclist.com/sram-red-flattop-chain
+{{< /shop >}}
+
 ## SRAM Red vs Force E1 weight, part by part
 
 These are published actual weights where I could find them, and claimed weights where I couldn't. Different reviewers weigh things slightly differently (with or without hoses, batteries, spacers), so treat each gap as accurate to within about 10 grams. Prices are SRAM's US launch MSRPs, so both groups are priced at the same point in time.
@@ -102,7 +109,7 @@ The rear derailleur, front derailleur and levers together cost about $1,085 more
 
 So the smart upgrade path from Force is simple: put Paceline X rotors on now, swap to Red chains and cassettes as they wear, and put Red crank arms on your Force power meter spider if you're going to spend real money. Leave the derailleurs and levers on Force. You'll end up within about 70 grams of a full Red bike and keep more than $1,000 in your pocket.
 
-If you're shopping for those four parts, you can check current prices on [Paceline X rotors](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-paceline-x-rotor-centerlock), the [Red E1 chain](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-flattop-chain), the [Red E1 cassette](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-xg-1290-cassette) and [Red E1 crank arms](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-dub-crankset). Bike shops discount SRAM parts often, so it's also worth a look at [today's SRAM deals](/bike-deals/sram/), which I update twice a day.
+If you're shopping for those four parts, you can check current prices on [Paceline X rotors](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-paceline-x-rotor-centerlock), the [Red E1 chain](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-flattop-chain), the [Red E1 cassette](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-xg-1290-cassette) and [Red E1 crank arms](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-dub-crankset). Bike shops discount SRAM parts often, so it's also worth a look at [today's SRAM deals](/bike-deals/sram/), which update daily.
 
 Prices have gone up since launch. US retailers now list several Red parts 10% or more above these launch MSRPs, but the gaps between Force and Red, and the ranking, stay about the same.
 

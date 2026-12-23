@@ -24,6 +24,11 @@ The knock on running 1x on a road bike is always the same two things: you lose r
 
 **Quick answer:** A 46T ring with SRAM's 13-speed 10-46 XPLR cassette gives 460% range, slightly more than the 452% of a common 48/35 crank with a 10-33. Eleven of its 13 cogs match a 12-speed 10-36 road cassette. What you give up is the size of the last two climbing steps, 32-38-46.
 
+{{< shop title="The two parts that make 1x13 work" >}}
+SRAM Force XPLR rear derailleur | needs a UDH frame | https://www.competitivecyclist.com/sram-force-e1-xplr-axs-13-speed-rear-derailleur | https://amzn.to/4r7suZV
+SRAM Force XPLR cassette | 10-46T, 13-speed | https://www.competitivecyclist.com/sram-xg-1371-xplr-e1-13-speed-cassette | https://amzn.to/4xO86iQ
+{{< /shop >}}
+
 {{< youtube 3_e3qdqZqb8 >}}
 
 ## The gaps: 11 of 13 gears are identical

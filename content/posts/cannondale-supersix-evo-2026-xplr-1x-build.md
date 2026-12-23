@@ -39,8 +39,6 @@ I'll be honest about the drivetrain, because it's the interesting part. SRAM's n
 
 One unexpected win: the non-Hi-MOD frame came in at 15 lb 15 oz with pedals. That's genuinely light for a mid-level Force build, and some of it is the 1x itself — dropping the front derailleur and second ring saves real weight up front.
 
-{{< youtube tcrgnCDXUpE >}}
-
 ## The build
 
 Everything I used, with links. The complete list — sealant, rotors, and the rest — is in the video description.

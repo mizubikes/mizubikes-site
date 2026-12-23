@@ -29,6 +29,13 @@ This is a straight comparison of where both brands stand right now: specs, prici
 
 *Mizubikes may earn a commission from links in this post.*
 
+{{< shop title="Check current wheel prices" >}}
+Zipp 303 XPLR S | best value | https://www.biketiresdirect.com/product/zipp-303-xplr-s-disc-brake-carbon-wheels | https://www.competitivecyclist.com/zipp-303-xplr-s-carbon-wheel-tubeless
+Zipp 303 XPLR SW | same rim width, lighter | https://www.biketiresdirect.com/product/zipp-303-xplr-sw-disc-brake-carbon-wheels | https://www.competitivecyclist.com/zipp-303-xplr-sw-carbon-wheel-tubeless
+ENVE G SES 4.5 Pro | best all-around race wheel | https://www.biketiresdirect.com/product/enve-g-ses-45-pro-innerdrive-carbon-gravel-wheels | https://www.competitivecyclist.com/enve-g-ses-4.5-pro-carbon-wheel-tubeless
+ENVE G SES 6.7 Pro | for 44mm+ tires and fast courses | https://www.biketiresdirect.com/product/enve-g-ses-67-pro-innerdrive-carbon-gravel-wheels
+{{< /shop >}}
+
 {{< youtube LzFQso4fbtI >}}
 
 ## The lineups
@@ -78,7 +85,7 @@ Both brands set the same maximum pressure: 50psi / 3.4 bar. In practice, anyone 
 
 The Zipp 303 XPLR S at $1,400 is the most accessible entry point in this comparison by a long way. You get the same 32mm/54mm rim as the $2,100 SW, heavier and with fewer freehub options, but the rim itself is identical. If weight isn't the priority and you only need XDR or Shimano HG, it's a compelling value — nothing else at this width is close to that price.
 
-The Zipp SW at $2,100 sits in an interesting spot: $700 less than the ENVE 4.5 Pro, $700 more than the ENVE base 4.5. Compared to the 4.5 Pro it's 16g heavier, 2mm wider internally, and $1,000 less. Compared to the base 4.5 it's 2mm wider and $700 more, but 85g lighter. Neither comparison is clean, which makes the SW harder to place in the lineup.
+The Zipp SW at $2,100 undercuts every ENVE here: $700 less than the base 4.5 and $1,000 less than the 4.5 Pro. Compared to the 4.5 Pro it's 16g heavier and 2mm wider internally. Compared to the base 4.5 it's 2mm wider and 69g lighter. The catch is the approved tire list.
 
 The ENVE 4.5 Pro at $3,100 asks you to pay a premium for ceramic hubs, asymmetric depths, and broader tire compatibility. Whether that's worth $1,000 over the Zipp SW is a personal call — but the gap is real.
 
@@ -86,7 +93,7 @@ The ENVE 4.5 Pro at $3,100 asks you to pay a premium for ceramic hubs, asymmetri
 
 **Zipp 303 XPLR S** — Best value in the category. Same rim as the SW, more weight, fewer freehub options, but $1,400 for a 32mm/54mm aero gravel wheel is hard to argue with. Best for: budget-conscious racers who want wide rims without the premium price.
 
-**Zipp 303 XPLR SW** — The lightest wheel in this comparison at 1,496g, and the most aerodynamically developed of the Zipp options. The approved tire list is the main friction point. Best for: riders already running Goodyear XPLR tires who want Zipp's best without paying ENVE prices.
+**Zipp 303 XPLR SW** — The lighter Zipp at 1,496g, and the most aerodynamically developed of the Zipp options. The approved tire list is the main friction point. Best for: riders already running Goodyear XPLR tires who want Zipp's best without paying ENVE prices.
 
 **ENVE G SES 4.5** — The entry point into the ENVE G SES range. Slightly narrower than the Zipps at 30mm internal, but asymmetric depths, no tire restrictions, and Sapim CX-Ray spokes. Best for: riders who want ENVE quality and flexibility without going full Pro spec.
 
