@@ -79,22 +79,10 @@ menu:
       name: Gravel
       url: /gravel-bikes/
       weight: 3
-    - identifier: menu-ebike
-      name: E-Bike
-      url: /categories/e-bike/
-      weight: 4
-    - identifier: menu-bike-repair
-      name: Bike Repair
-      url: /categories/bike-repair/
-      weight: 5
     - identifier: menu-bike-builds
       name: Bike Builds
       url: /categories/bike-builds/
       weight: 6
-    - identifier: menu-guides
-      name: Guides
-      url: /categories/guides/
-      weight: 7
     - identifier: menu-deals
       name: Deals
       url: /bike-deals/
