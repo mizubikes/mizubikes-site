@@ -466,7 +466,7 @@ stores:
     base: "https://www.biketiresdirect.com"
     # /sale2 is "All Sale Items", /closeout is closeouts. The home page links
     # the current sale codes (search?sale=...), so it is in `discover`.
-    listings: ["/sale2", "/closeout", "/search?sale=rsrv20", "/search?sale=grmbf", "/search?sale=25visionbf", "/search?sale=hammerbf", "/search?sale=121126t", "/search?sale=121026e", "/search?sale=dlhbgrm26", "/search?sale=decmmm"]
+    listings: ["/sale2", "/closeout", "/search?sale=1218wntr", "/search?sale=121826t", "/search?sale=cmp1218", "/search?sale=whls1218", "/search?sale=121026e", "/search?sale=grmbf", "/search?sale=rsrv20", "/search?sale=25visionbf", "/search?sale=hammerbf"]
     discover: ["/", "/black-friday-deals"]
     max_products_per_sale: 400
     enabled: true
