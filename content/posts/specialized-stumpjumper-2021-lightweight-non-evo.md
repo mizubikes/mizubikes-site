@@ -1,5 +1,6 @@
 ---
 title: "I Miss the Lightweight Stumpjumper: Why the 2021 Non-EVO Was Specialized's Best-Kept Secret"
+seoTitle: "Why I Miss the 2021 Lightweight Stumpjumper (Non-EVO)"
 date: 2026-12-04
 description: "The 2021 S-Works Stumpjumper paired a claimed 2,240g frame with 130mm of travel, landing within a few hundred grams of an XC race frame. Here's why that bike mattered and what we lost when Specialized merged it with the EVO."
 slug: specialized-stumpjumper-2021-lightweight-non-evo

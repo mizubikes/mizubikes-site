@@ -1,5 +1,6 @@
 ---
 title: "Tire Pressure Calculators Compared: Silca vs Zipp vs ENVE vs Rene Herse and More"
+seoTitle: "Tire Pressure Calculators Compared: Silca, Zipp, ENVE"
 date: 2026-12-07T09:45:00-08:00
 description: "Same rider, same tires, eight different answers. We ran a 170 lb rider through Silca, Zipp/SRAM, Rene Herse, ENVE, Canyon, Litespeed, Vittoria and Competitive Cyclist and found a 25 psi spread on 28mm tires. Here's why."
 slug: tire-pressure-calculators-compared

@@ -1,5 +1,6 @@
 ---
 title: "Disc Brake Standards Explained: Flat Mount vs Post Mount, Rotor Sizes and Brake Fluid"
+seoTitle: "Disc Brake Standards: Flat vs Post Mount, Rotors, Fluid"
 date: 2026-12-18T01:00:00-08:00
 description: "Flat mount vs post mount, 140 vs 160 vs 180mm rotors, Center Lock vs 6-bolt, and DOT vs mineral oil: what has to match when you build a bike with hydraulic disc brakes."
 slug: disc-brake-standards-guide

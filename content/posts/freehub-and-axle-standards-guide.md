@@ -1,5 +1,6 @@
 ---
 title: "Freehub Bodies and Axle Standards: HG, XDR, Micro Spline, Boost Explained"
+seoTitle: "Freehub and Axle Standards: HG, XDR, Micro Spline, Boost"
 date: 2026-12-11T01:00:00-08:00
 description: "HG vs XDR vs XD vs Micro Spline freehubs, which cassettes fit which, and thru-axle standards from 12x142 to Boost 148, so your wheels actually fit your frame and drivetrain."
 slug: freehub-and-axle-standards-guide

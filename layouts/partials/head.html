@@ -10,7 +10,8 @@
 {{- end }}
 
 {{- /* Title */}}
-<title>{{ if .IsHome }}{{ else }}{{ if .Title }}{{ .Title }} | {{ end }}{{ end }}{{ site.Title }}</title>
+{{- $t := .Params.seoTitle | default .Title -}}{{- $full := printf "%s | %s" $t site.Title -}}
+<title>{{ if .IsHome }}{{ site.Title }}{{ else if not .Title }}{{ site.Title }}{{ else if gt (len $full) 60 }}{{ $t }}{{ else }}{{ $full }}{{ end }}</title>
 
 {{- /* Meta */}}
 {{- if .IsHome }}
