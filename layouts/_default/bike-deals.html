@@ -443,7 +443,7 @@
     if (brand && title.toLowerCase().indexOf(brand.toLowerCase() + ' ') === 0) title = title.slice(brand.length + 1);
     var rel = (it[10] ? 'sponsored ' : '') + 'nofollow noopener';
     var pic = img
-      ? '<img src="' + esc(img) + '" alt="" loading="lazy" decoding="async" width="400" height="400" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'dp-noimg\');this.remove()">'
+      ? '<img src="' + esc(img) + '" alt="' + esc(it[0]) + '" loading="lazy" decoding="async" width="400" height="400" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'dp-noimg\');this.remove()">'
       : '<span class="dp-card-ph" aria-hidden="true">' + esc(brand || it[3]) + '</span>';
     return '<a class="dp-card" href="' + esc(it[8]) + '" target="_blank" rel="' + rel + '"' +
       ' data-cat="' + esc(it[7]) + '" data-pct="' + it[6] + '" data-price="' + it[4] + '"' +
