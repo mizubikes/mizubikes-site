@@ -21,6 +21,13 @@ Upgrading a hardtail mountain bike into a gravel beast with a drop bar setup is 
 
 {{< youtube ltHzsFQgsJs >}}
 
+{{< shop title="What ended up on my build" >}}
+SRAM Rival XPLR rear derailleur | 13-speed, works with the Garbaruk 10-52 | https://www.competitivecyclist.com/sram-rival-e1-xplr-axs-13-speed-rear-derailleur | https://www.biketiresdirect.com/product/sram-rival-axs-e1-xplr-13-speed-rear-derailleur
+SRAM Rival E1 shift/brake levers | wireless drop bar shifting | https://www.competitivecyclist.com/sram-rival-e1-axs-shift-brake-system
+Schwalbe Thunder Burt | 29 x 2.25", what I run | https://www.biketiresdirect.com/product/schwalbe-thunder-burt-super-race-29-inch-mtb-tire
+Wolf Tooth post to flat mount adapter | lets you use road calipers | https://www.amazon.com/s?k=Wolf+Tooth+post+mount+to+flat+mount+adapter&tag=mizubikes-web-20
+{{< /shop >}}
+
 ### Essential Parts Needed for a Hardtail Gravel Bike Drop Bar Conversion
 
 {{< figure src="/wp-content/uploads/2025/04/Screenshot-2025-04-25-230958.png" alt="SRAM AXS drop bar conversion parts for a hardtail mountain bike" >}}

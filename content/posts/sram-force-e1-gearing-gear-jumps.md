@@ -97,7 +97,14 @@ The 46T 1x with the road 10-36 cassette is the setup I have the hardest time rec
 
 If your riding is mostly pavement and rolling terrain, the 10-33 with a 2x crank is the connoisseur's choice — the tightest cruising spacing SRAM makes at this level, with the 2x low end backstopping that abrupt 28→33 shift. If you split time between road and dirt, the 48/35 with the 10-36 is the honest all-rounder, and the front derailleur quietly patches the cassette's one weak spot. And if the bike is a dedicated gravel rig, the XPLR 44T setup gives you essentially the same low gear as the 2x with one less derailleur to think about, as long as you make peace with those two big jumps at the bottom and a 4.4 top gear that spins out in the mid-30s.
 
-I've already tipped my hand on which direction I'm leaning in the [previous post](/posts/finally-trying-sram-force-e1/), and the full build is coming together now. Once it's rideable I'll report back on whether the jump math matches how the drivetrain actually feels on the road — including whether E1 finally fixed the front derailleur. If you're pricing out cassettes in the meantime, the [Force XG-1270 is on Amazon](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-xg-1270-12-speed-cassette) in all four sizes, and Worldwide Cyclery stocks the [13-speed XPLR 10-46](https://worldwidecyclery.com/) if you're going the gravel route.
+I've already tipped my hand on which direction I'm leaning in the [previous post](/posts/finally-trying-sram-force-e1/), and the full build is coming together now. Once it's rideable I'll report back on whether the jump math matches how the drivetrain actually feels on the road — including whether E1 finally fixed the front derailleur. If you're pricing out cassettes in the meantime, the [Force XG-1270 is at Competitive Cyclist](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-xg-1270-12-speed-cassette) in all four sizes, and the 13-speed XPLR 10-46 is the one to get if you're going the gravel route.
+
+{{< shop title="The cassettes compared here" >}}
+SRAM Force XG-1270 cassette | 12-speed, 10-33T or 10-36T | https://www.competitivecyclist.com/sram-xg-1270-12-speed-cassette
+SRAM Force XPLR cassette | 10-46T, 13-speed | https://www.biketiresdirect.com/product/sram-force-xplr-xg-1371-e1-13-speed-cassette | https://amzn.to/4xO86iQ
+SRAM Force XPLR rear derailleur | 13-speed, needs a UDH frame | https://www.competitivecyclist.com/sram-force-e1-xplr-axs-13-speed-rear-derailleur | https://amzn.to/4r7suZV
+SRAM Force E1 2x crankset | for the 2x setups | https://www.competitivecyclist.com/sram-force-e1-dub-2x-crankset
+{{< /shop >}}
 
 
 ## Update: what I actually built (November 2026)

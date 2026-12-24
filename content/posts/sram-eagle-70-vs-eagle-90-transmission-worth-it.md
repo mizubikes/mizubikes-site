@@ -17,6 +17,13 @@ draft: false
 
 **Quick answer:** SRAM Eagle 70 vs Eagle 90 Transmission comes down to weight, not shift quality. The 90 is about 205g lighter on paper for roughly $180 more, and the reviewers I read couldn't feel a shifting difference. If you're building new and want a lighter bike, the 90 is fair value. If you already own an Eagle 70, swapping the whole group isn't worth it, but one part is.
 
+{{< shop title="Check current prices" >}}
+SRAM Eagle 90 groupset | the full kit | https://www.competitivecyclist.com/sram-eagle-90-t-type-dub-groupset
+SRAM Eagle 70 rear derailleur | needs a UDH frame | https://www.competitivecyclist.com/sram-eagle-70-t-type-12-speed-mechanical-rear-derailleur | https://www.biketiresdirect.com/product/sram-eagle-70-transmission-rear-derailleur
+SRAM XS-1275 cassette | the one upgrade worth buying, needs XD | https://www.competitivecyclist.com/sram-xg-1275-gx-eagle-transmission-12-speed-cassette
+SRAM XS-1270 cassette | fits an HG freehub | https://www.biketiresdirect.com/product/sram-xs-1270-eagle-transmission-cassette
+{{< /shop >}}
+
 ## What you get with each group
 
 Both are mechanical, cable-actuated versions of SRAM's T-Type Transmission. Both use the Full Mount derailleur that bolts straight to the frame, so they need a UDH-style frame. If you're not sure about yours, check the [SRAM UDH compatibility chart](/posts/udh-compatible-gravel-bikes-2026/).

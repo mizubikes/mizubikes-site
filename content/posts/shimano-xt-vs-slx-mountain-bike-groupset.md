@@ -1,7 +1,7 @@
 ---
-title: "Shimano XT vs SLX: SLX Is Gone, What to Buy in 2026"
+title: 'Shimano SLX vs XT vs Deore: What Replaced SLX in 2026'
 date: 2026-11-09
-description: "Shimano XT vs SLX in 2026: SLX is now Deore M7200, so the real choice is XT M8200 at about $640 or Deore M7200 at about $410 for the key parts."
+description: 'Shimano SLX is gone. Deore M7200 took its place at about $410 for the key parts, or XT M8200 is about $640. Weights, prices and which one to buy.'
 slug: shimano-xt-vs-slx-mountain-bike-groupset
 categories: ["Mountain"]
 tags: ["Shimano XT", "Shimano SLX", "Deore M7200", "MTB drivetrain", "groupset"]
@@ -16,6 +16,13 @@ draft: false
 *Mizubikes may earn a commission from links in this post.*
 
 **Quick answer:** Shimano XT vs SLX isn't a straight fight anymore. Shimano retired the SLX name in 2026 and moved its slot into Deore M7200. If you want the best mechanical Shimano drivetrain, buy XT M8200. If you want most of the shifting for roughly $230 less, buy Deore M7200 parts.
+
+{{< shop title="Check current prices" >}}
+Shimano XT M8200 rear derailleur | alloy cage, the one to splurge on | https://www.competitivecyclist.com/shimano-deore-xt-rd-m8200-rear-derailleur
+Shimano Deore M7200 rear derailleur | the SLX replacement | https://www.competitivecyclist.com/shimano-deore-rd-m7200-rear-derailleur | https://www.biketiresdirect.com/product/shimano-deore-rd-m7200-mechanical-rear-derailler
+Shimano Deore M7200 cassette | 10-51T | https://www.competitivecyclist.com/shimano-deore-cs-m7200-12-speed-cassette
+Shimano XT M8100 cassette | the previous XT, lighter than Deore | https://www.competitivecyclist.com/shimano-xt-cs-m8100-12-speed-cassette
+{{< /shop >}}
 
 ## What happened to SLX
 

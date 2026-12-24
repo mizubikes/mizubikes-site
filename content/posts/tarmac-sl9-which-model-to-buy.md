@@ -38,7 +38,7 @@ All models come on 30mm tires: S-Works Turbo on the Comp and Expert, and Turbo C
 
 ## What changes as you go up
 
-**Frame.** The S-Works gets FACT 12r carbon. Everything else gets FACT 10r, which Specialized says matches the 12r's stiffness and ride feel but weighs more. The claimed difference is about 135g (822g vs 687g for a 56cm frame), and Velo reported the 10r even heavier at 882g. Either way, the shapes are identical, so the aero performance should be the same. You're paying for frame weight, not speed.
+**Frame.** The S-Works gets FACT 12r carbon. Everything else gets FACT 10r, which Specialized says matches the 12r's stiffness and ride feel but weighs more. The claimed difference is about 135g (822g vs 687g for a 56cm frame), and Velo reported the 10r even heavier at 882g. Either way, the shapes are identical, so the aero performance should be the same. You're paying for frame weight, not speed. For a real number, see [what an S-Works SL9 frame weighs on the scale](/posts/tarmac-sl9-actual-frame-weight/).
 
 **Wheels.** This is the biggest jump in the lineup. The Comp's DT Swiss R470 alloy wheels are a big part of why it weighs almost 600g more than the Expert, which gets carbon Roval C38s. The S-Level and S-Works step up again to Roval's Rapide wheels.
 
@@ -73,7 +73,7 @@ The Comp-to-Expert step is the best value in the lineup by a wide margin. You ge
 
 ## Should you just buy an SL8 instead?
 
-Maybe. The SL9 is an evolution, not a revolution. I went through what actually changed in [Tarmac SL9 vs SL8](/posts/specialized-tarmac-sl9-launch/). With the SL9 out, discounted SL8s are a strong buy this winter, and my [bike deals page](/bike-deals/) tracks current sales, updated every morning. Considering a frameset instead? I compared [the S-Works SL9 frameset with the Canyon Aeroad CFR](/posts/canyon-aeroad-cfr-vs-tarmac-sl9/). And if you'd rather build one from parts, I worked out [whether a custom SL8 build is cheaper than a complete](/posts/specialized-sl8-complete-vs-custom-build-cost/).
+Maybe. The SL9 is an evolution, not a revolution. I went through what actually changed in [Tarmac SL9 vs SL8](/posts/specialized-tarmac-sl9-launch/), and whether it's [worth upgrading if you already have an SL8](/posts/tarmac-sl8-vs-sl9-worth-upgrading/). With the SL9 out, discounted SL8s are a strong buy this winter, and my [bike deals page](/bike-deals/) tracks current sales, updated every morning. Considering a frameset instead? I compared [the S-Works SL9 frameset with the Canyon Aeroad CFR](/posts/canyon-aeroad-cfr-vs-tarmac-sl9/). And if you'd rather build one from parts, I worked out [whether a custom SL8 build is cheaper than a complete](/posts/specialized-sl8-complete-vs-custom-build-cost/).
 
 ## How my SL8 and Aeroad compare
 

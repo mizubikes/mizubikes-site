@@ -1,7 +1,7 @@
 ---
-title: "SRAM Eagle 90 vs Shimano XT M8200: Which to Buy"
+title: 'SRAM Eagle 90 vs Shimano XT (M8200): Price, Weight and Verdict'
 date: 2026-11-11
-description: "SRAM Eagle 90 vs Shimano XT: the new XT M8200 is cheaper and lighter, but Eagle 90 is tougher and rebuildable. Here's who should buy which."
+description: 'Shimano XT M8200 costs less, weighs less and fits any hanger. SRAM Eagle 90 is tougher and rebuildable but needs a UDH frame. Prices and weights by part.'
 slug: sram-eagle-90-vs-shimano-xt
 categories: ["Mountain"]
 tags: ["SRAM Eagle 90", "Shimano XT", "MTB drivetrain", "mechanical groupset", "UDH"]
@@ -16,6 +16,12 @@ draft: false
 *Mizubikes may earn a commission from links in this post.*
 
 **Quick answer:** For most riders on a normal derailleur-hanger frame, Shimano's new XT M8200 mechanical is the better buy. It's cheaper, lighter, and reviewers say it has the nicer shifter feel. Pick SRAM Eagle 90 Transmission if your frame is UDH and you want a tougher, rebuildable derailleur that shifts well under load.
+
+{{< shop title="Check current prices" >}}
+Shimano XT M8200 rear derailleur | fits any derailleur hanger | https://www.competitivecyclist.com/shimano-deore-xt-rd-m8200-rear-derailleur
+SRAM Eagle 90 rear derailleur | needs a UDH frame | https://www.competitivecyclist.com/sram-eagle-90-t-type-12-speed-mechanical-rear-derailleur
+SRAM Eagle 90 groupset | the full kit, needs a UDH frame | https://www.competitivecyclist.com/sram-eagle-90-t-type-dub-groupset
+{{< /shop >}}
 
 This comparison changed in June 2026. Shimano launched the XT M8200 groupset with a Di2 derailleur and shifter, then added a cable-actuated version for 2026. So the old "Eagle 90 vs XT M8100" arguments are out of date. The right matchup now is Eagle 90 against the XT M8200 mechanical.
 

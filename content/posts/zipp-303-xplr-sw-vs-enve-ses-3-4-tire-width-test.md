@@ -38,6 +38,13 @@ So I measured it. Same tire, same bike, two rims with very different internal wi
 
 Both are hookless rims, so tire choice and pressure limits matter. Check each rim maker's approved tire list before you copy this setup.
 
+{{< shop title="The wheels and tires I tested" >}}
+Zipp 303 XPLR SW | 32mm internal | https://www.competitivecyclist.com/zipp-303-xplr-sw-carbon-wheel-tubeless | https://www.biketiresdirect.com/product/zipp-303-xplr-sw-disc-brake-carbon-wheels
+ENVE SES 3.4 | 25mm internal | https://www.competitivecyclist.com/enve-ses-3.4-disc-wheel
+Specialized Tracer TLR | 50c, the rear tire I measured | https://www.competitivecyclist.com/specialized-tracer-tlr-tire
+Schwalbe Thunder Burt | 2.1", up front | https://www.biketiresdirect.com/product/schwalbe-thunder-burt-super-race-29-inch-mtb-tire
+{{< /shop >}}
+
 ## The results
 
 | Rim | Internal width | 25 psi | 50 psi |

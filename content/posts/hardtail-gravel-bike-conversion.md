@@ -14,6 +14,13 @@ cover:
 
 > **Update (October 2026): this build is finished.** The final bike ended up different from the plan below. It got drop bars right away, a Niner RDO rigid fork instead of the ENVE, and SRAM Rival XPLR AXS with Garbaruk's 13-speed 10-52 cassette instead of a GX Eagle mix. It weighs 18 lb 7 oz with pedals. The full parts list, weight and ride impressions are in **[Mountain Bike to Gravel Bike Conversion: Garbaruk 10-52 13-Speed Build](/posts/mtb-to-gravel-garbaruk-10-52/)**, and I later tested 2.35" tires on it in **[I Put 2.35" MTB Tires on My Drop Bar Gravel Bike](/posts/2-35-mtb-tires-drop-bar-gravel-bike/)**. The rest of this post is the original plan, and the reasoning still holds.
 
+{{< shop title="What ended up on my build" >}}
+SRAM Rival XPLR rear derailleur | 13-speed, works with the Garbaruk 10-52 | https://www.competitivecyclist.com/sram-rival-e1-xplr-axs-13-speed-rear-derailleur | https://www.biketiresdirect.com/product/sram-rival-axs-e1-xplr-13-speed-rear-derailleur
+SRAM Rival E1 shift/brake levers | wireless drop bar shifting | https://www.competitivecyclist.com/sram-rival-e1-axs-shift-brake-system
+Schwalbe Thunder Burt | 29 x 2.25", what I run | https://www.biketiresdirect.com/product/schwalbe-thunder-burt-super-race-29-inch-mtb-tire
+Wolf Tooth post to flat mount adapter | lets you use road calipers | https://www.amazon.com/s?k=Wolf+Tooth+post+mount+to+flat+mount+adapter&tag=mizubikes-web-20
+{{< /shop >}}
+
 {{< figure src="/wp-content/uploads/2025/04/IMG_1597-2.webp" alt="Cannondale Scalpel HT hardtail gravel bike conversion" caption="The Scalpel HT at the start of the conversion" >}}
 
 Gravel bikes are all the rage—but what if you already have a capable hardtail mountain bike frame sitting in your garage? That’s the question I asked before starting a **hardtail gravel bike conversion** using a **Cannondale Scalpel HT**.

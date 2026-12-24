@@ -1,7 +1,7 @@
 ---
-title: 'Canyon Aeroad CFR vs Tarmac SL9: Which Frameset?'
+title: 'Canyon Aeroad vs Tarmac SL9: Weight, Price and My Pick'
 date: 2026-11-19T07:00:00-08:00
-description: 'Canyon Aeroad CFR vs S-Works Tarmac SL9 framesets compared: weight, aero, what comes in the box, real cost to build, and which one I would buy.'
+description: 'The S-Works Tarmac SL9 frame is about 270g lighter. The Aeroad CFR kit costs about $1,850 less and includes the cockpit and Dura-Ace levers and brakes.'
 slug: canyon-aeroad-cfr-vs-tarmac-sl9
 categories:
 - Road
@@ -71,7 +71,7 @@ The SL9 uses Specialized's one-piece Roval Rapide cockpit, which your dealer can
 
 Neither of these is a bad-handling bike. Reviewers describe the latest Aeroad as very stiff, razor-sharp and smooth on fast roads. The SL9 kept the SL8's geometry, and first rides say it handles the same way: predictable, calm at speed and quick in corners.
 
-I haven't ridden either one, so I'm going by the reviews and the numbers. The pattern is clear, though: the Aeroad is the flat-road and sprint specialist, and the SL9 is the bike that does everything well, especially climbing.
+This part goes by the reviews and the numbers. My own time on an Aeroad and an SL8 is [further down](#how-my-sl8-and-aeroad-compare). The pattern is clear, though: the Aeroad is the flat-road and sprint specialist, and the SL9 is the bike that does everything well, especially climbing.
 
 ## Maintenance and compatibility
 
@@ -85,7 +85,7 @@ If I find them at similar prices, the SL9. Weight matters on the long climbs aro
 
 But at current prices, the Aeroad CFR frame kit is hard to argue with. You get an independently tested, very fast aero frame plus the cockpit, seatpost and Dura-Ace Di2 levers and brakes for far less than the SL9 frameset on its own. If you mostly ride fast, flat or rolling roads, it's the better value by a wide margin.
 
-I'm watching both for deals. Canyon runs member pricing and outlet deals, and Specialized framesets show up on sale at dealers. I'm tracking those on my [Specialized deals page](/bike-deals/specialized/) and the main [bike deals page](/bike-deals/). If you're deciding which SL9 build to get instead of a frameset, see [Tarmac SL9 Comp vs Expert vs S-Level vs S-Works](/posts/tarmac-sl9-which-model-to-buy/), and for what changed from the last generation, [Tarmac SL9 vs SL8](/posts/specialized-tarmac-sl9-launch/).
+I'm watching both for deals. Canyon runs member pricing and outlet deals, and Specialized framesets show up on sale at dealers. I'm tracking those on my [Specialized deals page](/bike-deals/specialized/) and the main [bike deals page](/bike-deals/). If you're deciding which SL9 build to get instead of a frameset, see [Tarmac SL9 Comp vs Expert vs S-Level vs S-Works](/posts/tarmac-sl9-which-model-to-buy/), and for what changed from the last generation, [Tarmac SL9 vs SL8](/posts/specialized-tarmac-sl9-launch/). I also have [the actual weight of an SL9 frame](/posts/tarmac-sl9-actual-frame-weight/). If you like Canyon but want something more comfortable, here's my look at the [Endurace CFR](/posts/canyon-endurace-cfr-2026/).
 
 ## How my SL8 and Aeroad compare
 

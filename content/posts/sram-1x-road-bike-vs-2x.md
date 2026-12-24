@@ -20,6 +20,8 @@ cover:
 draft: false
 ---
 
+**Quick answer:** For most road riders, 2x is still the more complete setup. 1x works on the road if your frame has UDH and you use SRAM's 13-speed XPLR: a 48T ring with the 10-46 cassette keeps the same top gear as a 48/35 double and gives up only a little at the bottom.
+
 If you've been watching professional racing over the last few years, you've probably noticed more riders lining up to flat stages with a single chainring up front. Jonas Vingegaard has made it almost a signature — swapping to a 1x setup on stages where the terrain doesn't demand the range of a full 2x drivetrain. The question worth asking is what those setups actually look like, why pros can get away with them, and whether any of that translates to the rest of us.
 
 {{< youtube qauqcUmMGio >}}
@@ -74,6 +76,12 @@ Where XPLR makes sense is if your riding doesn't demand sustained high-speed fla
 What Vingegaard is doing is interesting to watch. It's also purpose-built for a flat stage at race pace, swapped off the bike before the mountains. The XPLR version is the one that makes sense for the rest of us — but only on the right bike.
 
 If your frame has UDH, the two parts that make the XPLR setup work are the [SRAM Force AXS XPLR rear derailleur](https://amzn.to/4r7suZV) and the [XG-1371 XPLR 10-46 cassette](https://amzn.to/4xO86iQ).
+
+{{< shop title="Shop 1x or 2x" >}}
+SRAM Force XPLR rear derailleur | 13-speed, needs a UDH frame | https://www.competitivecyclist.com/sram-force-e1-xplr-axs-13-speed-rear-derailleur | https://amzn.to/4r7suZV
+SRAM Force XPLR cassette | 10-46T, 13-speed | https://www.biketiresdirect.com/product/sram-force-xplr-xg-1371-e1-13-speed-cassette | https://amzn.to/4xO86iQ
+SRAM Force E1 2x groupset | if you decide to stay 2x | https://www.competitivecyclist.com/sram-force-e1-axs-2x-hrd-groupset
+{{< /shop >}}
 
 I ended up building one: my [SuperSix Evo with 13-speed Force XPLR 1x](/posts/cannondale-supersix-evo-2026-xplr-1x-build/). The cog-by-cog comparison is in [1x vs 2x Road Gearing: What You Actually Give Up](/posts/1x-vs-2x-road-gearing-sram-xplr-13-speed/), and [check your dropout](/posts/udh-sram-1x13-gravel-frame-compatibility/) before you buy a Full Mount derailleur.
 

@@ -17,6 +17,13 @@ draft: false
 
 **Quick answer:** For gravel tire width 40mm vs 45mm vs 50mm, 45mm is the best default for most riders. Pick 40mm if your rides are mostly pavement and hardpack, and 50mm if the terrain is rough, loose or loaded with bikepacking gear. The gaps between these sizes are smaller than the gaps between a good tire and a bad one.
 
+{{< shop title="Tires in this post" >}}
+Schwalbe G-One RS Pro | semi-slick, 40, 45 and 50mm | https://www.biketiresdirect.com/product/schwalbe-g-one-rs-pro-700c-gravel-tire
+Maxxis Reaver 45mm | what I ran front and rear on my Crux | https://www.biketiresdirect.com/product/maxxis-reaver-700c-gravel-tire
+Specialized Tracer TLR | the 50mm I run in the rear | https://www.competitivecyclist.com/specialized-tracer-tlr-tire
+Schwalbe Thunder Burt | the 2.1" I run up front | https://www.biketiresdirect.com/product/schwalbe-thunder-burt-super-race-29-inch-mtb-tire
+{{< /shop >}}
+
 ## Gravel tire width 40mm vs 45mm vs 50mm at a glance
 
 The table below pairs each width with what it suits. The weights are claimed figures for one tire family, the Schwalbe G-One RS Pro, so you can see how much each step costs. Other tires will differ.

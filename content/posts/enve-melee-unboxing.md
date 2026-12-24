@@ -1,9 +1,9 @@
 ---
-title: 'ENVE Melee Frameset Weight and Unboxing: Still Worth It?'
+title: 'ENVE Melee Frame Weight: 917g on My Scale vs 850g Claimed'
 date: 2026-05-13
 videoDate: 2026-05-12
 lastmod: 2026-11-01
-description: 'ENVE Melee frameset weight, measured: 917g frame with hanger and 423g uncut fork, vs 850g claimed. Unboxing and whether it still makes sense.'
+description: 'I weighed an ENVE Melee frameset: 917g for the frame with hanger and 423g for the uncut fork, vs 850g claimed. Unboxing video and whether it still makes sense.'
 categories:
 - Road
 tags:
@@ -18,6 +18,8 @@ cover:
   relative: false
 relative: false
 ---
+
+**Quick answer:** My ENVE Melee frame weighed 917g with the hanger, against ENVE's 850g claim. The uncut fork weighed 423g.
 
 The ENVE Melee came out four years ago and it's still one of the most talked-about premium framesets on the market. In this video we unbox the Damascus colorway, go through what's included, and put both the frame and fork on the scale to see how they stack up against claimed weights.
 

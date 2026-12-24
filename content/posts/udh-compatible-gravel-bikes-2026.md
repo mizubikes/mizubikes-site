@@ -127,6 +127,13 @@ Several big gravel launches came after May, and they weren't on the Bike Finder 
 
 If your frame is on the list and you're going 13-speed, the two parts that make it work are the [SRAM Force AXS XPLR rear derailleur](https://amzn.to/4r7suZV), which bolts straight to the UDH dropout with no hanger, and the [XG-1371 XPLR 10-46 cassette](https://amzn.to/4xO86iQ). If you're running a regular hanger-mount derailleur on a UDH frame instead, a spare hanger is cheap insurance. Wolf Tooth makes a [Universal Derailleur Hanger](https://www.amazon.com/s?k=Wolf+Tooth+Universal+Derailleur+Hanger+UDH&tag=mizubikes-web-20) that fits any UDH frame.
 
+{{< shop title="Parts for a UDH frame" >}}
+SRAM Force XPLR rear derailleur | 13-speed, needs a UDH frame | https://www.competitivecyclist.com/sram-force-e1-xplr-axs-13-speed-rear-derailleur | https://amzn.to/4r7suZV
+SRAM Rival XPLR rear derailleur | same 13 speeds for less money | https://www.competitivecyclist.com/sram-rival-e1-xplr-axs-13-speed-rear-derailleur | https://www.biketiresdirect.com/product/sram-rival-axs-e1-xplr-13-speed-rear-derailleur
+SRAM Force XPLR cassette | 10-46T, 13-speed | https://www.biketiresdirect.com/product/sram-force-xplr-xg-1371-e1-13-speed-cassette | https://amzn.to/4xO86iQ
+SRAM Universal Derailleur Hanger | the spare to carry | https://www.competitivecyclist.com/sram-universal-derailleur-hanger
+{{< /shop >}}
+
 If you've already built one of these up, here's mine for reference: a [13-speed Force XPLR 1x road build](/posts/cannondale-supersix-evo-2026-xplr-1x-build/) and a [hardtail gravel conversion with Garbaruk's 10-52](/posts/mtb-to-gravel-garbaruk-10-52/).
 
 ## How 13-speed XPLR worked on my bikes

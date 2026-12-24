@@ -1,8 +1,8 @@
 ---
-title: 'Buying a Used Bike? Brands with Transferable Warranties'
+title: 'Which Bike Warranties Transfer to a Second Owner?'
 date: '2025-02-25T16:00:00+00:00'
 lastmod: 2026-11-01
-description: 'Which bike brands'' warranties transfer to a second owner? Trek, Specialized, Santa Cruz, Ibis and Cannondale compared, and how to lower the risk of buying used.'
+description: 'Buying used? Trek gives second owners 3 years and Specialized 2. Santa Cruz, Ibis and Cannondale frame warranties stay with the first owner. What to check.'
 url: /transferable-warranties/
 categories:
 - Guides
@@ -13,6 +13,8 @@ cover:
   image: /wp-content/uploads/2025/02/Image-2-20-25-at-1.53 PM.jpeg
   relative: false
 ---
+
+**Quick answer:** Of the five brands here, Trek and Specialized cover second owners. Trek gives you three years on the frame and fork, and Specialized gives you two, both counted from the original purchase date. Santa Cruz, Ibis and Cannondale keep the frame warranty with the first owner, though Cannondale's one-year component warranty does transfer. Get the original receipt either way.
 
 Buying a bike can be a significant investment, especially if you’re considering a high-end model. But did you know you can **save a lot of money** by buying a **used bike** instead of a brand new one? Not only can you find great deals, but purchasing a used bike also allows you to access top-tier models at a fraction of the original price. However, many potential buyers hesitate because of concerns about risks, such as frame issues or worn-out components. The good news is that **transferable warranties** can help **mitigate those risks** and ensure peace of mind while saving money.
 
