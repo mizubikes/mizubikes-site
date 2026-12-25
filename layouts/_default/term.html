@@ -25,7 +25,7 @@
   {{- $p := . }}
   <a href="{{ .RelPermalink }}" class="mb-card">
     {{- with .Params.cover.image }}
-    <img src="{{ . }}" alt="{{ $p.Params.cover.alt | default $p.Title }}" loading="lazy">
+    <img src="{{ partial "thumb.html" . }}" alt="{{ $p.Params.cover.alt | default $p.Title }}" loading="lazy">
     {{- else }}
     <div class="mb-card-noimg" aria-hidden="true">mizu<span>bikes</span></div>
     {{- end }}

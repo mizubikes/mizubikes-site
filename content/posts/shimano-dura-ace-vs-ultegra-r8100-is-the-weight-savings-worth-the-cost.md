@@ -16,6 +16,12 @@ cover:
 
 If you're debating whether to upgrade from **Shimano Ultegra R8100 Di2** to **Dura-Ace R9200 Di2**, you're probably wondering: **Is the weight savings worth the extra cost?** In this post, we break down the weight differences for each component, the cost per gram saved, and whether Dura-Ace delivers the best bang for your buck.
 
+{{< shop title="Check current prices" >}}
+Shimano Dura-Ace R9200 crankset | the Dura-Ace crank | https://www.competitivecyclist.com/shimano-dura-ace-fc-r9200-crankset
+Shimano Ultegra R8100 crankset | the Ultegra crank | https://www.competitivecyclist.com/shimano-ultegra-fc-r8100-crankset
+Shimano Dura-Ace R9270 levers and brakes | Di2 shift/brake set | https://www.competitivecyclist.com/shimano-dura-ace-st-9270-di2-shift-brake-system
+{{< /shop >}}
+
 ## **Weight and Cost Comparison: Dura-Ace R9200 vs. Ultegra R8100**
 
 Shimano’s Dura-Ace groupset is its **top-tier** offering, boasting lighter materials, refined shifting, and marginal gains in performance. Meanwhile, Ultegra R8100 delivers **similar performance** but at a lower price point, making it an attractive choice for many riders.

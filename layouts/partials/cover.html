@@ -1,0 +1,19 @@
+{{- /* Post cover. Overrides the theme's: adds size attributes (no layout jump),
+       loads first, and marks charts so they're shown whole instead of cropped. */ -}}
+{{- with .cxt }}
+{{- if and .Params.cover.image (not $.isHidden) }}
+{{- $src := .Params.cover.image }}
+{{- $caption := .Params.cover.caption | default "" }}
+{{- $graphic := or (hasPrefix (lower $caption) "graphic") (hasPrefix (lower $caption) "chart") }}
+{{- $dims := "" }}
+{{- $file := printf "static%s" (strings.TrimPrefix "https://mizubikes.com" $src) }}
+{{- if and (hasPrefix $file "static/") (fileExists $file) (not (strings.HasSuffix $file ".svg")) }}
+  {{- with imageConfig (printf "/%s" $file) }}{{ $dims = printf "width=\"%d\" height=\"%d\"" .Width .Height }}{{ end }}
+{{- end }}
+<figure class="entry-cover{{ if $graphic }} entry-cover--graphic{{ end }}">
+  <img src="{{ $src }}" alt="{{ .Params.cover.alt | default $caption | plainify }}" {{ $dims | safeHTMLAttr }}{{ if $.IsSingle }} loading="eager" fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
+  {{- if $.IsSingle }}{{ with $caption }}
+  <figcaption>{{ . | markdownify }}</figcaption>{{ end }}{{ end }}
+</figure>
+{{- end }}
+{{- end }}

@@ -36,9 +36,20 @@
 
   {{- if .Content }}
   <div class="post-content">
-    {{- if not (.Param "disableAnchoredHeadings") }}
-    {{- partial "anchored_headings.html" .Content -}}
-    {{- else }}{{ .Content }}{{ end }}
+    {{- $body := .Content }}
+    {{- if not (.Param "disableAnchoredHeadings") }}{{ $body = partial "anchored_headings.html" .Content }}{{ end }}
+    {{- $body = string $body }}
+    {{- if eq .Type "posts" }}
+      {{- /* quick answer gets its own box; jump list goes just before the first heading */ -}}
+      {{- $body = replaceRE `<p><strong>(Quick|Short) answer:?</strong>:?` `<p class="mb-quick"><strong>$1 answer:</strong>` $body 1 }}
+      {{- $body = replaceRE `<p><em>(Mizubikes may earn a commission[^<]*)</em></p>` `<p class="mb-disc">$1</p>` $body 1 }}
+      {{- $jump := string (partial "jump-list.html" .) }}
+      {{- $bits := split $body "<h2" }}
+      {{- if and $jump (gt (len $bits) 1) }}
+        {{- $body = printf "%s%s<h2%s" (index $bits 0) $jump (delimit (after 1 $bits) "<h2") }}
+      {{- end }}
+    {{- end }}
+    {{- $body | safeHTML }}
   </div>
   {{- end }}
   {{- if eq .Type "posts" }}{{ partial "author-box.html" . }}{{ end }}

@@ -6,6 +6,10 @@
 {{- if not .Date.IsZero -}}
 {{- $parts = $parts | append (printf "<span title='%s'>%s</span>" (.Date) (.Date | time.Format ":date_long")) -}}
 {{- end -}}
+{{- /* shown only when a post sets lastmod itself, at least a week after publishing */ -}}
+{{- if and .Params.lastmod (not .Date.IsZero) (gt .Lastmod (.Date.AddDate 0 0 7)) -}}
+{{- $parts = $parts | append (printf "<span class=\"mb-updated\">Updated %s</span>" (.Lastmod | time.Format "Jan 2, 2006")) -}}
+{{- end -}}
 {{- if and (.Param "ShowReadingTime") (ge .ReadingTime 4) -}}
 {{- $parts = $parts | append (printf "<span>%d min read</span>" .ReadingTime) -}}
 {{- end -}}

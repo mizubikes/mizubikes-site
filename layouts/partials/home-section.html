@@ -13,7 +13,7 @@
     {{- $p := . }}
     <a href="{{ .RelPermalink }}" class="mb-card">
       {{- with .Params.cover.image }}
-      <img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy">
+      <img src="{{ partial "thumb.html" . }}" alt="{{ $p.Title }}" loading="lazy">
       {{- end }}
       <div class="mb-cat">{{ partial "cat-badge.html" . }}</div>
       <div class="mb-card-title">{{ .Title | safeHTML }}</div>

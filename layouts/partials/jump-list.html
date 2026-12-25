@@ -1,0 +1,13 @@
+{{- /* "In this post" list of h2 headings. Only on posts with 4 or more. */ -}}
+{{- $hs := slice }}
+{{- range .Fragments.Headings }}
+  {{- if eq .Level 2 }}{{ $hs = $hs | append . }}{{ end }}
+  {{- range .Headings }}{{ if eq .Level 2 }}{{ $hs = $hs | append . }}{{ end }}{{ end }}
+{{- end }}
+{{- $skip := slice "Sources" "Source" }}
+{{- $list := slice }}{{ range $hs }}{{ if not (in $skip (string (.Title | plainify | strings.TrimSpace))) }}{{ $list = $list | append . }}{{ end }}{{ end }}
+{{- if ge (len $list) 4 }}
+<details class="mb-jump"><summary>In this post</summary><ul>
+{{- range $list }}<li><a href="#{{ .ID }}">{{ .Title | safeHTML }}</a></li>{{ end -}}
+</ul></details><script>if(matchMedia('(min-width:769px)').matches)document.currentScript.previousElementSibling.open=true</script>
+{{- end }}

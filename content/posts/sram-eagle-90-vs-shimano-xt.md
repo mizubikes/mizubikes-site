@@ -1,6 +1,7 @@
 ---
 title: 'SRAM Eagle 90 vs Shimano XT (M8200): Price, Weight and Verdict'
 date: 2026-11-11
+lastmod: 2026-12-25
 description: 'Shimano XT M8200 costs less, weighs less and fits any hanger. SRAM Eagle 90 is tougher and rebuildable but needs a UDH frame. Prices and weights by part.'
 slug: sram-eagle-90-vs-shimano-xt
 categories: ["Mountain"]
@@ -58,7 +59,7 @@ If you only need a new derailleur and shifter, [a Shimano XT M8200 rear deraille
 
 Both derailleurs are heavier than their predecessors. Even so, the XT mech undercuts Eagle 90 by about 30 g. Freehub measured the XT derailleur at 360 g, its 9-45T cassette at 426 g, and the shifter with cable at 131 g. Pinkbike weighed the Eagle 90 derailleur at 395 g.
 
-The bigger gap is the crank. Flow listed the XT M8200 crank at 609 g with 170 mm arms and a 32T ring, no bottom bracket. The Eagle 90 crank is 825 g. That's a 165 mm crank, so the real gap is a bit wider on equal arm lengths. SRAM's complete Eagle 90 group totals 2,085 g. I don't have a verified total for the M8200 build. In my earlier post, XT M8100 was 1,743 g, and the M8200 derailleur is heavier than the M8100's. Expect Shimano to stay a few hundred grams lighter overall.
+The bigger gap is the crank. Flow listed the XT M8200 crank at 609 g with 170 mm arms and a 32T ring, no bottom bracket. The Eagle 90 crank is 825 g. That's a 165 mm crank, so the real gap is a bit wider on equal arm lengths. SRAM's complete Eagle 90 group totals 2,085 g. Flow's own complete-drivetrain weights are closer: 1,846 g for XT M8200 with a 32T ring and 10-51T cassette, against 1,971 g for Eagle 90, both without a bottom bracket. That puts XT about 125 g lighter.
 
 ## Shifting feel and durability
 

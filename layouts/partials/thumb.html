@@ -1,0 +1,6 @@
+{{- /* Small version of a cover image for lists (made by scripts/make_thumbs.py).
+       Arg: image path. Falls back to the full image when there's no thumbnail yet. */ -}}
+{{- $out := . -}}
+{{- $t := printf "/thumbs%s.webp" (strings.TrimSuffix (path.Ext .) .) -}}
+{{- if and (hasPrefix . "/") (fileExists (printf "static%s" $t)) }}{{ $out = $t }}{{ end -}}
+{{- return $out -}}

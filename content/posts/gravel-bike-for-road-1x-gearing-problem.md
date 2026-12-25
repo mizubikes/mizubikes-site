@@ -20,13 +20,13 @@ cover:
 draft: false
 ---
 
+**Quick answer:** A gravel bike can work as a road bike, but a 1x drivetrain can't give you both a low climbing gear and a road top end. A typical gravel setup, a 40T ring with SRAM's 10-46 cassette, tops out at about 29.5 mph at 90 rpm. A road 52x11 gets you about 35 mph. Going up to a 46T ring fixes the top end, but your lowest gear becomes 1:1. A second wheelset with a different cassette doesn't fully solve it either. If you really want one bike for everything, a 2x gravel drivetrain gets closest.
+
 The one-bike-for-everything idea gets more tempting every year. Gravel bikes are lighter, frames like the [Crux 5](/posts/crux-5-quiver-killer-road-bike/) weigh about the same as a road frame, and a second set of wheels with road tires seems like all you need. Tires and weight aren't really the problem anymore. Gearing is.
 
 Almost every gravel bike now comes 1x. And 1x is great. It's simple, quiet, there's no front derailleur to clog with mud, and I run it on my own bikes. But a single chainring makes you choose. Size it for steep gravel climbs and you run out of gears on fast road riding. Size it for the road and your low gear isn't low enough for gravel.
 
 *Mizubikes may earn a commission from links in this post.*
-
-**Quick answer:** A gravel bike can work as a road bike, but a 1x drivetrain can't give you both a low climbing gear and a road top end. A typical gravel setup, a 40T ring with SRAM's 10-46 cassette, tops out at about 29.5 mph at 90 rpm. A road 52x11 gets you about 35 mph. Going up to a 46T ring fixes the top end, but your lowest gear becomes 1:1. A second wheelset with a different cassette doesn't fully solve it either. If you really want one bike for everything, a 2x gravel drivetrain gets closest.
 
 ## The numbers
 

@@ -1,7 +1,7 @@
 ---
 title: 'Which Bike Warranties Transfer to a Second Owner?'
 date: '2025-02-25T16:00:00+00:00'
-lastmod: 2026-11-01
+lastmod: 2026-12-23
 description: 'Buying used? Trek gives second owners 3 years and Specialized 2. Santa Cruz, Ibis and Cannondale frame warranties stay with the first owner. What to check.'
 url: /transferable-warranties/
 categories:

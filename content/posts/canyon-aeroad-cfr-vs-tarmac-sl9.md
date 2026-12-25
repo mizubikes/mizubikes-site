@@ -1,6 +1,7 @@
 ---
 title: 'Canyon Aeroad vs Tarmac SL9: Weight, Price and My Pick'
 date: 2026-11-19T07:00:00-08:00
+lastmod: 2026-12-23
 description: 'The S-Works Tarmac SL9 frame is about 270g lighter. The Aeroad CFR kit costs about $1,850 less and includes the cockpit and Dura-Ace levers and brakes.'
 slug: canyon-aeroad-cfr-vs-tarmac-sl9
 categories:
@@ -22,6 +23,10 @@ draft: false
 I'm watching deals on two road framesets right now: a Canyon Aeroad CFR and an S-Works Tarmac SL9. They're both top-tier race frames from brands with WorldTour teams, and both would build into a Dura-Ace bike well under the price of a stock S-Works. But they get there in very different ways, and the price tags don't tell the whole story. Here's how I'm comparing them.
 
 **Quick answer:** The S-Works Tarmac SL9 is the lighter, more all-round race frame, about 270g lighter than the Aeroad, with a threaded bottom bracket and the Tarmac handling everyone likes. The Aeroad CFR is the pure aero bike, and its frame kit is a much better deal: it comes with the cockpit, seatpost and Dura-Ace Di2 levers and brakes for a lot less than the SL9 frameset alone. If you ride big climbs, the SL9. If you ride fast, flat and rolling roads and want the most bike for the money, the Aeroad.
+
+{{< shop title="Check the current SL9 price" >}}
+Specialized S-Works Tarmac SL9 frameset | frame, fork and seatpost | https://www.competitivecyclist.com/specialized-s-works-tarmac-sl9-frameset
+{{< /shop >}}
 
 ## Aeroad CFR vs Tarmac SL9 at a glance
 

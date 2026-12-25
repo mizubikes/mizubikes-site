@@ -40,7 +40,7 @@ params:
     safari_pinned_tab: /favicon.svg
     disableHLJS: true
   footer:
-    text: 'As an Amazon Associate I earn from qualifying purchases. [Gravel](/gravel-bikes/) · [Mountain](/mountain-bikes/) · [Road](/road-bikes/) · [Deals by brand](/bike-deals/brands/) · [About](/about/) · [Contact](/contact/) · [Privacy Policy](/privacy-policy/)'
+    text: 'As an Amazon Associate I earn from qualifying purchases. [Gravel](/gravel-bikes/) · [Mountain](/mountain-bikes/) · [Road](/road-bikes/) · [Deals by brand](/bike-deals/brands/) · [Real bike weights](/posts/real-bike-weights/) · [How I test](/how-i-test/) · [About](/about/) · [Contact](/contact/) · [Privacy Policy](/privacy-policy/)'
 related:
   includeNewer: true
   threshold: 20

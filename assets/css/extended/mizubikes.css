@@ -778,3 +778,48 @@ p.mb-author-text a:hover { color: #1B8FAB; }
 .post-content .mb-shop-links a { display: inline-block; padding: 7px 12px; border-radius: 5px; background: #14728a; color: #fff; font-size: 0.85rem; font-weight: 600; text-decoration: none; box-shadow: none; }
 .post-content .mb-shop-links a:hover { background: #0f5a6d; color: #fff; }
 .post-content .mb-shop-disc { font-size: 0.78rem; color: var(--secondary); padding-top: 6px; }
+
+/* ===== Site review, Dec 25 2026 ===== */
+/* Post cover: same width as the text so the first paragraph shows sooner; charts are never cropped */
+.post-single .entry-cover { max-width: 780px; margin-left: auto; margin-right: auto; }
+.post-single .entry-cover img { height: auto; max-height: 400px; }
+.post-single .entry-cover--graphic img { max-height: none; object-fit: contain; }
+@media (max-width: 768px) { .post-single .entry-cover img { max-height: 46vh; } .post-single .entry-cover--graphic img { max-height: none; } }
+/* Quick answer box */
+.post-content p.mb-quick { padding: 14px 18px; border-left: 4px solid #1B8FAB; border-radius: 8px; background: #e8f5f8; }
+/* In this post */
+.mb-jump { margin: 0 0 1.6rem; padding: 12px 18px; border: 1px solid var(--border); border-radius: 8px; font-size: 16px; }
+.mb-jump summary { font-weight: 700; cursor: pointer; }
+.mb-jump ul { margin: 8px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 28px; }
+.mb-jump li { margin: 0 0 6px; line-height: 1.4; break-inside: avoid; }
+.post-content .mb-jump a { color: #157a93; box-shadow: none; text-decoration: none; }
+.post-content .mb-jump a:hover { text-decoration: underline; }
+@media (max-width: 768px) { .mb-jump ul { columns: 1; } .mb-jump li { padding: 4px 0; } }
+.post-content h2 { scroll-margin-top: 16px; }
+/* Homepage: hero fills the height of the list beside it */
+@media (min-width: 769px) {
+  .mb-hero-main { max-height: none; min-height: 400px; }
+  .mb-hero-main img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+}
+.mb-intro { display: flex; align-items: center; gap: 14px; margin: 0 0 1.75rem; }
+.mb-intro p { margin: 0; font-size: 16px; line-height: 1.5; }
+.mb-intro-links { display: inline-flex; flex-wrap: wrap; gap: 2px 16px; margin-left: 6px; }
+.mb-intro-links a { color: #157a93; font-weight: 700; text-decoration: none; }
+.mb-intro-links a:hover { text-decoration: underline; }
+@media (max-width: 768px) { .mb-intro { align-items: flex-start; } .mb-intro-links { display: flex; margin: 6px 0 0; } }
+/* Phones: category lists as compact rows, like the homepage */
+@media (max-width: 768px) {
+  .mb-cat-grid .mb-card { display: grid; grid-template-columns: 110px 1fr; grid-template-rows: auto 1fr; column-gap: 0.75rem; }
+  .mb-cat-grid .mb-card img, .mb-cat-grid .mb-card .mb-card-noimg { grid-row: 1 / span 2; width: 110px; aspect-ratio: 4 / 3; margin: 0; }
+  .mb-cat-grid .mb-card .mb-card-noimg { font-size: 14px; }
+  .mb-cat-grid .mb-card-title { font-size: 16px; line-height: 1.3; margin: 0; }
+  .mb-cat-grid .mb-card-excerpt { display: none; }
+  .mb-cat-grid .mb-card-date { margin: 4px 0 0; }
+}
+.post-single .entry-cover:not(.entry-cover--graphic) img { max-height: 350px; }
+.post-content p.mb-disc { font-size: 14px; line-height: 1.5; color: var(--secondary); margin-bottom: 14px; }
+@media (max-width: 768px) {
+  .post-single .post-title { font-size: 30px; line-height: 1.18; }
+  .post-single .post-description { font-size: 16px; line-height: 1.45; }
+  .post-single .entry-cover:not(.entry-cover--graphic) img { max-height: 240px; }
+}

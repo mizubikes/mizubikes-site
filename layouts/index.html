@@ -38,6 +38,12 @@
 
 {{- partial "home-hero.html" (dict "featured" $featured "secondary" $secondary "heading" "h1") }}
 
+<div class="mb-intro">
+  {{ partial "author-avatar.html" (dict "size" "mb-avatar--md") }}
+  <p>I&rsquo;m {{ site.Params.author }}, an engineer in Southern California. I build, weigh and ride my own bikes, and this is where the numbers go.
+  <span class="mb-intro-links"><a href="/my-bikes/">My bikes</a><a href="/posts/real-bike-weights/">Real bike weights</a><a href="/how-i-test/">How I test</a></span></p>
+</div>
+
 {{- partial "deals/home-strip.html" . }}
 
 {{- partial "home-section.html" (index $built 0) }}

@@ -23,6 +23,11 @@ The Zipp 454 NSW has been around long enough that the internet has moved on to r
 
 The short answer: the rim hasn't aged. The hubs are a generation behind. And at that price, neither of those facts changes the conclusion much.
 
+{{< shop title="Check current prices" >}}
+Zipp 454 NSW | sold per wheel, check front or rear | https://www.competitivecyclist.com/zipp-454-nsw-carbon-disc-brake-wheel-tubeless
+Zipp 353 NSW | the shallower NSW, also sold per wheel | https://www.competitivecyclist.com/zipp-353-nsw-carbon-disc-brake-wheel-tubeless
+{{< /shop >}}
+
 {{< youtube HTDcB0-jHgg >}}
 
 ## What the 454 NSW Actually Is

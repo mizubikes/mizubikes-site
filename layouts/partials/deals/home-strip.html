@@ -8,6 +8,14 @@
     {{- $seen = $seen | append .category -}}
   {{- end -}}
 {{- end -}}
+{{- /* if none of the three is from a store that pays commission, the third spot goes to the best one that does */ -}}
+{{- $pays := slice "competitive-cyclist" "btd" "cannondale" -}}
+{{- $has := false }}{{ range $picks }}{{ if in $pays .store }}{{ $has = true }}{{ end }}{{ end -}}
+{{- if and (not $has) (ge (len $picks) 3) -}}
+  {{- $two := first 2 $picks -}}{{- $used := slice (index $two 0).category (index $two 1).category -}}{{- $swap := false -}}
+  {{- range ($d.top | default slice) -}}{{- if and (not $swap) (in $pays .store) (not (in $used .category)) -}}{{- $swap = . -}}{{- end -}}{{- end -}}
+  {{- if $swap }}{{ $picks = $two | append $swap }}{{ end -}}
+{{- end -}}
 {{- if ge (len $picks) 3 }}
 {{- $titles := dict -}}
 {{- range $d.categories }}{{ $titles = merge $titles (dict .key .title) }}{{ end -}}
@@ -22,7 +30,7 @@
   </div>
   <div class="dp-home-more">
     <a class="dp-home-btn" href="/bike-deals/">See {{ with $d.total_found }}all {{ lang.FormatNumber 0 . }}{{ else }}more{{ end }} deals today &rarr;</a>
-    <span class="dp-home-foot">Bikes, wheels, parts and gear · checked every morning{{ with $d.updated }} · last run {{ time.Format "Jan 2" . }}{{ end }}</span>
+    <span class="dp-home-foot">Bikes, wheels, parts and gear · checked every morning · some links pay me a commission{{ with $d.updated }} · last run {{ time.Format "Jan 2" . }}{{ end }}</span>
   </div>
 </div>
 {{- end }}

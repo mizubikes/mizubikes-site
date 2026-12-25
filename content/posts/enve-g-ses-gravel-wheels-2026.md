@@ -1,7 +1,7 @@
 ---
 title: 'ENVE G SES 4.5 vs 4.5 Pro vs 6.7 Pro: Which Gravel Wheel?'
 date: 2026-05-14
-lastmod: 2026-11-01
+lastmod: 2026-12-23
 description: 'ENVE G SES gravel wheels compared: the 4.5 Pro is lightest at 1,480g, the 6.7 Pro is 35mm wide and needs 44mm tires, and the 4.5 saves you $300.'
 slug: enve-g-ses-gravel-wheels-2026
 categories:
@@ -21,6 +21,11 @@ draft: false
 ---
 
 **Quick answer:** For most riders, the G SES 4.5 Pro is the one to get. It's the lightest at a claimed 1,480g and takes tires from 40mm up. The 6.7 Pro costs the same $3,100, but its 35mm rim needs a 44mm tire at minimum, so it's for fast courses and frames with room. The regular 4.5 uses the same rims as the 4.5 Pro, weighs 85g more and costs $300 less.
+
+{{< shop title="Check current prices" >}}
+ENVE G SES 4.5 Pro | lightest, tires from 40mm | https://www.competitivecyclist.com/enve-g-ses-4.5-pro-carbon-wheel-tubeless | https://www.biketiresdirect.com/product/enve-g-ses-45-pro-innerdrive-carbon-gravel-wheels
+ENVE G SES 6.7 Pro | 35mm internal, tires from 44mm | https://www.biketiresdirect.com/product/enve-g-ses-67-pro-innerdrive-carbon-gravel-wheels
+{{< /shop >}}
 
 ENVE just dropped its new G SES gravel wheel lineup, and the headline spec is going to make a lot of people do a double-take: a 35mm internal rim width on the flagship 6.7 Pro. That's wider than most mountain bike wheels from five years ago, on a gravel race wheelset. It's a bold statement, and ENVE is clearly not interested in incremental.
 

@@ -23,6 +23,11 @@ I ride a 54cm Tarmac SL8, so this one's personal. The SL9 is out, it looks great
 
 **Quick answer:** For most SL8 owners, no. The SL9 is about 4 watts more aero by Specialized's numbers, which works out to roughly 15 seconds per hour of riding. The frame weight, geometry, tire clearance and ride are basically the same. The upgrade makes sense if you want a UDH dropout for SRAM's newer drivetrains, if you race and every watt counts, or if you can sell your SL8 for close to what an SL9 costs you. Otherwise, the same money spent on wheels, tires or fit will make you faster.
 
+{{< shop title="Check current prices" >}}
+Specialized S-Works Tarmac SL9 frameset | UDH dropout, the new shape | https://www.competitivecyclist.com/specialized-s-works-tarmac-sl9-frameset
+Specialized S-Works Tarmac SL8 frameset | the last generation, often discounted | https://www.competitivecyclist.com/specialized-s-works-tarmac-sl8-frameset
+{{< /shop >}}
+
 ![Tarmac SL8 to SL9: 4 watts less drag, 2 grams heavier, about 15 seconds saved per hour](/images/tarmac-sl8-vs-sl9-upgrade.webp)
 *Graphic: Mizubikes*
 
