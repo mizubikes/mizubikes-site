@@ -10,7 +10,7 @@ cover:
   alt: "Factor Ostro VAM road bike mid-build in a workshop"
   caption: "Photo: Mizubikes"
   relative: false
-draft: false
+draft: true
 ---
 
 You've picked the frame and every part fits. Build day goes smoothest when you do it in an order where nothing has to come back apart, and when every bolt gets torqued to its spec. Here's the tool list and the sequence I'd follow. This wraps up my [bike building series](/bike-building/).

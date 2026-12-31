@@ -10,7 +10,7 @@ cover:
   alt: "Drop bar cockpit on the Cannondale Scalpel HT gravel conversion"
   caption: "Photo: Mizubikes"
   relative: false
-draft: false
+draft: true
 ---
 
 When you move to a new frame, you want your hands to end up where they were on the bike that already fits. The frame gets you close. The stem, spacers and bar close the rest of the gap. It's simple geometry, and doing the math before you order parts saves buying three stems. This is part of my [bike building series](/bike-building/).
