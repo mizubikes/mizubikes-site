@@ -12,6 +12,9 @@ cover:
   caption: "Lauf Seigla with the Grit suspension fork. Photo: [Lauf Cycles](https://www.laufcycles.com/product/lauf-seigla)"
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 **Quick answer:** If you want a gravel bike with a suspension fork, buy one that was designed around one: the Canyon Grizl CF 8 Rift, Obed GVR, Cannondale Topstone Carbon Lefty, Giant Revolt X, Lauf Seigla or, if you want rear travel too, the Trek CheckOUT. Adding a fork to a bike you already own still works on a lot of frames, but on the newest race bikes with hoses routed through the headset, like the Specialized Crux 5, it's no longer a simple swap.

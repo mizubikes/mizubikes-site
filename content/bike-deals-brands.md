@@ -5,4 +5,7 @@ layout: bike-deals-brand
 url: /bike-deals/brands/
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

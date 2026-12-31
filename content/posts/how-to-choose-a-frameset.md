@@ -11,6 +11,9 @@ cover:
   caption: "Photo: Mizubikes"
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 The frameset is the one part of a build you can't really change later. Everything else bolts on, but the frame decides what bottom bracket, headset, wheels, brakes and tires you can use, and how the bike rides. So it's worth a careful check before you buy, especially if it's a used frame or a good sale. Here's the list I'd go through. This is part of my [bike building series](/bike-building/).

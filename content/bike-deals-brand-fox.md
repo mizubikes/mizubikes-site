@@ -6,4 +6,7 @@ url: /bike-deals/fox/
 deal_brand: fox
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

@@ -6,4 +6,7 @@ url: /bike-deals/schwalbe/
 deal_brand: schwalbe
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

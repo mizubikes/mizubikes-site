@@ -11,6 +11,9 @@ cover:
   caption: "Zipp 303 XPLR SW. Photo: Zipp"
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 **Quick answer:** Under $700, the [Reserve 30 GR Alloy](https://competitivecyclist.g39l.net/NG7PLN) ($699) is the alloy wheelset I'd buy: 27mm internal width, DT 350 hubs and a lifetime warranty with crash replacement. The best first carbon set is the Roval Terra C III ($1,200). For racing, the Reserve 48|53 GR ($1,799) gets you most of the way to the $3,000 wheels for a lot less money.

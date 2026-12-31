@@ -1,7 +1,7 @@
 ---
 title: 'Pro Peloton Crank Lengths: Van der Poel, Pogačar, Ganna and 32 More'
 date: 2026-04-19
-lastmod: 2026-11-06
+lastmod: 2026-12-30T23:30:00-08:00
 description: 'Crank lengths for 35 pros: Van der Poel runs 172.5mm, Pogačar 165mm, Ganna 167.5mm and Vingegaard 160mm. Who is really going shorter, and why sprinters aren’t.'
 slug: pro-crank-length-trend
 categories:
@@ -22,7 +22,13 @@ Every few weeks there's another article about some pro going to shorter cranks. 
 
 But when you actually look at the data across the whole peloton, the story is more specific than that — and more useful.
 
----
+## What I run
+
+I ran 172.5mm cranks on my road bike for years. I tried 165s, and I didn't like how they felt standing up in a sprint. I know the data says you can make just as much power on shorter cranks, but it didn't work for me.
+
+I'm on 170mm now. Part of that is practical: 170mm is much easier to find for mountain bikes, so going to 170 lets me run the same length on every bike I own.
+
+## 35 pros, plotted
 
 {{< crank-chart >}}
 
@@ -31,8 +37,6 @@ But when you actually look at the data across the whole peloton, the story is mo
 For decades, crank length followed a simple formula: taller rider, longer crank. The accepted standard for an average-height male was 172.5mm, with bigger riders going to 175mm and climbers occasionally running 170mm. The logic was mechanical — longer lever arm, more torque. Indurain was famously on 180mm for TTs. Pantani reportedly used 180mm in the mountains.
 
 That logic is now mostly gone.
-
----
 
 ## What the data actually shows
 
@@ -45,8 +49,6 @@ Look at the climbers and grand tour contenders: Pogačar, Vingegaard, Evenepoel,
 Now look at the sprinters. Merlier, Pedersen, Girmay, Jakobsen, Groenewegen, Kooij, Ackermann — almost all of them are on 172.5mm. They haven't moved. Classics riders like Van der Poel, Asgreen, and Stuyven? Same — still clustered at 172.5mm. Even TT specialists like Küng and Bissegger are sitting at 170-172.5mm, despite TT being the discipline where aero position matters most.
 
 The real headline isn't "short cranks are taking over." It's: **the riders most focused on sustained climbing efficiency are going shorter, and the riders who produce explosive power largely aren't.**
-
----
 
 ## Pro crank lengths, rider by rider
 
@@ -90,11 +92,6 @@ The same data as the chart above, as a table. Heights are listed heights, and cr
 | Mads Pedersen | Sprinter | 180 cm (5'11") | 172.5mm |
 | Jasper Philipsen | Sprinter | 176 cm (5'9") | 170mm |
 
-{{< shop title="Cranks to try a shorter length" >}}
-Shimano Ultegra R8100 crankset | sold in 165mm | https://www.competitivecyclist.com/shimano-ultegra-fc-r8100-crankset
-SRAM Force E1 2x crankset | sold in 165mm | https://www.competitivecyclist.com/sram-force-e1-dub-2x-crankset
-{{< /shop >}}
-
 ## Why GC riders are going shorter
 
 The biomechanics case for shorter cranks is well-established at this point:
@@ -107,8 +104,6 @@ The biomechanics case for shorter cranks is well-established at this point:
 
 **Aero position.** Shorter cranks let riders get lower. The knee doesn't come up as far, which means less disruption to airflow around the front of the bike. At the speeds grand tour contenders are traveling, that's real time.
 
----
-
 ## Why sprinters and classics riders are staying put
 
 So if shorter cranks have all these advantages, why aren't sprinters switching?
@@ -120,8 +115,6 @@ The answer is probably a combination of factors:
 **Torque still matters for explosive efforts.** The research showing no power loss at shorter cranks is based on sustained efforts. The biomechanics of a peak sprint — where you're producing close to maximum torque in a short burst — may favor the slightly longer lever arm. This is still debated, but it's a reasonable explanation for why big classics riders like Politt (175mm at 6'4") and Van der Poel (172.5mm) haven't followed the GC trend.
 
 **It works.** Merlier, Philipsen, and Milan are winning races. If it's not broken, the incentive to experiment is lower. GC riders are chasing marginal gains over thousands of kilometers in a single race — even a small improvement in sustained efficiency compounds over three weeks. A sprinter's marginal gains come from different places.
-
----
 
 ## What this means for average riders
 
@@ -142,24 +135,6 @@ A rough guide based on the current pro distribution:
 | Over 6'4" (193cm+) | 175–177.5mm | 172.5–175mm |
 
 The trend is shorter across the board. But it's not a revolution — it's a gradual recalibration, and it's happening fastest among the riders for whom sustained climbing efficiency is the primary goal.
-
----
-
-## What I run
-
-I ran 172.5mm cranks on my road bike for years. I tried 165s, and I didn't like how they felt standing up in a sprint. I know the data says you can make just as much power on shorter cranks, but it didn't work for me.
-
-I'm on 170mm now. Part of that is practical: 170mm is much easier to find for mountain bikes, so going to 170 lets me run the same length on every bike I own.
-
-## The bottom line
-
-Short cranks are a real trend. They're backed by legitimate biomechanics research and real-world results from the best riders in the world. But the narrative that the whole peloton is going shorter isn't quite accurate.
-
-GC riders are going shorter — deliberately and with measurable benefit. Sprinters and classics riders are largely staying at 170-172.5mm, which is where the peloton has been for years. The 175mm crank is quietly becoming a niche product for very tall riders and holdouts.
-
-If you're a climber or an endurance-focused rider, the case for experimenting with shorter cranks is real. If you're a power-focused rider who lives for the sprint or the cobbles, the data suggests you're probably fine where you are.
-
-Get a bike fit. Try before you commit. And don't let any headline tell you what's right for your specific body.
 
 ## If you want to try shorter cranks
 

@@ -6,4 +6,7 @@ url: /bike-deals/oneup/
 deal_brand: oneup
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

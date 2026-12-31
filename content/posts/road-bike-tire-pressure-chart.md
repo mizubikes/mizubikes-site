@@ -11,6 +11,9 @@ cover:
   caption: "My SuperSix on hookless Zipp 454 NSW wheels and 30mm tubeless tires. Photo: Mizubikes"
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 **Quick answer:** Using Silca's tire pressure model, a 170 lb rider on worn pavement should start around 77 psi front / 79 psi rear on 28mm tires, 69 / 70.5 psi on 30mm and 62 / 64 psi on 32mm. Rougher roads take 5–7 psi off that. On hookless rims, never go over 72.5 psi, which under Silca's model means 30mm or wider for most riders.

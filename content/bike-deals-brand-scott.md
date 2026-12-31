@@ -6,4 +6,7 @@ url: /bike-deals/scott/
 deal_brand: scott
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

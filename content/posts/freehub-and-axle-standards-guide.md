@@ -12,6 +12,9 @@ cover:
   caption: "Photo: SRAM"
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 Wheels are where a lot of builds get a second surprise. The wheelset you found on sale fits the frame, but the cassette won't slide on. Or the cassette fits and the wheel doesn't fit between the dropouts. Two standards decide this: the freehub body on the rear hub, which has to match your cassette, and the axle, which has to match your frame and fork. This is part of my [bike building series](/bike-building/).

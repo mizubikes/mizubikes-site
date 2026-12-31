@@ -11,6 +11,9 @@ cover:
   caption: "Photo: elslucker / Pixabay"
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 *Mizubikes may earn a commission from links in this post.*

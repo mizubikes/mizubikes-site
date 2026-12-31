@@ -6,4 +6,7 @@ url: /bike-deals/sram/
 deal_brand: sram
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

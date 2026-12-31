@@ -6,4 +6,7 @@ url: /bike-deals/tires/
 deal_category: tires
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

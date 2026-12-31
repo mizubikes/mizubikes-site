@@ -6,4 +6,7 @@ url: /bike-deals/suspension/
 deal_category: suspension
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

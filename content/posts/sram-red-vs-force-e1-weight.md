@@ -1,7 +1,7 @@
 ---
 title: 'SRAM Red vs Force E1 Weight, Part by Part (Crank, Cassette, Brakes)'
 date: 2026-11-13T21:00:00-08:00
-lastmod: 2026-11-28T00:30:00-08:00
+lastmod: 2026-12-30T23:30:00-08:00
 description: 'SRAM Red vs Force E1 weight for every part: crank arms, crankset, cassette, derailleurs, levers, rotors and chain. Red saves about 290g, and 100g of it is the crank arms.'
 slug: sram-red-vs-force-e1-weight
 categories:
@@ -28,12 +28,11 @@ SRAM Force and Red E1 use the same 12-speed AXS shifting and the same gearing op
 
 I did the same exercise for [Dura-Ace vs Ultegra](/shimano-dura-ace-vs-ultegra-r8100-is-the-weight-savings-worth-the-cost/), and the answer was similar: one or two parts do most of the work, and the rest barely move the scale.
 
-{{< shop title="The four Red parts worth buying" >}}
-Red E1 crank arms | saves about 100 g | https://www.competitivecyclist.com/sram-red-dub-crankset
-Red E1 cassette | saves about 41 g | https://www.competitivecyclist.com/sram-red-xg-1290-cassette
-Paceline X rotors | saves about 26 g a pair, cheapest per gram | https://www.competitivecyclist.com/sram-paceline-x-rotor-centerlock
-Red E1 chain | saves about 14 g | https://www.competitivecyclist.com/sram-red-flattop-chain
-{{< /shop >}}
+## What I noticed riding Force E1
+
+Force E1 feels long. Set up the same way as my Ultegra bike, it stretches me out more, and it makes me want a stem one size shorter. I still prefer the grip of Shimano's hoods, but I can see how SRAM puts you in a more aggressive, race-like position. In the drops I like SRAM's levers better, and the reach adjustment is better too.
+
+Shifting is where Shimano still wins for me. SRAM shifts clunkier and louder, and Shimano is quiet and precise. That said, E1 is an improvement over the older D1 groups, especially the front shifting, and it drops the chain less often.
 
 ## SRAM Red vs Force E1 weight, part by part
 
@@ -68,22 +67,6 @@ That means about 100 of the crankset's 138 grams come from Red's carbon arms. Th
 
 Arm prices are current US retail. The rest of this post uses launch MSRPs.
 
-## Ranked by weight saved
-
-**1. Crankset (138g).** This is the whole story, and about 100g of it is the arms (see above). If you only upgrade one part, this is the one.
-
-**2. Cassette (41g).** Note that the Red figure here is a 10-36 and the Force figure is a smaller 10-33, so in a like-for-like range the gap is a little bigger than 41g.
-
-**3. Levers and calipers (32g).** The most expensive upgrade in the group, and it saves about the weight of an energy gel. There may be reasons to want Red levers, like feel or finish, but weight isn't one of them.
-
-**4. Rotors (26g).** Red ships with Paceline X rotors, which are lighter than the standard Paceline rotors on Force.
-
-**5. Rear derailleur (24g).** Same AXS shifting, same range support, 24g lighter.
-
-**6. Chain (14g).** It's a wear part, so you'll buy it again anyway.
-
-**7. Front derailleur (12g).** The smallest gain of any part.
-
 ## Ranked by value: grams saved per dollar
 
 This is the ranking that matters if you're upgrading a Force group a piece at a time.
@@ -109,31 +92,20 @@ The rear derailleur, front derailleur and levers together cost about $1,085 more
 
 So the smart upgrade path from Force is simple: put Paceline X rotors on now, swap to Red chains and cassettes as they wear, and put Red crank arms on your Force power meter spider if you're going to spend real money. Leave the derailleurs and levers on Force. You'll end up within about 70 grams of a full Red bike and keep more than $1,000 in your pocket.
 
-If you're shopping for those four parts, you can check current prices on [Paceline X rotors](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-paceline-x-rotor-centerlock), the [Red E1 chain](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-flattop-chain), the [Red E1 cassette](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-xg-1290-cassette) and [Red E1 crank arms](https://competitivecyclist.g39l.net/c/7560185/368279/5416?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.competitivecyclist.com%2Fsram-red-dub-crankset). Bike shops discount SRAM parts often, so it's also worth a look at [today's SRAM deals](/bike-deals/sram/), which update daily.
+{{< shop title="The four Red parts worth buying" >}}
+Red E1 crank arms | saves about 100 g | https://www.competitivecyclist.com/sram-red-dub-crankset
+Red E1 cassette | saves about 41 g | https://www.competitivecyclist.com/sram-red-xg-1290-cassette
+Paceline X rotors | saves about 26 g a pair, cheapest per gram | https://www.competitivecyclist.com/sram-paceline-x-rotor-centerlock
+Red E1 chain | saves about 14 g | https://www.competitivecyclist.com/sram-red-flattop-chain
+{{< /shop >}}
 
 Prices have gone up since launch. US retailers now list several Red parts 10% or more above these launch MSRPs, but the gaps between Force and Red, and the ranking, stay about the same.
 
 If you're still deciding between groups, I went through [why I finally switched to Force E1](/posts/finally-trying-sram-force-e1/) and how [Force gearing compares across 2x, 1x and XPLR](/posts/sram-force-e1-gearing-gear-jumps/). And for the weights of every complete bike I've built, there's [Real Bike Weights](/posts/real-bike-weights/).
 
-## What I noticed riding Force E1
-
-Force E1 feels long. Set up the same way as my Ultegra bike, it stretches me out more, and it makes me want a stem one size shorter. I still prefer the grip of Shimano's hoods, but I can see how SRAM puts you in a more aggressive, race-like position. In the drops I like SRAM's levers better, and the reach adjustment is better too.
-
-Shifting is where Shimano still wins for me. SRAM shifts clunkier and louder, and Shimano is quiet and precise. That said, E1 is an improvement over the older D1 groups, especially the front shifting, and it drops the chain less often.
-
 ## FAQ
 
-**How much lighter is SRAM Red than Force E1?** About 290 grams for a full 2x group with power meters. Most of that is the crankset.
-
-**Is SRAM Red worth it over Force?** For most riders, only partly. The crank arms, cassette, chain and rotors are reasonable upgrades. The levers and derailleurs cost a lot for very little weight.
-
 **How much do SRAM Force E1 crank arms weigh?** 411 grams for a pair of 170mm arms without chainrings. Red E1 arms weigh 311 grams, so Red saves 100 grams.
-
-**How much does the SRAM Force E1 crankset weigh?** 712 grams for the power meter crankset (170mm, 48/35). The Red E1 power meter crankset is 574 grams (172.5mm, 46/33).
-
-**How much does the SRAM Force E1 rear derailleur weigh?** 284 grams. The Red E1 rear derailleur is 260 grams.
-
-**How much do the Force E1 cassette and chain weigh?** The 10-33 cassette is 267 grams and a 114-link chain is 250 grams (claimed). Red's 10-36 cassette is 226 grams and its chain is 236 grams.
 
 **Are SRAM Red and Force E1 parts compatible?** Yes. They're the same 12-speed AXS system, so you can mix Red and Force parts freely.
 

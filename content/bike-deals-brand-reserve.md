@@ -6,4 +6,7 @@ url: /bike-deals/reserve/
 deal_brand: reserve
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

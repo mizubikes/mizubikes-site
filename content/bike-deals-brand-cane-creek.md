@@ -6,4 +6,7 @@ url: /bike-deals/cane-creek/
 deal_brand: cane-creek
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

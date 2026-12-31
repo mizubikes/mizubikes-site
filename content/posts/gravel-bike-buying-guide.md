@@ -14,6 +14,9 @@ cover:
   caption: 'Photo: Mizubikes'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 Buying a gravel bike in 2026 is harder than it should be. The category covers everything from aero race bikes to drop-bar hardtails, the drivetrain standards changed in the last two years, and a "50mm" tire can measure 54mm depending on the rim. This page pulls together everything I've written on the subject, in the order I'd think about it if I were buying today.

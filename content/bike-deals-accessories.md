@@ -6,4 +6,7 @@ url: /bike-deals/accessories/
 deal_category: accessories
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

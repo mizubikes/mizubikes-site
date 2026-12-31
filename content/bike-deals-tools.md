@@ -6,4 +6,7 @@ url: /bike-deals/tools/
 deal_category: tools
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

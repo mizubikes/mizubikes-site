@@ -6,4 +6,7 @@ url: /bike-deals/pivot/
 deal_brand: pivot
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

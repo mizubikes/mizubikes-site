@@ -6,4 +6,7 @@ url: /bike-deals/wolf-tooth/
 deal_brand: wolf-tooth
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

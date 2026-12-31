@@ -19,6 +19,9 @@ cover:
   caption: 'S-Works Epic 9. Photo: Specialized'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 RockShox Flight Attendant reads the terrain, your pedaling and the gear you're in, then switches your fork and shock between open, pedal and lock on its own, faster than you could reach for a lever. It's genuinely good on an XC bike. For a long time it was only on a couple of very expensive bikes. That changed with the 2027 Scott Spark RC, which puts Flight Attendant on four builds, starting at $8,500.

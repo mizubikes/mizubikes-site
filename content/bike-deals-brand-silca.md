@@ -6,4 +6,7 @@ url: /bike-deals/silca/
 deal_brand: silca
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

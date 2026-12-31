@@ -6,4 +6,7 @@ url: /bike-deals/santa-cruz/
 deal_brand: santa-cruz
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

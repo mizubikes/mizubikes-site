@@ -11,6 +11,9 @@ cover:
   caption: "My Factor Ostro VAM build runs a T47A shell with a SRAM DUB bottom bracket. Photo: Mizubikes"
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 If a bike build goes wrong, it usually goes wrong at the bottom bracket. You buy a frameset, you buy a crank, and then you find out there's no bottom bracket that joins the two, or there is one but it's a plastic adapter you'd rather not trust.

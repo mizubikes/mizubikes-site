@@ -6,4 +6,7 @@ url: /bike-deals/shimano/
 deal_brand: shimano
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
