@@ -12,6 +12,9 @@ cover:
   caption: "Photo: Mizubikes"
   relative: false
 draft: false
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 Disc brakes are the easiest part of a build to get almost right. The caliper bolts on, the rotor spins, and then it rubs, squeals or feels soft, because one of four things doesn't match: the caliper mount, the rotor size, the way the rotor attaches to the hub, or the brake fluid. This is part of my [bike building series](/bike-building/).

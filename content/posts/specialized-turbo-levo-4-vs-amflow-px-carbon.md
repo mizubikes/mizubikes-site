@@ -11,6 +11,9 @@ cover:
   caption: "Turbo Levo 4 Comp Carbon (left) and Amflow PX Carbon (right). Photos: Specialized, Amflow"
   relative: false
 draft: false
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 **Quick answer:** In the Specialized Turbo Levo 4 vs Amflow PX Carbon matchup, the Amflow wins on weight, climbing power, and how much bike you get for the money. The Levo 4 wins on battery size, a removable pack, and having a real dealer network behind it. If you ride steep, technical terrain and are comfortable buying direct, pick the PX. If you want a big-battery, low-drama trail bike you can get serviced locally, pick the Levo.

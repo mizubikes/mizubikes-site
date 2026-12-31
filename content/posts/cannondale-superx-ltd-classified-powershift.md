@@ -18,6 +18,9 @@ cover:
   caption: 'SuperX LTD Classified. Photo: Cannondale'
   relative: false
 draft: false
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 Cannondale just released a new top build of its [SuperX](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Froad%2Fgravel%2Fsuperx) gravel race bike, and the interesting part isn't the frame. The SuperX LTD Classified runs a single chainring up front with a Classified Powershift two-speed hub in the back wheel, so you get the range of a 2x drivetrain with no front derailleur.

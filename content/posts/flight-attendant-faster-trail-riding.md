@@ -16,6 +16,9 @@ cover:
   caption: 'S-Works Epic 8 with Flight Attendant. Photo: Specialized'
   relative: false
 draft: false
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 After writing up [which XC bike with Flight Attendant to buy](/posts/xc-bikes-with-flight-attendant/), the obvious next question is whether it's worth it at all if you don't race. Most of us ride trails after work and on weekends, not World Cups. So will automatic suspension actually make you faster on a normal trail ride, or does it just feel nice?

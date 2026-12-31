@@ -11,6 +11,9 @@ cover:
   caption: "Specialized Epic 9 (S-Works) and Cannondale Scalpel"
   relative: false
 draft: false
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 **Quick answer:** Pick the Specialized Epic 9 if you're racing and weight, wireless shifting and Flight Attendant matter to you. Pick the [Cannondale Scalpel](https://cannondalebicycles.onepath.io/c/7560185/4136252/59840?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.cannondale.com%2Fen-us%2Fbikes%2Fmountain%2Fcross-country%2Fscalpel) if you want a similar 120mm XC bike that costs less at the bottom of the range and has a slightly steeper, more playful front end. Geometry is closer than the marketing suggests, so budget and spec should decide it.

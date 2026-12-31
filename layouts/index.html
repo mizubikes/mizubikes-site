@@ -1,5 +1,6 @@
 {{- define "main" }}
-{{- $allPosts := (where .Site.RegularPages "Type" "posts").ByDate.Reverse }}
+{{- /* posts hidden from Google (robotsNoIndex) are left off the homepage too */ -}}
+{{- $allPosts := (where (where .Site.RegularPages "Type" "posts") "Params.robotsnoindex" "ne" true).ByDate.Reverse }}
 {{- $pinned := (where $allPosts "Params.weight" "ne" nil).ByParam "weight" }}
 {{- $unpinned := where $allPosts "Params.weight" "eq" nil }}
 {{- /* the hero is the newest regular post; pinned posts (front matter

@@ -11,6 +11,9 @@ cover:
   caption: "Photo: Photorama / Pixabay"
   relative: false
 draft: false
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 *Mizubikes may earn a commission from links in this post.*

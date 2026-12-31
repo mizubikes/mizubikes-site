@@ -16,6 +16,9 @@ cover:
   caption: 'Shimano GRX RX827 wireless rear derailleur. Photo: Shimano'
   relative: false
 draft: false
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 **Short answer:** No. As of November 28, 2026, Shimano doesn't sell a 13-speed GRX groupset. The newest GRX is the wireless RX827, and it's 1x12. There are real signs a 13-speed version is coming, but Shimano hasn't announced one.
