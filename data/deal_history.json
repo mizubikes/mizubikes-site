@@ -1602,25 +1602,12 @@
  },
  "btd:cnbea": {
   "first": "2026-12-05",
-  "info": {
-   "brand": "Colnago",
-   "category": "bikes",
-   "pct": 0.16,
-   "price": 12978.0,
-   "sponsored": true,
-   "store": "btd",
-   "store_name": "BikeTiresDirect",
-   "title": "C68 Custom Sram Red AXS/Enve SES 4.5 Road Bike",
-   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fcolnago-c68-custom-sram-red-axs-enve-ses-45-road-bike",
-   "variant": "",
-   "was": 15450.0
-  },
   "last": "2026-12-23",
   "low": 10042.5
  },
  "btd:cnkmn": {
   "first": "2026-12-18",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 4875.0
  },
  "btd:co4sv": {
@@ -1715,7 +1702,7 @@
  },
  "btd:coct1": {
   "first": "2026-11-24",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 51.99
  },
  "btd:coct2": {
@@ -2293,42 +2280,42 @@
  },
  "btd:fs5rs": {
   "first": "2026-12-09",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 41.24
  },
  "btd:fsb60": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 42.0
  },
  "btd:fseng": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 89.25
  },
  "btd:fsent": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 89.25
  },
  "btd:fseny": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 53.25
  },
  "btd:fsesr": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 96.75
  },
  "btd:fsfsp": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 51.0
  },
  "btd:fshs7": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 45.75
  },
  "btd:fskfa": {
@@ -2338,12 +2325,12 @@
  },
  "btd:fskfr": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 136.5
  },
  "btd:fskgl": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 232.5
  },
  "btd:fsomg": {
@@ -2353,22 +2340,22 @@
  },
  "btd:fspc1": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 45.75
  },
  "btd:fsprc": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 26.25
  },
  "btd:fssls": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 89.25
  },
  "btd:fsslt": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 223.5
  },
  "btd:g4bba": {
@@ -2521,7 +2508,7 @@
    "variant": "",
    "was": 699.99
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 559.99
  },
  "btd:gbbhg": {
@@ -2544,17 +2531,17 @@
    "variant": "",
    "was": 1199.99
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 959.99
  },
  "btd:gbggt": {
   "first": "2026-11-19",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 299.99
  },
  "btd:gbike": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 119.99
  },
  "btd:gbiop": {
@@ -2574,7 +2561,7 @@
  },
  "btd:gbkua": {
   "first": "2026-11-19",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 449.99
  },
  "btd:gblku": {
@@ -2767,7 +2754,7 @@
    "variant": "",
    "was": 769.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 499.85
  },
  "btd:kdbam": {
@@ -3377,7 +3364,7 @@
  },
  "btd:lojnh": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 2100.0
  },
  "btd:lokgc": {
@@ -3397,7 +3384,7 @@
  },
  "btd:lonjh": {
   "first": "2026-12-18",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 2990.0
  },
  "btd:lotpl": {
@@ -3685,7 +3672,7 @@
    "variant": "",
    "was": 104.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 93.6
  },
  "btd:mbmdm": {
@@ -3745,12 +3732,25 @@
  },
  "btd:mbmmr": {
   "first": "2026-11-23",
-  "last": "2026-12-30",
+  "info": {
+   "brand": "Maxxis",
+   "category": "tires",
+   "pct": 0.1,
+   "price": 93.6,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Minion DHR II MT/EXO+/TR 29 Inch MTB Tire",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fmaxxis-minion-dhr-ii-mt-exo-plus-tr-29-inch-mtb-tire",
+   "variant": "",
+   "was": 104.0
+  },
+  "last": "2026-12-31",
   "low": 81.75
  },
  "btd:mbmmt": {
   "first": "2026-11-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 78.0
  },
  "btd:mbmng": {
@@ -4135,7 +4135,7 @@
  },
  "btd:n6ttw": {
   "first": "2026-12-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 116.0
  },
  "btd:o4bba": {
@@ -4325,7 +4325,7 @@
  },
  "btd:p4uyt": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 9300.0
  },
  "btd:p4yhg": {
@@ -5673,8 +5673,8 @@
   "info": {
    "brand": "Quarq",
    "category": "electronics",
-   "pct": 0.15,
-   "price": 410.55,
+   "pct": 0.25,
+   "price": 362.25,
    "sponsored": true,
    "store": "btd",
    "store_name": "BikeTiresDirect",
@@ -5683,8 +5683,8 @@
    "variant": "",
    "was": 483.0
   },
-  "last": "2026-12-30",
-  "low": 386.4
+  "last": "2026-12-31",
+  "low": 362.25
  },
  "btd:qvnne": {
   "first": "2026-11-20",
@@ -5706,7 +5706,7 @@
    "variant": "",
    "was": 839.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 629.25
  },
  "btd:rsfdg": {
@@ -5794,7 +5794,7 @@
    "variant": "",
    "was": 368.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 222.69
  },
  "btd:saaiu": {
@@ -6216,7 +6216,7 @@
    "variant": "",
    "was": 263.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 210.4
  },
  "btd:saxxm": {
@@ -6331,7 +6331,7 @@
  },
  "btd:sciue": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 76.5
  },
  "btd:sciut": {
@@ -6436,7 +6436,7 @@
  },
  "btd:scnnr": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 76.5
  },
  "btd:scnvc": {
@@ -6501,7 +6501,20 @@
  },
  "btd:scs06": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "info": {
+   "brand": "Schwalbe",
+   "category": "tires",
+   "pct": 0.25,
+   "price": 76.5,
+   "sponsored": true,
+   "store": "btd",
+   "store_name": "BikeTiresDirect",
+   "title": "Magic Mary Trail PRO 27.5 Inch MTB Tire",
+   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fschwalbe-magic-mary-trail-pro-275-inch-mtb-tire",
+   "variant": "",
+   "was": 102.0
+  },
+  "last": "2026-12-31",
   "low": 76.5
  },
  "btd:scs10": {
@@ -6519,7 +6532,7 @@
    "variant": "",
    "was": 102.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 76.5
  },
  "btd:scs12": {
@@ -6537,7 +6550,7 @@
    "variant": "",
    "was": 108.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 81.0
  },
  "btd:scs27": {
@@ -6777,7 +6790,7 @@
  },
  "btd:scsr2": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 76.5
  },
  "btd:scsr5": {
@@ -6792,7 +6805,7 @@
  },
  "btd:scsra": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 76.5
  },
  "btd:scsrb": {
@@ -6827,7 +6840,7 @@
  },
  "btd:scsrx": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 76.5
  },
  "btd:scssh": {
@@ -7082,7 +7095,7 @@
  },
  "btd:sh001": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 210.0
  },
  "btd:sh002": {
@@ -7202,7 +7215,7 @@
  },
  "btd:shbbm": {
   "first": "2026-12-08",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 96.0
  },
  "btd:shbbn": {
@@ -7290,19 +7303,6 @@
  },
  "btd:shcft": {
   "first": "2026-11-20",
-  "info": {
-   "brand": "Shimano",
-   "category": "wheels",
-   "pct": 0.25,
-   "price": 1177.5,
-   "sponsored": true,
-   "store": "btd",
-   "store_name": "BikeTiresDirect",
-   "title": "WH-R8170 C50-TL Ultegra Carbon Disc Wheelset",
-   "url": "https://biketiresdirectperformance.pxf.io/c/7560185/3325146/43788?partnerpropertyid=9255796&u=https%3A%2F%2Fwww.biketiresdirect.com%2Fproduct%2Fshimano-wh-r8170-c50-tl-ultegra-carbon-disc-wheelset",
-   "variant": "",
-   "was": 1570.0
-  },
   "last": "2026-12-23",
   "low": 1099.0
  },
@@ -7326,7 +7326,7 @@
    "variant": "",
    "was": 725.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 435.0
  },
  "btd:shcsx": {
@@ -7730,7 +7730,7 @@
  },
  "btd:shm54": {
   "first": "2026-11-27",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 75.0
  },
  "btd:shm77": {
@@ -7800,7 +7800,7 @@
  },
  "btd:shoke": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 133.25
  },
  "btd:sholi": {
@@ -8456,7 +8456,7 @@
    "variant": "",
    "was": 160.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 80.0
  },
  "btd:snsmg": {
@@ -8694,7 +8694,7 @@
  },
  "btd:tp15p": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 74.36
  },
  "btd:tp231": {
@@ -8714,12 +8714,12 @@
  },
  "btd:tp34t": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 63.96
  },
  "btd:tp3b0": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 123.96
  },
  "btd:tpac3": {
@@ -8772,7 +8772,7 @@
    "variant": "",
    "was": 159.95
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 127.96
  },
  "btd:tpjs3": {
@@ -8782,7 +8782,7 @@
  },
  "btd:tpmaw": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 23.96
  },
  "btd:tpmda": {
@@ -8807,7 +8807,7 @@
  },
  "btd:tpn12": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 38.36
  },
  "btd:tppak": {
@@ -8822,12 +8822,12 @@
  },
  "btd:tpqw5": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 123.96
  },
  "btd:tpr4k": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 111.96
  },
  "btd:tpsgd": {
@@ -8855,7 +8855,7 @@
  },
  "btd:tpspt": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 79.96
  },
  "btd:tptbq": {
@@ -8873,22 +8873,22 @@
    "variant": "",
    "was": 154.95
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 123.96
  },
  "btd:tptdg": {
   "first": "2026-12-16",
-  "last": "2026-12-29",
+  "last": "2026-12-31",
   "low": 43.96
  },
  "btd:tptmd": {
   "first": "2026-12-15",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 83.96
  },
  "btd:tptsp": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 138.36
  },
  "btd:tptst": {
@@ -8898,7 +8898,7 @@
  },
  "btd:tptts": {
   "first": "2026-11-25",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 131.96
  },
  "btd:tpvrs": {
@@ -8908,17 +8908,17 @@
  },
  "btd:v1fhb": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 57.0
  },
  "btd:v1fte": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 638.25
  },
  "btd:v1idt": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1120.5
  },
  "btd:v1mei": {
@@ -8928,57 +8928,57 @@
  },
  "btd:v1mer": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1491.6
  },
  "btd:v1met": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 267.52
  },
  "btd:v1mft": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1367.3
  },
  "btd:v1mrt": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1394.8
  },
  "btd:v1msi": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1521.6
  },
  "btd:v1mta": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 243.0
  },
  "btd:v1rss": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1896.95
  },
  "btd:v1scp": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1206.75
  },
  "btd:v1scu": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1120.5
  },
  "btd:v1tag": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 443.1
  },
  "btd:v1tbb": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 54.0
  },
  "btd:v1tco": {
@@ -8988,67 +8988,67 @@
  },
  "btd:v1tfl": {
   "first": "2026-11-20",
-  "last": "2026-11-29",
+  "last": "2026-12-31",
   "low": 46.5
  },
  "btd:v1tfp": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 849.75
  },
  "btd:v1tfv": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 57.0
  },
  "btd:v1tim": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 254.15
  },
  "btd:v1tmc": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 150.75
  },
  "btd:v1tml": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 252.6
  },
  "btd:v1tmp": {
   "first": "2026-12-11",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 275.25
  },
  "btd:v1tra": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 387.75
  },
  "btd:v1trm": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 193.5
  },
  "btd:v1ttf": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 474.75
  },
  "btd:v1vfs": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 57.0
  },
  "btd:v1vmt": {
   "first": "2026-12-05",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1534.65
  },
  "btd:v1vrs": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 2167.1
  },
  "btd:vial2": {
@@ -9749,7 +9749,7 @@
    "variant": "",
    "was": 2199.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1759.2
  },
  "btd:z4tft": {
@@ -9985,17 +9985,17 @@
  },
  "cannondale:C15202U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 3239.0
  },
  "cannondale:C15203U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 3600.0
  },
  "cannondale:C23103U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 6799.0
  },
  "cannondale:C25101U": {
@@ -10013,47 +10013,47 @@
    "variant": "Tinted Red / SM",
    "was": 11000.0
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 6999.0
  },
  "cannondale:C32201U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 699.0
  },
  "cannondale:C32301U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 599.0
  },
  "cannondale:C37201M": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 799.0
  },
  "cannondale:C66114U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 3999.0
  },
  "cannondale:C66124U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 4769.0
  },
  "cannondale:C66172U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 2999.0
  },
  "cannondale:C66242U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 2499.0
  },
  "cannondale:C68353U": {
   "first": "2026-12-23",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 2999.0
  },
  "chris-king:9156258529398": {
@@ -25952,19 +25952,6 @@
  },
  "fanatik:7161476087854": {
   "first": "2026-11-16",
-  "info": {
-   "brand": "Specialized",
-   "category": "framesets",
-   "pct": 0.283,
-   "price": 4299.99,
-   "sponsored": false,
-   "store": "fanatik",
-   "store_name": "Fanatik Bike Co",
-   "title": "Turbo Levo 4 S-Works Carbon Frameset",
-   "url": "https://www.fanatikbike.com/products/specialized-turbo-levo-4-s-works-carbon-frameset?variant=41362722848814",
-   "variant": "Taupe/Gunmetal Strata / S2",
-   "was": 5999.99
-  },
   "last": "2026-12-23",
   "low": 4299.99
  },
@@ -26263,19 +26250,6 @@
  },
  "fanatik:7192189894702": {
   "first": "2026-11-16",
-  "info": {
-   "brand": "SRAM",
-   "category": "electronics",
-   "pct": 0.171,
-   "price": 2899.95,
-   "sponsored": false,
-   "store": "fanatik",
-   "store_name": "Fanatik Bike Co",
-   "title": "1987 Eagle AXS Transmission Power Meter Groupset",
-   "url": "https://www.fanatikbike.com/products/sram-1987-eagle-axs-transmission-power-meter-groupset?variant=41522959581230",
-   "variant": "",
-   "was": 3499.0
-  },
   "last": "2026-12-23",
   "low": 2899.95
  },
@@ -26626,19 +26600,6 @@
  },
  "fanatik:7651022012462": {
   "first": "2026-11-16",
-  "info": {
-   "brand": "SRAM",
-   "category": "drivetrain",
-   "pct": 0.364,
-   "price": 35.0,
-   "sponsored": false,
-   "store": "fanatik",
-   "store_name": "Fanatik Bike Co",
-   "title": "Eagle 90 Transmission Single-Click 12-Speed Shifter - Fanatik Outlet",
-   "url": "https://www.fanatikbike.com/products/sram-eagle-90-transmission-single-click-12-speed-shifter-fanatik-outlet?variant=42660593500206",
-   "variant": "",
-   "was": 55.0
-  },
   "last": "2026-12-23",
   "low": 35.0,
   "seed": true
@@ -35093,6 +35054,19 @@
  },
  "mikes-bikes:7780839882821": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "Reserve",
+   "category": "wheels",
+   "pct": 0.15,
+   "price": 2124.99,
+   "sponsored": false,
+   "store": "mikes-bikes",
+   "store_name": "Mike's Bikes",
+   "title": "34|37 SL Turbulent Aero Wheelset",
+   "url": "https://mikesbikes.com/products/reserve-34-37-turbulent-aero-sl-wheelset?variant=46078505582661",
+   "variant": "700c",
+   "was": 2499.99
+  },
   "last": "2026-12-30",
   "low": 2124.99
  },
@@ -38250,6 +38224,19 @@
  },
  "planet-cyclery:8042894590124": {
   "first": "2026-12-25",
+  "info": {
+   "brand": "Finish Line",
+   "category": "tools",
+   "pct": 0.118,
+   "price": 29.99,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "Ceramic Grease",
+   "url": "https://www.planetcyclery.com/products/finish-line-ceramic-grease?variant=43765824389292",
+   "variant": "Gold / 1lb Tub",
+   "was": 33.99
+  },
   "last": "2026-12-30",
   "low": 29.99
  },
@@ -48922,6 +48909,19 @@
  },
  "planet-cyclery:8058278740140": {
   "first": "2026-11-16",
+  "info": {
+   "brand": "SRAM",
+   "category": "drivetrain",
+   "pct": 0.117,
+   "price": 207.49,
+   "sponsored": false,
+   "store": "planet-cyclery",
+   "store_name": "Planet Cyclery",
+   "title": "XS-1270 T-Type Eagle 12 Spd Cassette - Black",
+   "url": "https://www.planetcyclery.com/products/sram-xs-1270-t-type-eagle-12-spd-cassette-black?variant=43799556620460",
+   "variant": "Black / 10-52t",
+   "was": 235.0
+  },
   "last": "2026-12-30",
   "low": 207.49
  },
@@ -50949,19 +50949,6 @@
  },
  "planet-cyclery:8253922869420": {
   "first": "2026-11-16",
-  "info": {
-   "brand": "Shimano",
-   "category": "drivetrain",
-   "pct": 0.188,
-   "price": 799.99,
-   "sponsored": false,
-   "store": "planet-cyclery",
-   "store_name": "Planet Cyclery",
-   "title": "XTR Di2 Drivetrain Upgrade Kit - M9250-GS",
-   "url": "https://www.planetcyclery.com/products/shimano-xtr-di2-drivetrain-upgrade-kit-m9250-gs?variant=44455902445740",
-   "variant": "Silver - Black / Band Clamp",
-   "was": 985.0
-  },
   "last": "2026-12-23",
   "low": 799.99
  },
@@ -57400,27 +57387,27 @@
  },
  "specialized:1000087724": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 49.99
  },
  "specialized:1000087753": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000097690": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 125.99
  },
  "specialized:1000097695": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 125.99
  },
  "specialized:1000097785": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 66.99
  },
  "specialized:1000097790": {
@@ -57430,62 +57417,62 @@
  },
  "specialized:1000097845": {
   "first": "2026-11-18",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 95.99
  },
  "specialized:1000097850": {
   "first": "2026-12-08",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 146.99
  },
  "specialized:1000097870": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 64.99
  },
  "specialized:1000097910": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000097935": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000097940": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000097945": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000098025": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000100253": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 99.99
  },
  "specialized:1000120211": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000127563": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 99.99
  },
  "specialized:1000127574": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 99.99
  },
  "specialized:1000135004": {
@@ -57513,17 +57500,17 @@
  },
  "specialized:1000158317": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 35.99
  },
  "specialized:1000161374": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 49.99
  },
  "specialized:1000161484": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 49.99
  },
  "specialized:1000185800": {
@@ -57533,62 +57520,62 @@
  },
  "specialized:1000194843": {
   "first": "2026-12-11",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 39.99
  },
  "specialized:1000194945": {
   "first": "2026-12-08",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 39.99
  },
  "specialized:1000195034": {
   "first": "2026-12-08",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 48.99
  },
  "specialized:1000195087": {
   "first": "2026-11-18",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 48.99
  },
  "specialized:1000195145": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 99.99
  },
  "specialized:1000195463": {
   "first": "2026-12-08",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 89.99
  },
  "specialized:1000195477": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 89.99
  },
  "specialized:1000197323": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 157.99
  },
  "specialized:1000197328": {
   "first": "2026-12-15",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 157.99
  },
  "specialized:1000201499": {
   "first": "2026-12-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000201537": {
   "first": "2026-12-22",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000201562": {
   "first": "2026-11-17",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 27.99
  },
  "specialized:1000208658": {
@@ -57621,7 +57608,7 @@
  },
  "specialized:1000232648": {
   "first": "2026-12-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 76.99
  },
  "specialized:1000233947": {
@@ -57664,7 +57651,7 @@
  },
  "specialized:1000267861": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 69.99
  },
  "specialized:1000267890": {
@@ -57674,7 +57661,7 @@
  },
  "specialized:173586": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 34.99
  },
  "specialized:188205": {
@@ -57719,37 +57706,37 @@
  },
  "specialized:216597": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 29.99
  },
  "specialized:216664": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 29.99
  },
  "specialized:216705": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 29.99
  },
  "specialized:216878": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 699.99
  },
  "specialized:217488": {
   "first": "2026-12-29",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 25.99
  },
  "specialized:223562": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 279.99
  },
  "specialized:4206186": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 5399.99
  },
  "specialized:4218698": {
@@ -57782,12 +57769,12 @@
    "variant": "",
    "was": 7999.99
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 5999.99
  },
  "specialized:4221331": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 5999.99
  },
  "specialized:4221334": {
@@ -57797,12 +57784,12 @@
  },
  "specialized:4221349": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 11499.99
  },
  "specialized:4221351": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 7999.99
  },
  "specialized:4221352": {
@@ -57830,7 +57817,7 @@
    "variant": "",
    "was": 7999.99
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 4799.99
  },
  "specialized:4221405": {
@@ -57912,7 +57899,7 @@
    "variant": "",
    "was": 2099.99
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 1259.99
  },
  "specialized:4221802": {
@@ -57927,7 +57914,7 @@
  },
  "specialized:4221805": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 12799.99
  },
  "specialized:4221806": {
@@ -57942,7 +57929,7 @@
  },
  "specialized:4221979": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 5799.99
  },
  "specialized:4223486": {
@@ -57960,7 +57947,7 @@
    "variant": "",
    "was": 4999.99
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 3699.99
  },
  "specialized:4223512": {
@@ -57980,17 +57967,17 @@
  },
  "specialized:4223520": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 8399.99
  },
  "specialized:4223522": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 7649.99
  },
  "specialized:4223523": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 6799.99
  },
  "specialized:4257786": {
@@ -58020,7 +58007,7 @@
  },
  "specialized:4263677": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 3499.99
  },
  "specialized:4274030": {
@@ -58073,7 +58060,7 @@
  },
  "specialized:4277465": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 12799.99
  },
  "specialized:4277467": {
@@ -58088,32 +58075,32 @@
  },
  "specialized:4277662": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 599.99
  },
  "specialized:4277663": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 599.99
  },
  "specialized:4278243": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 2999.99
  },
  "specialized:4278244": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 3299.99
  },
  "specialized:4278245": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 2999.99
  },
  "specialized:4278560": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 419.99
  },
  "specialized:4278904": {
@@ -58131,12 +58118,12 @@
    "variant": "",
    "was": 1099.99
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 699.99
  },
  "specialized:4279306": {
   "first": "2026-11-20",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 5499.99
  },
  "specialized:4291508": {
@@ -58154,7 +58141,7 @@
    "variant": "",
    "was": 11299.99
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 8199.99
  },
  "specialized:4291509": {
@@ -58164,12 +58151,12 @@
  },
  "specialized:4291645": {
   "first": "2026-11-16",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 5299.99
  },
  "specialized:4292994": {
   "first": "2026-11-24",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 10799.99
  },
  "specialized:4293758": {
@@ -58210,7 +58197,7 @@
    "variant": "",
    "was": 8499.99
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "low": 6559.99
  },
  "specialized:4295562": {
@@ -60272,8 +60259,8 @@
    "store": "the-lost-co",
    "store_name": "The Lost Co",
    "title": "Wave Pedals",
-   "url": "https://www.thelostco.com/products/oneup-components-aluminum-pedals?variant=44585888907462",
-   "variant": "Grey",
+   "url": "https://www.thelostco.com/products/oneup-components-aluminum-pedals?variant=44585888972998",
+   "variant": "Orange",
    "was": 159.99
   },
   "last": "2026-12-30",
