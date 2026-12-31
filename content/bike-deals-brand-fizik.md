@@ -6,4 +6,7 @@ url: /bike-deals/fizik/
 deal_brand: fizik
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

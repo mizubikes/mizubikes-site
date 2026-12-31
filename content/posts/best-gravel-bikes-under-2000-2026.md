@@ -11,7 +11,7 @@ cover:
   caption: "Canyon Grizl 6 AL. Photo: Canyon"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

@@ -6,4 +6,7 @@ url: /bike-deals/electronics/
 deal_category: electronics
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

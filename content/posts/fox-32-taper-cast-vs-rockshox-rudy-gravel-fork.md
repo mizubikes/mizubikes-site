@@ -11,7 +11,7 @@ cover:
   caption: "Fox 32 Taper-Cast. Photo: Fox"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

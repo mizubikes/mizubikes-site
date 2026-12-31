@@ -11,7 +11,7 @@ cover:
   caption: "105 Di2 (left) and Ultegra Di2 (right). Photos: Shimano"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

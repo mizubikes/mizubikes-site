@@ -6,4 +6,7 @@ url: /bike-deals/cervelo/
 deal_brand: cervelo
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

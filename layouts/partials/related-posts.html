@@ -6,7 +6,7 @@
        so posts that already rank (Epic 8 vs 9, Crux 5, Eagle vs XT) pass links to fresh
        posts instead of only to older posts that share their tags. */ -}}
 {{- $page := . -}}
-{{- $posts := where (where site.RegularPages "Type" "posts") "Params.robotsnoindex" "ne" true -}}
+{{- $posts := where (where site.RegularPages "Type" "posts") "Params.hidefromgoogle" "ne" true -}}
 {{- $others := where $posts "Permalink" "ne" $page.Permalink -}}
 {{- $fresh := slice -}}
 {{- with $page.Params.categories -}}

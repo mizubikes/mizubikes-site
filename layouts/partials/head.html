@@ -3,6 +3,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 {{- if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) }}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+{{- /* hideFromGoogle: true keeps a page out of Google only; Bing and DuckDuckGo still list it */ -}}
+{{- if .Params.hideFromGoogle }}
+<meta name="googlebot" content="noindex, follow">
+{{- end }}
 <meta name='impact-site-verification' value='06230b09-59b9-4327-9232-fc062ca03a9b'>
 <meta name="fo-verify" content="3f2e7a01-d484-4286-877a-3b867bcc1a13" />
 {{- else }}

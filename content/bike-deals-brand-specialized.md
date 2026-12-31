@@ -6,4 +6,7 @@ url: /bike-deals/specialized/
 deal_brand: specialized
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

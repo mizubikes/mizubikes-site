@@ -18,7 +18,7 @@ cover:
   caption: 'SuperX LTD Classified. Photo: Cannondale'
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

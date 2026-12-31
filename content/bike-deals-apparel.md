@@ -6,4 +6,7 @@ url: /bike-deals/apparel/
 deal_category: apparel
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

@@ -16,7 +16,7 @@ cover:
   caption: 'S-Works Epic 8 with Flight Attendant. Photo: Specialized'
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

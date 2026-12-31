@@ -6,4 +6,7 @@ url: /bike-deals/framesets/
 deal_category: framesets
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

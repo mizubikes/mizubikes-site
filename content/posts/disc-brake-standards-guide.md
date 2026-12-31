@@ -12,7 +12,7 @@ cover:
   caption: "Photo: Mizubikes"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

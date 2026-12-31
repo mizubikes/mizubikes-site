@@ -6,4 +6,7 @@ url: /bike-deals/rockshox/
 deal_brand: rockshox
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

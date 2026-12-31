@@ -11,7 +11,7 @@ cover:
   caption: "My SuperSix on hookless Zipp 454 NSW wheels and 30mm tubeless tires. Photo: Mizubikes"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

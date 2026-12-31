@@ -6,4 +6,7 @@ url: /bike-deals/cockpit/
 deal_category: cockpit
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

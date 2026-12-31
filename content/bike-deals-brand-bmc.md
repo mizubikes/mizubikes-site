@@ -6,4 +6,7 @@ url: /bike-deals/bmc/
 deal_brand: bmc
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

@@ -11,7 +11,7 @@ cover:
   caption: "Specialized Epic 9 (S-Works) and Cannondale Scalpel"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

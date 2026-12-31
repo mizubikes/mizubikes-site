@@ -6,4 +6,7 @@ url: /bike-deals/drivetrain/
 deal_category: drivetrain
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

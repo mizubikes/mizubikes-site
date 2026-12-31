@@ -6,4 +6,7 @@ url: /bike-deals/bikes/
 deal_category: bikes
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

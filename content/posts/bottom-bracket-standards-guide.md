@@ -11,7 +11,7 @@ cover:
   caption: "My Factor Ostro VAM build runs a T47A shell with a SRAM DUB bottom bracket. Photo: Mizubikes"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

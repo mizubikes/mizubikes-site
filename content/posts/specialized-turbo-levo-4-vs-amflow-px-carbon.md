@@ -11,7 +11,7 @@ cover:
   caption: "Turbo Levo 4 Comp Carbon (left) and Amflow PX Carbon (right). Photos: Specialized, Amflow"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

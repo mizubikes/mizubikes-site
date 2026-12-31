@@ -11,7 +11,7 @@ cover:
   caption: "Garmin Edge 1050 (left) and Wahoo Elemnt Roam (right). Photos: Garmin, Wahoo"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

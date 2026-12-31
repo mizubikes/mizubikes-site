@@ -6,4 +6,7 @@ url: /bike-deals/orbea/
 deal_brand: orbea
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

@@ -19,7 +19,7 @@ cover:
   caption: 'S-Works Epic 9. Photo: Specialized'
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

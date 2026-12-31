@@ -6,4 +6,7 @@ url: /bike-deals/garmin/
 deal_brand: garmin
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

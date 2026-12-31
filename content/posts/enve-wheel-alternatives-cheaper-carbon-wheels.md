@@ -11,7 +11,7 @@ cover:
   caption: "Photo: elslucker / Pixabay"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

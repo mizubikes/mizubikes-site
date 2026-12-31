@@ -16,7 +16,7 @@ cover:
   caption: 'Shimano GRX RX827 wireless rear derailleur. Photo: Shimano'
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

@@ -12,7 +12,7 @@ cover:
   caption: "Lauf Seigla with the Grit suspension fork. Photo: [Lauf Cycles](https://www.laufcycles.com/product/lauf-seigla)"
   relative: false
 draft: false
-robotsNoIndex: true
+hideFromGoogle: true
 sitemap:
   disable: true
 ---

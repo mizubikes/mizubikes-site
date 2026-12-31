@@ -6,4 +6,7 @@ url: /bike-deals/maxxis/
 deal_brand: maxxis
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---

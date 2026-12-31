@@ -6,4 +6,7 @@ url: /bike-deals/yeti/
 deal_brand: yeti
 ShowReadingTime: false
 ShowToc: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
