@@ -18,6 +18,9 @@ cover:
   alt: Canyon Endurace CFR 2026
   caption: 'Photo: Canyon'
   relative: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 The new Canyon Endurace CFR has Aeroad geometry, Aeroad aerodynamics, an identical fork, and the same cockpit. The only thing that separates it from the Paris-Roubaix-winning race bike is 3mm of extra tire clearance. Canyon still calls it an endurance bike. Make of that what you will.

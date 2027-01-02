@@ -19,6 +19,9 @@ cover:
   caption: 'Photo: XDS / X-Lab'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 There's a phrase cycling fans have heard for decades: "Made in China." What's newer — and more interesting — is "designed, developed, and racing under a Chinese brand name at the highest level of professional cycling." That's what XDS is doing with X-Lab in 2026, and the global launch that dropped in April makes it relevant to anyone shopping for a high-performance road bike.

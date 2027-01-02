@@ -18,6 +18,9 @@ cover:
   caption: 'Photo: ENVE Composites'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 **Quick answer:** For most riders, the G SES 4.5 Pro is the one to get. It's the lightest at a claimed 1,480g and takes tires from 40mm up. The 6.7 Pro costs the same $3,100, but its 35mm rim needs a 44mm tire at minimum, so it's for fast courses and frames with room. The regular 4.5 uses the same rims as the 4.5 Pro, weighs 85g more and costs $300 less.

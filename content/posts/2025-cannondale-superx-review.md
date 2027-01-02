@@ -10,6 +10,9 @@ cover:
   alt: 2025 Cannondale SuperX gravel and cyclocross race bike
   image: /wp-content/uploads/2025/02/Screenshot-2025-02-17-215023-3.webp
   relative: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 {{< figure src="/wp-content/uploads/2025/02/Screenshot-2025-02-17-215023-3.webp" alt="2025 Cannondale SuperX" caption="2025 Cannondale SuperX. Image: Cannondale" >}}

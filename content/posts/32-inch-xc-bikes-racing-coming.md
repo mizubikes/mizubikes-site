@@ -12,6 +12,9 @@ tags:
 - Scott
 - World Cup
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 A year ago, 32-inch wheels were a curiosity for very tall riders. Then the UCI cleared them for World Cup XC racing in November 2025, and in 2026 they went from test mules to a world title and World Cup podiums. If you're shopping for an XC race bike this winter, it's worth knowing what happened, because the next generation of race bikes is already showing up on start lines.

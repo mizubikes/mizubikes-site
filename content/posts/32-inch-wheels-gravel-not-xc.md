@@ -18,6 +18,9 @@ cover:
   caption: 'Photo: Scott Sports'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 Scott just showed up to Unbound week with a 32-inch aero gravel prototype and two serious athletes ready to race it 200 miles across Kansas. Cameron Jones — last year's Unbound winner and 2025 Lifetime Grand Prix overall — is aboard one. Robin Gemperle, who won the Tour Divide and Silk Road Mountain Race in 2025, is on the other. These aren't marketing props. They're race bikes.

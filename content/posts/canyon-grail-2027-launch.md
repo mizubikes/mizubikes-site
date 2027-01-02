@@ -17,6 +17,9 @@ cover:
   caption: 'Photo: Canyon Bicycles'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 We'd been watching this bike show up in the wild for months — a Traka 360 start line here, a blurry Eurobike hallway shot there — and today Canyon finally made it official. The third-generation Grail is out, and the headline change is the one every gravel racer with wide tires and a dream has been asking for: clearance jumped from 42mm to 57mm, enough for a 2.25-inch mountain bike tire if you want to run one. That's not a trim update. That's Canyon admitting the second-gen Grail was already outgunned by where gravel racing actually went.

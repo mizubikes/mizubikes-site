@@ -12,6 +12,9 @@ cover:
   alt: Bike brand warranty policies for second owners compared
   image: /wp-content/uploads/2025/02/Image-2-20-25-at-1.53 PM.jpeg
   relative: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 **Quick answer:** Of the five brands here, Trek and Specialized cover second owners. Trek gives you three years on the frame and fork, and Specialized gives you two, both counted from the original purchase date. Santa Cruz, Ibis and Cannondale keep the frame warranty with the first owner, though Cannondale's one-year component warranty does transfer. Get the original receipt either way.

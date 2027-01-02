@@ -17,6 +17,9 @@ cover:
   caption: 'Allied BC40. Photo: Allied Cycle Works'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 The Allied BC40 isn't new. It came out in 2022 and got a lighter carbon layup and a new cockpit in its last update. But it's the XC bike I keep going back to look at. I haven't ridden an Allied yet. This isn't a review. It's why this particular bike has stuck with me, and what I'd want to find out if I ever get one under me.

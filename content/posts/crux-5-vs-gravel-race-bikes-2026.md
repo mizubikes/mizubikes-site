@@ -17,6 +17,9 @@ cover:
   caption: 'Photo: Specialized'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 When the Crux 5 launched in May, it was the bike everyone else had to answer. Five months later, most of them have. Canyon released a new Grail with even more clearance, Ridley's Kanzo Fast 2.0 just won BikeRadar's Bike of the Year, BMC reworked the Kaius, and X-Lab started selling a 55mm-clearance carbon gravel bike for about a quarter of the S-Works price.

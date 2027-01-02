@@ -20,6 +20,9 @@ cover:
   caption: 'Photo: Specialized'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 Before launch, the leaked images pointed to a careful update, not a reinvention of a proven formula. That held up. The S-Works Tarmac SL9 is now official, and it's exactly the kind of update the leaks suggested: real, measurable, and nowhere near as dramatic as the marketing copy wants it to sound.

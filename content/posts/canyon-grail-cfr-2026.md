@@ -17,6 +17,9 @@ cover:
   caption: 'Photo: Canyon x DT Swiss All-Terrain Racing / Instagram'
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 > **Update: it launched.** Canyon released the third-generation Grail in September 2026 with 57mm tire clearance and a 1x-only design. Here's [what actually changed](/posts/canyon-grail-2027-launch/), and how its clearance compares in the [2026 gravel bike tire clearance chart](/posts/gravel-bike-tire-clearance-chart-2026/).

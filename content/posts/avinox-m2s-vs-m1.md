@@ -16,6 +16,9 @@ cover:
   alt: Amflow PX Carbon with Avinox M2S motor
   caption: 'Image: Amflow'
   relative: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 When the Avinox M1 dropped in 2024, it made everyone else look slow. A 1,000W mid-drive in a 2.5kg package — with better software integration than Bosch had managed in a decade — it genuinely changed what people expected from an eMTB motor. Brands rushed to adopt it. Riders lost their minds over it.

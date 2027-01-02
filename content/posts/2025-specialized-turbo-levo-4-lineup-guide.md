@@ -13,6 +13,9 @@ cover:
   alt: 2025 Specialized S-Works Turbo Levo 4 electric mountain bike
   caption: 'Photo: Specialized'
   relative: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 **Quick answer:** All four Levo 4 models share the same carbon frame, 160mm travel and 840Wh battery. The S-Works gets the stronger motor (111Nm vs 101Nm). The **Expert** is the value pick: you get the same frame, the same battery and a FOX 38 for $4,000 less than the S-Works.

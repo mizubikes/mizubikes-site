@@ -10,6 +10,9 @@ cover:
   alt: Beginner bike repair tool kit
   image: /wp-content/uploads/2025/04/Screenshot-2025-04-04-001635.webp
   relative: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 *Mizubikes may earn a commission from links in this post.*

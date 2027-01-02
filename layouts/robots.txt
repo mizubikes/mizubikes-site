@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+Sitemap: {{ "sitemap.xml" | absURL }}
+{{- /* temporary: see static/sitemap-recrawl.xml */}}
+Sitemap: {{ "sitemap-recrawl.xml" | absURL }}

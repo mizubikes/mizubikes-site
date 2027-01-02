@@ -16,6 +16,9 @@ cover:
   alt: Avinox M2S motor
   caption: 'Image: Amflow'
   relative: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 The Avinox motor story has moved fast. DJI's ebike division launched the M1 in 2025 and immediately made Bosch and Shimano look like they were playing a different game. Now the second generation is here — the M2 and M2S — and the number of bikes built around these motors has exploded. Over 60 brands have signed on, which means the hard part isn't finding an Avinox bike anymore. It's figuring out which one is actually right for you.

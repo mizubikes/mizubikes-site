@@ -16,6 +16,9 @@ cover:
   alt: SRAM Eagle AXS S500 Derailleur
   relative: false
 draft: false
+hideFromGoogle: true
+sitemap:
+  disable: true
 ---
 
 SRAM just quietly dropped something big. As of today, the entire old Eagle mechanical and AXS lineup — SX, NX, GX, X01, XX1, and all four AXS variants — is officially dead. In their place: three new groupsets called the Eagle S-Series. S100, S200, and S500. That's it.
